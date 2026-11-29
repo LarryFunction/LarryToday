@@ -6,39 +6,39 @@
   "failed": 0,
   "reviewed": 0,
   "budget_exhausted": true,
-  "processed_at": "2026-11-28T04:40:17.268276+00:00",
-  "basic_translated": 608,
-  "basic_cached": 11,
-  "planned_tokens": 280000,
-  "semantic_event_groups": 31,
+  "processed_at": "2026-11-29T03:38:32.916085+00:00",
+  "basic_translated": 216,
+  "basic_cached": 10,
+  "planned_tokens": 130000,
+  "semantic_event_groups": 30,
   "morning_selected": 8,
-  "comparison_candidates": 11,
+  "comparison_candidates": 12,
   "comparison_cached": 0,
   "comparison_state": "partial",
   "remaining": 0,
-  "detailed_remaining": 746,
+  "detailed_remaining": 337,
   "usage": {
-    "calls": 114,
+    "calls": 47,
     "retries": 0,
-    "prompt_tokens": 127542,
-    "completion_tokens": 50290,
+    "prompt_tokens": 60429,
+    "completion_tokens": 27953,
     "missing_usage": 0,
     "reasoning_tokens": 0,
     "stages": {
       "edit": {
-        "calls": 113,
-        "prompt_tokens": 124618,
-        "completion_tokens": 49933
+        "calls": 46,
+        "prompt_tokens": 57416,
+        "completion_tokens": 27584
       },
       "compare": {
         "calls": 1,
-        "prompt_tokens": 2924,
-        "completion_tokens": 357
+        "prompt_tokens": 3013,
+        "completion_tokens": 369
       }
     }
   },
   "token_budget": 500000,
-  "accounted_tokens": 177832,
+  "accounted_tokens": 88382,
   "opening_daily_usage": 0,
   "budget_basis": "UTF-8 bytes + framing + max output reserved before every attempt; settled from provider usage when available; unknown attempts retain reservation. Not a billing guarantee."
 }

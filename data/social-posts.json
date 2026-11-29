@@ -1,26 +1,5 @@
 [
   {
-    "id": "12856f8358b389f6",
-    "title": "🧠 Community Wisdom: When you become the bottleneck for your AI agents, the PULL framework for PMs, product growth vs. growth marketing, boosting feedback response rates, and more",
-    "url": "https://www.lennysnewsletter.com/p/community-wisdom-when-you-become",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-14T21:15:46+00:00",
-    "feed_excerpt": "Community Wisdom 305",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Kiyani"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
     "id": "efe34ed43c04172a",
     "title": "Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos",
     "url": "https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most",
@@ -201,6 +180,27 @@
     "date_precision": "timestamp",
     "authors": [
       "Claire Vo"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
+    "id": "e219ea6f8fe83836",
+    "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-11-28T21:00:32+00:00",
+    "feed_excerpt": "Community Wisdom 307",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Kiyani"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",

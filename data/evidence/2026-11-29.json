@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-29",
+  "checked_at": "2026-11-29T03:40:59.232506+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "以色列空袭加沙城无国界医生诊所致两名员工死亡",
+      "article_ids": [
+        "71dd5892cfea6468",
+        "0788c134a18a48a0",
+        "140fd65664aeff48",
+        "dd56a60f6737bc89",
+        "ac660dfea8466301",
+        "d6a3dc0693239004",
+        "f3d70f2740f257b6",
+        "4ddf91beddcb31b2",
+        "d7e4c6c06a68be3e",
+        "c6d9cab6f8ce7b81",
+        "b5d528efac8a63ec"
+      ],
+      "priority_score": 43,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Israeli Strike Kills Workers Gaza Clinic Doctors Without Borders official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "内塔尼亚胡提议与艾森科特轮任以色列总理并启动组阁谈判",
+      "article_ids": [
+        "a4ccdaf4dd2e7de8",
+        "121a0c4a321b620b",
+        "c6ae9c3324e6e480",
+        "5b724c640ddf21f4",
+        "a176a3c102848276",
+        "4718df2f50f72470"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Israel Netanyahu Eisenkot meet coalition talks rotating premiership offer official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "国际海洋法法庭驳回阿根廷叫停福克兰（马尔维纳斯）群岛附近海狮石油项目的请求",
+      "article_ids": [
+        "f79b75af74eb937b",
+        "7642d2da0cab337b",
+        "05b3ea593f443a10",
+        "4a5a0790d467e2db",
+        "8e2fbb8cb06c3a41",
+        "12a88e784882dc22"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "International court rejects Argentina s bid halt Falklands oil project official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 9,
+  "attempts": 1
+}
