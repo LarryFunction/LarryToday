@@ -1,5 +1,26 @@
 [
   {
+    "id": "5149a89ab6141197",
+    "title": "Coding is solved—now what do we do? | Simon Willison",
+    "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-11-29T13:31:32+00:00",
+    "feed_excerpt": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Lenny Rachitsky"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
     "id": "e219ea6f8fe83836",
     "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
     "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
@@ -390,27 +411,6 @@
     "date_precision": "timestamp",
     "authors": [
       "Lenny Rachitsky"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
-    "id": "c4cd7eed2a813f19",
-    "title": "How Figma’s PMs actually use AI every day | Ezra Mechaber (PM, Figma)",
-    "url": "https://www.lennysnewsletter.com/p/how-figmas-pms-actually-use-ai-every",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-02T13:04:11+00:00",
-    "feed_excerpt": "Listen now | 🎙️ Figma growth PM Ezra Mechaber demos PM OS, a 31-skill repo used by 60+ PMs, and AutoXP, an agent that runs growth experiments with one human checkpoint",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Claire Vo"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",

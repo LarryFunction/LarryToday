@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-30",
+  "checked_at": "2026-11-30T04:08:02.989608+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "西班牙议会选举：人民党与Vox党有望获多数，桑切斯落败",
+      "article_ids": [
+        "0aacfbd0824f2b98",
+        "da97bde87c75fe97",
+        "6657c348a1ef9c9f",
+        "c843256920d888ed",
+        "8da93008e63864cd",
+        "aa4d271f1ad5931c",
+        "644acbb8b21c9f82",
+        "5f32b7cc2381f2bb",
+        "7de5c1d7fc069dcc",
+        "f10346ea63c5a3b5",
+        "ef108d74dc6f1eb0",
+        "49d91d154c9a4b67",
+        "da8271af7ec686ef",
+        "38aea96b8706621e",
+        "602aef30618def1e"
+      ],
+      "priority_score": 44,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Spain's conservative party wins but will need far-right govern official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "巴基斯坦向沙特阿拉伯派兵加强防御",
+      "article_ids": [
+        "c8a74dbdbb0b2127",
+        "7c68c88170e33ee9",
+        "9ce25cb3e18c64ae",
+        "e231e30d7fdd29d1",
+        "544fd5bdeae19a46",
+        "58e0cc3e6eec86c0",
+        "daf54c7a615624c1"
+      ],
+      "priority_score": 33,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Pakistan will send troops Saudi Arabia strengthen defenses Houthi attacks official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "以色列内塔尼亚胡与艾森科特磋商组建联合政府",
+      "article_ids": [
+        "0ebb06543375e77e",
+        "3c6b24a789fd8460",
+        "6c8e9ff8e4a2774d",
+        "ffcf630c9976b04f",
+        "685f7cef6412368c",
+        "8205ccdfcf795290",
+        "f9d6968cfaa56b65",
+        "d0a72d694aee94d4",
+        "b3db4424cbd388a4"
+      ],
+      "priority_score": 33,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Eisenkot plays down prospect forming unity government Netanyahu official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 10,
+  "attempts": 1
+}
