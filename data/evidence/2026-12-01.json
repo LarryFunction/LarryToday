@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-01",
+  "checked_at": "2026-12-01T11:43:43.545667+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "西班牙议会选举结果与国际反应",
+      "article_ids": [
+        "ef1f55f8fcd4b3f5",
+        "4fc12a77f8d14e1b",
+        "6ddbdbf1b2e0641d",
+        "8490d7797df07f61",
+        "835dad6354822dca",
+        "3c05b676a37f537e",
+        "4a96884e9773998b",
+        "1ac52538ba6c6f57",
+        "b34a3319dd875a0c",
+        "8cdde7b14f86cac7",
+        "0056341a49cb12f3",
+        "d790684315d7c0b2",
+        "4e46f50e9478c09b",
+        "c60bb4535328d27d",
+        "60b45bb745744f2b",
+        "fb30451ef93aa058",
+        "a67307d3544fa754",
+        "d193ebbe6d070a9c",
+        "9f967553142177e3",
+        "582f605831471bd1",
+        "4d7aa7b5151fc6e3",
+        "7eded4e79bb6119b",
+        "ac8d7dafa0605158",
+        "ff279eb6e05b63c0",
+        "899d38ce72149f18",
+        "0f2597dcbdfef668",
+        "0ba430b89f7e6bb6",
+        "2d8d11656a164b25"
+      ],
+      "priority_score": 36,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Far-right leaders across Europe cheer results Spain's election look ahead elections official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "金正恩应习近平邀请对中国进行国事访问",
+      "article_ids": [
+        "7c1d6937bf850406",
+        "400ed2bb6eb05049",
+        "ac24a07e07e33856",
+        "a70c0ae3cb799d61",
+        "10367d3451dd97ba",
+        "7b389e757f498cf5",
+        "5d516f536ad7d4d8",
+        "0e1e86477e45d3b9",
+        "407dddb101ebd0b7",
+        "818f8a03f0768be8"
+      ],
+      "priority_score": 34,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Xi invites North Korea's Kim China state visit official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "菲律宾前总统杜特尔特在国际刑事法院受审",
+      "article_ids": [
+        "4f48e60d610cae3a",
+        "a6a29680e7ab3d13",
+        "68479e523af1e5c0",
+        "212dff5df3ec5056",
+        "231581bed343f383",
+        "6c37f5ef9cfdf23a"
+      ],
+      "priority_score": 29,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Ex-Philippines President Duterte pleads not guilty crimes against humanity ICC official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 9,
+  "attempts": 1
+}
