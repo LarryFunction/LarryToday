@@ -1,26 +1,5 @@
 [
   {
-    "id": "dd86f379a3b90bb6",
-    "title": "35 premium tools free for a year—now with OpenRouter, LangChain, Sentry, TextExpander, and Ploy 💥",
-    "url": "https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-17T18:02:02+00:00",
-    "feed_excerpt": "Over $40,000 in value, exclusively for Lenny’s Newsletter subscribers",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Lenny Rachitsky"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
     "id": "00463851c0c232e2",
     "title": "🧠 Community Wisdom: Handling context switching with multiple agents, giving feedback on AI-generated designs, getting AI to write less like AI, why PMs don’t share what they’re really working on",
     "url": "https://www.lennysnewsletter.com/p/community-wisdom-handling-context",
@@ -201,6 +180,27 @@
     "date_precision": "timestamp",
     "authors": [
       "Claire Vo"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
+    "id": "b1a544f2fdbeb24f",
+    "title": "Be brief. Be brilliant. Be gone.",
+    "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-01T14:03:50+00:00",
+    "feed_excerpt": "How to communicate effectively to executives in high-stakes situations",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Yue Zhao"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",

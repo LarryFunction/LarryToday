@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-02",
+  "checked_at": "2026-12-02T18:16:24.693364+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "联合国指责以色列在黎巴嫩犯战争罪和危害人类罪",
+      "article_ids": [
+        "707dc901582716fa",
+        "d3922a33a4f666f3",
+        "165c31f6471363dc",
+        "9121d4275cecf6c5",
+        "332715e798b647fa",
+        "c7e345722f645623",
+        "e872de87625b565b",
+        "16da409b947cd562",
+        "ba3e3c94acc884e5"
+      ],
+      "priority_score": 41,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:un.org UN has reasonable grounds believe' Israel committed war crimes Lebanon",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "UN has reasonable grounds believe' Israel committed war crimes Lebanon official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "金正恩对中国进行国事访问并与习近平会谈",
+      "article_ids": [
+        "28f1caf2ad7b708b",
+        "7d64e5d1ea5b4660",
+        "12248cd0face374b",
+        "f5b988f6742b13a7",
+        "e8c5396e0c901a99",
+        "0a35f289ef529e46",
+        "430606413d5f2a5d",
+        "9c5aa68e4fb6a6e0",
+        "8924df8412e74e55",
+        "2afc393afad602a4",
+        "b5ef2e922b41e55b",
+        "976a1d07079bcf56",
+        "f1dbb5fb2668523d",
+        "c11c277479a37aca",
+        "7992a1400c645324",
+        "10f943e2a4add1cf",
+        "dbd91fe412009307"
+      ],
+      "priority_score": 36,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Kim Jong-un holds talks Xi Jinping during first state visit China official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "西班牙11月29日大选后极右翼Vox的政治影响与组阁讨论",
+      "article_ids": [
+        "6a8ec85d5dc28b55",
+        "e314d865793df292",
+        "238a9cff61c545ae",
+        "e5a8d8fa9ec9a8a4",
+        "3fe8d2911bd7c474",
+        "9a8928a481eedab4",
+        "c297e4ec872fad6d"
+      ],
+      "priority_score": 25,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Spain's vote-winner vows govern but not cling power all costs official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 14,
+  "attempts": 1
+}
