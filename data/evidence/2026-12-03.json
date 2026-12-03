@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-03",
+  "checked_at": "2026-12-03T22:11:24.521534+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "俄罗斯无人机袭击基辅市中心致人员伤亡并损坏德国使馆",
+      "article_ids": [
+        "e9043e0ce160682c",
+        "a1a4396f2c354bf5",
+        "42f3fef823e1269d",
+        "785c3551bed2cdc3",
+        "ddb2d8c6ce8cae6f",
+        "2f64765ac1e78490",
+        "121a051ec507e3e1",
+        "03f301a9489a6349",
+        "f12212ba05fec332",
+        "426060fb923ad6f3",
+        "6022ff0f638a979d"
+      ],
+      "priority_score": 43,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Russian attacks cities Kyiv Kharkiv kill total people Ukrainian officials say official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "巴菲特去世",
+      "article_ids": [
+        "001a8a8e2376e7a0",
+        "0baf309d52d2e1e9",
+        "f87c55ddab5bd833",
+        "ace7d919b81e740e",
+        "6a846c7fb79e0585",
+        "935ffcddfcd8002c",
+        "1c75602da9e4bc27",
+        "d8d5a98267ed27aa",
+        "00228bc0bd31ebfd"
+      ],
+      "priority_score": 30,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:nvidia.com Warren Buffet billionaire investor has died age",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "Warren Buffet billionaire investor has died age official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "英伟达CEO黄仁勋赴美国国会作证及议员质询",
+      "article_ids": [
+        "3f9d46e3a4013281",
+        "1989e4bba2c8f861",
+        "dc7a66adf9d688ec",
+        "aca0592b08f2f97e",
+        "12b921d59225ce40",
+        "06fc602bf682aa52",
+        "80f5a7fd3e37eada",
+        "2f40d564875188b2"
+      ],
+      "priority_score": 23,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:nvidia.com Nvidia's top lawyer contradicts CEO Jensen Huang testimony widening inquiry",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "Nvidia's top lawyer contradicts CEO Jensen Huang testimony widening inquiry official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "material",
+          "type": "ValueError"
+        }
+      ],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 14,
+  "attempts": 1
+}
