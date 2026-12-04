@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-04",
+  "checked_at": "2026-12-04T01:36:17.072805+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "英伟达CEO黄仁勋在美国参议院银行委员会就芯片走私及涉中国间谍指控作证",
+      "article_ids": [
+        "00a7ad2d6b612296",
+        "01502ad9e58590ee",
+        "e6baaec7f193416e",
+        "b625d0c0cc12aa41",
+        "9b5739aad4f4cdae",
+        "595c2c1ef957abb1",
+        "ce0aeee8dd056af1",
+        "954d9f94b7909450",
+        "6285051aaf345dbe",
+        "72b15559dc951dae",
+        "b2915e64e245d679",
+        "41d0b35de0321257",
+        "097f1d5ceca3ff53",
+        "c039a8206f014230",
+        "82ce7feefd6ccbc3",
+        "ac8c4b3cf9ef7874",
+        "7f506db12bfd2b1e"
+      ],
+      "priority_score": 36,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:nvidia.com Senators Rebuke Nvidia CEO Jensen Huang Combative Hour Hearing",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "Senators Rebuke Nvidia CEO Jensen Huang Combative Hour Hearing official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "联合国警告“有记录以来最强厄尔尼诺”将持续到明年",
+      "article_ids": [
+        "1b42348a0edf1a59"
+      ],
+      "priority_score": 12,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:un.org UN warns strongest El Nino record persist well into next year",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 7
+        },
+        {
+          "query": "UN warns strongest El Nino record persist well into next year official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 7
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "阿尔巴尼斯政府虽2018年承诺仍拖延全球禁核武器条约",
+      "article_ids": [
+        "2be5c4ceb0017882"
+      ],
+      "priority_score": 12,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Albanese government continues stall global treaty outlaw nuclear weapons despite promise official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 13,
+  "attempts": 1
+}
