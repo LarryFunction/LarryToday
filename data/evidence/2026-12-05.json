@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-05",
+  "checked_at": "2026-12-05T04:19:06.144979+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "俄罗斯萨罗夫核武器研究设施区域弹药爆炸致五人死亡",
+      "article_ids": [
+        "eed61d06ca0882ed",
+        "cc32665ed60e96e0",
+        "654fb0eb5b581de9",
+        "9919847297b40666"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Five killed explosion Russian nuclear centre officials say official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "前特朗普顾问博尔顿因非法保留机密信息被判六个月监禁",
+      "article_ids": [
+        "3856c1f74bb3d2f5",
+        "b3044d791024a401",
+        "e23fd8af37983ff7",
+        "79eecb0e3f53d0cf",
+        "bcd29d93ed50f60a",
+        "b37b07ac6058d126"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Ex-Trump adviser John Bolton sentenced six months prison official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "黄仁勋出席美国参议院听证会并接受质询",
+      "article_ids": [
+        "7472de3c4dda2761",
+        "423ddce95919833b",
+        "50610ef0b8feec9a",
+        "dd017e16fed83ad8",
+        "e8fbf97aeaf0175f",
+        "dd94ab0218b93cab",
+        "4403e5d2e3d7c80b",
+        "45661b8941e1b127"
+      ],
+      "priority_score": 23,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:nvidia.com If Huang thought Senate grilling was bad more pain is way him Nvidia",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "If Huang thought Senate grilling was bad more pain is way him Nvidia official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 10,
+  "attempts": 1
+}
