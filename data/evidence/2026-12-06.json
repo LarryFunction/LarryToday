@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-06",
+  "checked_at": "2026-12-06T03:49:55.357447+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "美军F-16在霍尔木兹海峡附近坠毁",
+      "article_ids": [
+        "b1568654b8bd99db",
+        "aca215df2fe8f8c9",
+        "796a49dbbd704344",
+        "081b772fd2578530",
+        "e6b1eae2ccefb28c",
+        "0c4348f37b14f73b",
+        "2e32d452ef5c94b8",
+        "29c13932e31891a0",
+        "7b1e6efc29d2eaae",
+        "73e4ed37bf85c36d",
+        "2a0f7304d8ba5190",
+        "4d07ce5afcf95b94",
+        "75da6d0d808b4ddb",
+        "27e05a66556792a5",
+        "b481e9907e7a2117",
+        "13d08748c72a3263",
+        "43a8e125fa988ac0",
+        "ba4332bcabc8138b",
+        "59134cb3377ebc9c"
+      ],
+      "priority_score": 36,
+      "materials": [],
+      "searches": [
+        {
+          "query": "伊朗称美军误击己方F-16战机 美方尚未证实 official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "巴基斯坦俾路支省Reko Diq矿业项目遭袭事件",
+      "article_ids": [
+        "48e074b2ed4502f3",
+        "530f5ab0f3619172",
+        "88f34cbd7017dae0",
+        "2d172eb28a5254b3",
+        "9793d8c98d54052d",
+        "aab046f54b5e7547",
+        "2a2a4ada56c3d9d4",
+        "1d0285b4b9faadc0",
+        "3b2d89d9b39fe9e7",
+        "9d726e826a077b33",
+        "adba1218f3f48847"
+      ],
+      "priority_score": 35,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Watch What we know attack Pakistan mine official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 1
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "美国处决胡德堡枪击案凶手尼达尔·哈桑",
+      "article_ids": [
+        "b957c5cd42e58a3e",
+        "e4eae648cc960470",
+        "1bf9ef6a253bc49a",
+        "0c07fff247e4f8cb",
+        "cca55a57c5e498aa",
+        "e50071fbdce0c7c0",
+        "7effeed793d14cde",
+        "f0a7745034d912d2",
+        "11e87ac1b360f3d4",
+        "7443f6f1c1329a6b",
+        "f266d2be8472d68a"
+      ],
+      "priority_score": 32,
+      "materials": [],
+      "searches": [
+        {
+          "query": "US military executes Fort Hood attacker firing squad official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 9,
+  "attempts": 1
+}

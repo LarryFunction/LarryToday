@@ -1,26 +1,5 @@
 [
   {
-    "id": "00463851c0c232e2",
-    "title": "🧠 Community Wisdom: Handling context switching with multiple agents, giving feedback on AI-generated designs, getting AI to write less like AI, why PMs don’t share what they’re really working on",
-    "url": "https://www.lennysnewsletter.com/p/community-wisdom-handling-context",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-21T16:49:56+00:00",
-    "feed_excerpt": "Community Wisdom 306",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Kiyani"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
     "id": "650345130914650f",
     "title": "First principles: What it takes to be a great product manager in the AI era | Sherif Mansour",
     "url": "https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to",
@@ -201,6 +180,27 @@
     "date_precision": "timestamp",
     "authors": [
       "Yue Zhao"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
+    "id": "a6af59a118bb8dc4",
+    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-05T17:02:08+00:00",
+    "feed_excerpt": "Community Wisdom 308",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Kiyani"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",
