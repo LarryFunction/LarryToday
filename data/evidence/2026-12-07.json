@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-07",
+  "checked_at": "2026-12-07T04:11:29.232387+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "以色列反对派领导人艾森科特宣布组建新政府",
+      "article_ids": [
+        "7096cb6f216eba06",
+        "27582e601d43d088",
+        "b527ab82661b0a2a",
+        "924fcd01e93ceb74",
+        "78786753a2a2699d",
+        "3ac5ec1095663940",
+        "154c46ba4faabb3f",
+        "c28884672450e7f1",
+        "6bbe707438382252",
+        "da29069324b19c32",
+        "e8560c5baebdba50",
+        "325c057cd592ded1",
+        "71f0aa37aa0f533f",
+        "8a75110774186ea5"
+      ],
+      "priority_score": 44,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Israel's Gadi Eisenkot announces formation government official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "冈比亚总统巴罗赢得第三个任期",
+      "article_ids": [
+        "7d7365e45321620d",
+        "15c943d80985232b",
+        "817a817f27ea730a",
+        "a4810f2e19057d3b",
+        "7ce6b8ec6b053521",
+        "befada8e0ac64ed3"
+      ],
+      "priority_score": 29,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Gambia s incumbent Barrow re-elected third presidential term official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "以色列称在加沙空袭击杀哈马斯军事指挥官",
+      "article_ids": [
+        "16dbee9a20f3d5b4",
+        "99fab8fbbe5fcee4",
+        "f9e1cea63607580e",
+        "072ecb9192537762"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Israeli airstrike kills Hamas' military chief senior commanders Gaza official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 9,
+  "attempts": 1
+}
