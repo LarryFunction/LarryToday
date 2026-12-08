@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-08",
+  "checked_at": "2026-12-08T08:09:41.031240+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "特斯拉与SpaceX终止合并谈判",
+      "article_ids": [
+        "a0b1186c52d5b6ba",
+        "ea467d2f51f78153",
+        "256a9fb526156fea",
+        "edefe9d991404a80",
+        "b964b03076033def",
+        "33d8d281269b2895"
+      ],
+      "priority_score": 29,
+      "materials": [],
+      "searches": [
+        {
+          "query": "特斯拉与SpaceX宣布终止合并谈判 official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "加迪·艾森科特称已组建以色列新政府并将提交议会",
+      "article_ids": [
+        "c3a8c6e8819b992e",
+        "0a4fc0baabd5cc31",
+        "efe8d087e78cf94f",
+        "dba0ed5022a6c9fe",
+        "7d0917f22c7b4780",
+        "43a3983b41a1cbde",
+        "d7cb1ee21da2edb2",
+        "f3f7217c8a032617",
+        "10713c3e11dc4d3b",
+        "8553bd5116a58c78",
+        "4279add69e45e21c"
+      ],
+      "priority_score": 29,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Military exemptions demand ultra-Orthodox places Eisenkot bind official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "美国称F-16在霍尔木兹海峡附近遭美军误击",
+      "article_ids": [
+        "acf22693e0768a66",
+        "19c8dc40097e7d34",
+        "938430b8b3c05172",
+        "ce9fc054cfaa89bb",
+        "2461dbbb57514070",
+        "140a125dd2676599"
+      ],
+      "priority_score": 26,
+      "materials": [],
+      "searches": [
+        {
+          "query": "US admits F- shot down friendly fire official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 9,
+  "attempts": 1
+}
