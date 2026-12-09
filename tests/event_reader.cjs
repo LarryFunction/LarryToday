@@ -1,6 +1,6 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const elements=new Map();
-const el=key=>{if(!elements.has(key))elements.set(key,{value:'',innerHTML:'',style:{},dataset:{},open:false,hidden:false,setAttribute(){},addEventListener(){},after(){},scrollIntoView(){},showModal(){this.open=true;},close(){this.open=false;}});return elements.get(key);};
+const el=key=>{if(!elements.has(key))elements.set(key,{value:'',innerHTML:'',style:{},dataset:{},open:false,hidden:false,setAttribute(name,value){this[name]=String(value);},addEventListener(){},after(){},scrollIntoView(){},showModal(){this.open=true;},close(){this.open=false;}});return elements.get(key);};
 const context=vm.createContext({console,URL,Date,setTimeout,localStorage:{getItem(){return null;},setItem(){}},document:{querySelector:el,getElementById:el,addEventListener(){},createElement:el},fetch(){return new Promise(()=>{});}});
 vm.runInContext(fs.readFileSync('public/app.js','utf8'),context);
 vm.runInContext(`edition={date:'2026-11-03',revision:1,event_version:2,articles:[{id:'a',title:'Report one',title_zh:'报道甲',summary_zh:'甲的摘要',category:'国际政治',source_id:'one',url:'https://example.com/a'},{id:'b',title:'Report two',title_zh:'报道乙',summary_zh:'乙的摘要',category:'经济与投资',source_id:'two',url:'https://example.com/b'}],events:[{id:'event-story-1234567890abcdef',story_id:'story-1234567890abcdef',title:'同一具体事件',lead_id:'a',article_ids:['a','b'],category:'国际政治',categories:['国际政治','经济与投资'],source_count:2,reporting_days:2}],briefing:[{article_id:'b',event_id:'event-story-1234567890abcdef',category:'经济与投资',title:'晨读标题',summary:'晨读摘要'}],background_events:[]};`,context);
@@ -9,7 +9,8 @@ vm.runInContext(`edition={date:'2026-11-03',revision:1,event_version:2,articles:
  await vm.runInContext('render()',context);
  assert.equal(chunkCalls,0,'event summaries must render without a body request');
  assert.match(el('#articles').innerHTML,/同一具体事件/);
- assert.match(el('#articles').innerHTML,/data-reports=/,'source reports are expanded on demand');
+ assert.match(el('#articles').innerHTML,/阅读事件/,'event cards have an explicit primary action');
+ assert.doesNotMatch(el('#articles').innerHTML,/data-tag=|data-topic=|data-reports=/,'secondary actions belong in the dossier');
  assert.match(vm.runInContext("sourceReports(['a','b'])",context),/报道乙/,'non-lead sources remain accessible');
  await vm.runInContext("category='经济与投资';focusOnly=true;render()",context);
  assert.match(el('#articles').innerHTML,/同一具体事件/,'category and briefing filters include non-lead members');
@@ -26,6 +27,14 @@ vm.runInContext(`edition={date:'2026-11-03',revision:1,event_version:2,articles:
  assert.match(el('#articles').innerHTML,/报道乙/);
  await vm.runInContext("$('#return-events').onclick();render()",context);
  assert.equal(el('#report-index-note').hidden,true);
+ await vm.runInContext("directory=true;render()",context);
+ for(const id of ['#event-mode','#tracking-mode','#article-mode'])assert.equal(el(id)['aria-pressed'],'false','directory must not claim a reading mode is selected');
+ await vm.runInContext("directory=false;category='经济与投资';$('#search').value='报道';render()",context);
+ assert.equal(el('#reset-filters').hidden,false);
+ await vm.runInContext("$('#reset-filters').onclick();render()",context);
+ assert.equal(el('#search').value,'');
+ assert.equal(el('#reset-filters').hidden,true);
+ assert.equal(el('#event-mode')['aria-pressed'],'true');
  context.get=async()=>({revision:2,event_version:2,events:[]});
  const old=await vm.runInContext("decorateEdition({date:'2026-11-03',revision:1,articles:[]})",context);
  assert.equal(old.event_version,undefined,'immutable old revisions do not acquire later classifications');
