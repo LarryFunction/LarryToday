@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-09",
+  "checked_at": "2026-12-09T07:41:12.700254+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "德国选择党在萨克森-安哈尔特州组建州政府",
+      "article_ids": [
+        "bd1ba6e07fc9a5f5",
+        "40692ca0a07288d3",
+        "2864b32f4e62ab77",
+        "870c59502e2eec77",
+        "c3985166a20564d9",
+        "f4e3605839091662"
+      ],
+      "priority_score": 26,
+      "materials": [],
+      "searches": [
+        {
+          "query": "AfD forms Germany's first far-right state govt since World War II official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "美国指控相关人员代表Megaspeed将英伟达芯片转运中国",
+      "article_ids": [
+        "08b5ca8d4a86b61c",
+        "df72021c513a4bbf",
+        "0f8b745fc918c548",
+        "f5bd89f375d06e8e",
+        "026a80d71e86680b",
+        "e33fec3aea065d79"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:nvidia.com Chinese national faces charges US over illegal Nvidia chip shipments China involving Megaspeed",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "Chinese national faces charges US over illegal Nvidia chip shipments China involving Megaspeed official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "德国选择党候选人西格蒙德当选萨克森-安哈尔特州州长",
+      "article_ids": [
+        "f2ac91ad099a95bd",
+        "bb6de5ebf8eb633c",
+        "27bdaed5073ac32b",
+        "7d77db4b8c8102f7",
+        "c82156c4035f610f",
+        "75cbcf8918e54270",
+        "70012f75fce67264",
+        "f4975a615f1d9ed7"
+      ],
+      "priority_score": 20,
+      "materials": [],
+      "searches": [
+        {
+          "query": "test health resilience German democracy' official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 11,
+  "attempts": 1
+}

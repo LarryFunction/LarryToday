@@ -1,5 +1,26 @@
 [
   {
+    "id": "2037633f5f801cbe",
+    "title": "The management training you never got",
+    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-08T14:31:17+00:00",
+    "feed_excerpt": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Johnathan Nightingale"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
     "id": "0e7b1aa560883708",
     "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
     "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
@@ -390,27 +411,6 @@
     "date_precision": "timestamp",
     "authors": [
       "Kiyani"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
-    "id": "faeeacba26ef949f",
-    "title": "Claude Code + Obsidian: My family’s AI brain | Scott Farrar",
-    "url": "https://www.lennysnewsletter.com/p/claude-code-obsidian-my-familys-ai",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-11T13:04:09+00:00",
-    "feed_excerpt": "Watch now (34 mins) | 🎙️ Scott Farrar walks through the Claude Code and Obsidian system he built to track appliances, chase insurance quotes, and keep household projects moving",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Claire Vo"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",
