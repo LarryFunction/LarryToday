@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-10",
+  "checked_at": "2026-12-10T11:20:08.094981+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "胡塞武装袭击利雅得王国塔致13人受伤",
+      "article_ids": [
+        "168b07007d8d5ae1",
+        "c99120f9bee1ea8f",
+        "f9c87213be1c8887",
+        "9ff85428af10c5ef",
+        "e25931d094189d02",
+        "4d8fa26d887ae1c7",
+        "0745209e125cf565",
+        "a15b334486ce3d84",
+        "add27d4a301b47ad"
+      ],
+      "priority_score": 33,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Houthi projectile hits Riyadh skyscraper injuring least Saudi officials say official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "法国宣布新建八座核反应堆",
+      "article_ids": [
+        "222e286b3d6e39f0",
+        "dc4fd5c0dc9c6ba3",
+        "93294347604780a6"
+      ],
+      "priority_score": 20,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Macron rekindles France s year love affair nuclear power official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "美联储加息并面临特朗普施压",
+      "article_ids": [
+        "1af871607236e612",
+        "b3f63948d3ec4a78",
+        "dba091e26113d886",
+        "f582111dcb2304e2",
+        "9753be951e19ee85"
+      ],
+      "priority_score": 17,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:federalreserve.gov Federal Reserve defies Trump second rate hike",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "Federal Reserve defies Trump second rate hike official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 14,
+  "attempts": 1
+}
