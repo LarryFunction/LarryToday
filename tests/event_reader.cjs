@@ -8,6 +8,13 @@ vm.runInContext(`edition={date:'2026-11-03',revision:1,event_version:2,articles:
  let chunkCalls=0;context.get=async()=>{chunkCalls++;throw Error('offline');};
  await vm.runInContext('render()',context);
  assert.equal(chunkCalls,0,'event summaries must render without a body request');
+ assert.equal(el('#hero').hidden,false);
+ assert.match(el('#hero').innerHTML,/poster-day">03</,'poster uses the selected edition date');
+ for(const section of ['国际政治','科技与 AI','经济与投资','科学与探索','环境与气候','社会与文化']){
+  context.testSection=section;await vm.runInContext('category=testSection;render()',context);
+  assert.equal(el('#hero').hidden,false);assert.ok(el('#hero').innerHTML.includes(section+' · 2026-11-03'));
+ }
+ await vm.runInContext("category='全部';render()",context);
  assert.match(el('#articles').innerHTML,/同一具体事件/);
  assert.match(el('#articles').innerHTML,/阅读事件/,'event cards have an explicit primary action');
  assert.doesNotMatch(el('#articles').innerHTML,/data-tag=|data-topic=|data-reports=/,'secondary actions belong in the dossier');
@@ -17,11 +24,13 @@ vm.runInContext(`edition={date:'2026-11-03',revision:1,event_version:2,articles:
  await vm.runInContext("category='全部';focusOnly=false;readingMode='articles';render()",context);
  assert.match(el('#articles').innerHTML,/报道甲/);assert.match(el('#articles').innerHTML,/报道乙/);
  assert.doesNotMatch(el('#articles').innerHTML,/class="event-context"/);
+ assert.equal(el('#hero').hidden,false,'article mode retains the visual identity');
  await vm.runInContext("enterEvents(true)",context);
  await vm.runInContext('render()',context);
  assert.match(el('#articles').innerHTML,/期进展/);
  assert.equal(el('#report-index-note').hidden,true);
  assert.match(el('#list-heading').textContent,/持续追踪/);
+ assert.equal(el('#hero').hidden,false,'tracking retains the visual identity');
  await vm.runInContext("$('#article-mode').onclick();render()",context);
  assert.equal(el('#report-index-note').hidden,false);
  assert.match(el('#articles').innerHTML,/报道乙/);
@@ -31,6 +40,8 @@ vm.runInContext(`edition={date:'2026-11-03',revision:1,event_version:2,articles:
  for(const id of ['#event-mode','#tracking-mode','#article-mode'])assert.equal(el(id)['aria-pressed'],'false','directory must not claim a reading mode is selected');
  await vm.runInContext("directory=false;category='经济与投资';$('#search').value='报道';render()",context);
  assert.equal(el('#reset-filters').hidden,false);
+ assert.equal(el('#hero').hidden,false,'search retains the section poster');
+ assert.match(el('#hero').innerHTML,/theme-economy/);
  await vm.runInContext("$('#reset-filters').onclick();render()",context);
  assert.equal(el('#search').value,'');
  assert.equal(el('#reset-filters').hidden,true);

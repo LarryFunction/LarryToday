@@ -176,6 +176,8 @@ async function render(jumpId=null){
   if(signature!==pageSignature){currentPage=1;pageSignature=signature;}
   $('#categories').innerHTML=categories.map(c=>`<button class="${c===category?'active':''}" aria-pressed="${c===category}" data-category="${c}">${c}</button>`).join('');
   $('#news-view').hidden=directory;$('#sources-view').hidden=!directory;
+  $('#hero').hidden=directory;
+  $('#hero').innerHTML=directory?'':editionArt();
   $('#sources-button').textContent=directory?'返回日报':'信息源目录';
   $('#reader-menu').open=false;
   $('#page-title').textContent=directory?'从一手来源，观察世界。':savedOnly?'留给下一次深入阅读。':category==='全部'?'今日，世界正在发生。':category+'，每日一读。';
@@ -200,10 +202,8 @@ async function render(jumpId=null){
   const featured=new Set((edition.briefing||[]).map(b=>b.article_id));
   const filtered=pool.filter(a=>(category==='全部'||a.category===category||a._event?.categories?.includes(category))&&(!focusOnly||savedOnly||featured.has(a.id)||a._event?.article_ids.some(id=>featured.has(id)))&&(!trackingOnly||readingMode==='articles'||savedOnly||(a._event?.reporting_days||0)>1)&&matches(a,q));
     $('#result-count').textContent=`${edition.partial?edition.event_total:filtered.length} ${savedOnly?'条收藏':readingMode==='events'?'条事件':'篇报道'}${q?' · 搜索“'+$('#search').value.trim()+'”':''}`;
-  const showHero=!q&&!savedOnly&&readingMode==='events'&&!trackingOnly;
-  $('#hero').hidden=!showHero;
-  $('#hero').innerHTML=showHero?editionArt():'';
-  $('#morning').innerHTML=showHero?morning():'';
+  const showMorning=!q&&!savedOnly&&readingMode==='events'&&!trackingOnly;
+  $('#morning').innerHTML=showMorning?morning():'';
   $('#focus-button').setAttribute('aria-pressed',focusOnly);
   $('#report-index-note').hidden=readingMode!=='articles'||savedOnly;
   $('#list-heading').textContent=savedOnly?'收藏报道':readingMode==='articles'?'逐篇报道':trackingOnly?'持续追踪':'今日事件';
