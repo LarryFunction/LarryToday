@@ -1,6 +1,44 @@
 {
-  "state": "skipped",
-  "target_date": "2026-12-10",
-  "published_date": "2026-12-10",
-  "finished_at": "2026-12-10T14:52:14.633704+00:00"
+  "ai_state": "complete",
+  "chinese_titles": 1028,
+  "untranslated_titles": 0,
+  "failed_sources": 1,
+  "ai_stages": {
+    "edit": {
+      "calls": 165,
+      "prompt_tokens": 174124,
+      "completion_tokens": 74592
+    },
+    "compare": {
+      "calls": 1,
+      "prompt_tokens": 2935,
+      "completion_tokens": 376
+    }
+  },
+  "budget_exhausted": true,
+  "state": "degraded",
+  "target_date": "2026-12-11",
+  "published_date": "2026-12-11",
+  "collected": 1028,
+  "published": 1028,
+  "events": 959,
+  "merged": 57,
+  "sources": 21,
+  "country_identified": 297,
+  "ai_country_decisions": 1,
+  "cached": 1,
+  "enriched": 0,
+  "basic_translated": 916,
+  "basic_cached": 10,
+  "failed": 0,
+  "remaining": 0,
+  "accounted_tokens": 252027,
+  "token_budget": 500000,
+  "planned_tokens": 390000,
+  "morning_selected": 8,
+  "prompt_tokens": 177059,
+  "completion_tokens": 74968,
+  "missing_usage": 0,
+  "reasoning_tokens": 0,
+  "finished_at": "2026-12-11T12:08:21.841167+00:00"
 }

@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-11",
+  "checked_at": "2026-12-11T12:08:22.055304+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "韩国国会通过弹劾最高法院院长曹喜大动议案",
+      "article_ids": [
+        "b684781d3f2486d5",
+        "6fd0102227e2ab83",
+        "75e8ff3beb2d97f0",
+        "a5c264d13c8ced04"
+      ],
+      "priority_score": 21,
+      "materials": [],
+      "searches": [
+        {
+          "query": "First South Korea s Supreme Court Chief Justice Is Impeached official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 6
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "中央经济工作会议在北京举行",
+      "article_ids": [
+        "5c0cfc164953ddab",
+        "27de6be22473c2fe",
+        "71044313d365e8fd",
+        "bb8dcd3238efdfa7",
+        "3a33b52c66a41003",
+        "6a6041fd068719ea",
+        "81f0e42e3f5aec3d",
+        "0ec252f066b3d230",
+        "917569dfc2efb88e"
+      ],
+      "priority_score": 18,
+      "materials": [],
+      "searches": [
+        {
+          "query": "坚定信心凝聚共识 推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神 official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "美国众议院通过禁止政府官员购买股票法案",
+      "article_ids": [
+        "05a62dc9ed4ac82b",
+        "f41edcf3b0e7d6fc"
+      ],
+      "priority_score": 16,
+      "materials": [],
+      "searches": [
+        {
+          "query": "US House passes ban government officials buying stocks official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 10,
+  "attempts": 1
+}
