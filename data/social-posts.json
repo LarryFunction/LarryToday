@@ -229,5 +229,26 @@
     "source_kind": "opinion",
     "content_type": "观点",
     "section": "业界声音"
+  },
+  {
+    "id": "91c78784028e119c",
+    "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+    "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-11T19:15:38+00:00",
+    "feed_excerpt": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Claire Vo"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
   }
 ]

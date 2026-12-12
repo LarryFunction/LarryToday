@@ -1,5 +1,26 @@
 [
   {
+    "id": "91c78784028e119c",
+    "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+    "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-11T19:15:38+00:00",
+    "feed_excerpt": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Claire Vo"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
     "id": "94c128653694baf8",
     "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
     "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
@@ -390,27 +411,6 @@
     "date_precision": "timestamp",
     "authors": [
       "Claire Vo"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
-    "id": "efe34ed43c04172a",
-    "title": "Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos",
-    "url": "https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-15T13:31:28+00:00",
-    "feed_excerpt": "Listen now | Mona Sarantakos on going from a weekend with OpenClaw to shipping the fastest-growing consumer AI product in history",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Lenny Rachitsky"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",

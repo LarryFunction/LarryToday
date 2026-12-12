@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-12",
+  "checked_at": "2026-12-12T12:22:18.058183+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "以色列议会通过信任投票 艾森科特就任总理接替内塔尼亚胡",
+      "article_ids": [
+        "f6012a0bd05bcfa5",
+        "c117e819cece0642",
+        "d35aebd61ef96936",
+        "f2c3c054f0c07541",
+        "23d34899f17e3d0d",
+        "0378b22f683aa968",
+        "631f2fbb3cca8e70",
+        "30b3e2b9f62f3926",
+        "f9a6ea1431a91700",
+        "a0cbab5573453ea4",
+        "329531c63cb1e990"
+      ],
+      "priority_score": 35,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Eisenkot becomes Israel's new PM why Diane Rehm wants physician-assisted death official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "国际社会对以色列新总理艾森科特上任的反应",
+      "article_ids": [
+        "3cf7db8c7d4c7413",
+        "8e67552b1b3cc850",
+        "1404fd2528955dc1",
+        "e31b39e8bab310ff",
+        "53de793e37a372db",
+        "83fd129a0eec72b4"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Trump invites Israel's Eisenkot White House both sides seek mend ties official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "英伟达黄仁勋赴美国众议院作证并承诺芯片管控改革",
+      "article_ids": [
+        "53b1e2d87ee21bc4",
+        "f4237600b10aad60",
+        "5f5ee683592278ad",
+        "7c3c7042fa017a0b",
+        "8be4736b2e66c48d"
+      ],
+      "priority_score": 20,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:nvidia.com Huang testimony angers US lawmakers despite vow overhaul Nvidia's chip sales",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "Huang testimony angers US lawmakers despite vow overhaul Nvidia's chip sales official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 15,
+  "attempts": 1
+}
