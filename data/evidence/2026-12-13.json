@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-13",
+  "checked_at": "2026-12-13T10:01:39.968743+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "加泰罗尼亚分离主义者普伊格德蒙特结束流亡返回西班牙",
+      "article_ids": [
+        "890a6250951de776",
+        "306004524c4780c5",
+        "01dc1427016babb8",
+        "f84c0558bb4c2499",
+        "cdd37e6f9873bb22",
+        "60548e5e692e018e",
+        "7e0cfaaa37bbcd4a",
+        "b38b0d474b781e90",
+        "513aefb7991979b2",
+        "2e028370250d11b9",
+        "b27763dce619e25c",
+        "934a0e623b7efffd",
+        "e25e17bd5b277d59",
+        "dc869df2bfc1199f",
+        "96c101a67c3bb1a9"
+      ],
+      "priority_score": 36,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Ending exile Catalan independence leader renews separatism call official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "美国参议院通过临时拨款法案避免联邦政府停摆",
+      "article_ids": [
+        "ca87558896d427ad",
+        "1d6cdd37d93ecc25",
+        "c5711e7e5c864aec",
+        "a7b8eb5362714ca4",
+        "ac67504b7cfd0e4f",
+        "6e821ba08ed311aa",
+        "3d851e4d41e11eeb"
+      ],
+      "priority_score": 33,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Senate passes funding bill avert US government shutdown official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "瑞安航空、Jet2等欧洲航空公司遭数据泄露",
+      "article_ids": [
+        "d9e31f3de6d7ae75",
+        "e2c83e5ebd403a6d",
+        "2c9b9f379fe36a68",
+        "d3d12ce9908fa365",
+        "3810ee5cb2c672ee"
+      ],
+      "priority_score": 20,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Data breaches hit European budget airlines including Ryanair Jet official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 12,
+  "attempts": 1
+}

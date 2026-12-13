@@ -1,26 +1,5 @@
 [
   {
-    "id": "e219ea6f8fe83836",
-    "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
-    "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-28T21:00:32+00:00",
-    "feed_excerpt": "Community Wisdom 307",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Kiyani"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
     "id": "5149a89ab6141197",
     "title": "Coding is solved—now what do we do? | Simon Willison",
     "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
@@ -243,6 +222,27 @@
     "date_precision": "timestamp",
     "authors": [
       "Claire Vo"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
+    "id": "e883bbcc7470c36c",
+    "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-12T16:54:41+00:00",
+    "feed_excerpt": "Community Wisdom 309",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Kiyani"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",
