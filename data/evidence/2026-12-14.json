@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-14",
+  "checked_at": "2026-12-14T10:40:41.662880+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "塞尔维亚贝尔格莱德附近炸药厂爆炸事故及全国哀悼",
+      "article_ids": [
+        "7050bcf7566db10d",
+        "7e47216d0f60f229",
+        "2c79488b2d7743a3",
+        "38fbe20c5917b4c1",
+        "e1c6941bb76f932e",
+        "0f6c368eaa0ae320",
+        "93f9db2b7364122c",
+        "52c9a24ac98abfad",
+        "43294c7ad5368583",
+        "f574806fc5364659",
+        "0671a5a5b9e31a64",
+        "d7cdaa15164ff903",
+        "f4bac12d44f9a586",
+        "910d044efad3608a",
+        "1109c73c5d27f66e",
+        "389d84560ddacfb7",
+        "073095d87e249e28",
+        "6ded5f406461872e"
+      ],
+      "priority_score": 36,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Serbian Factory Blasts Fit Pattern Mayhem official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "以色列特拉维夫爆发支持与反对艾森科特新政府的示威集会",
+      "article_ids": [
+        "41a5440167dc3a31",
+        "de16b3d75518077a",
+        "e83c26c3dc2df2ad",
+        "d1e490236335cbf3",
+        "7cda31f7b03a9dba",
+        "e4d9ce3a05bd1593"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Eisenkot Gets Work Israel Even Protests Erupt official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "印度出逃老虎被捕",
+      "article_ids": [
+        "100ec41cf645dc5f",
+        "766fac3ad2f099ab",
+        "45b6f4b7866ba20b",
+        "a858d18194357d2d",
+        "f0c222c9eb51bbb7"
+      ],
+      "priority_score": 20,
+      "materials": [],
+      "searches": [
+        {
+          "query": "days lam Indian forest escaped tiger has been captured official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 9,
+  "attempts": 1
+}
