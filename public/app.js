@@ -18,23 +18,84 @@ const date = v => v ? new Date(v).toLocaleString('zh-CN',{timeZone:'Asia/Shangha
 const link = a => `<a href="${safe(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title_zh||a.title)}</a>`;
 const kicker = a => `<div class="kicker theme-${themes[a.category]?.[0]||'world'}">${esc(a.category)}</div>`;
 const themes = {
-  '全部': ['world','A WORLD IN MOTION','GLOBAL PERSPECTIVES','地球上的每一天','从纷繁的新闻中，寻找世界的脉络。'],
-  '国际政治': ['politics','ACROSS THE BORDERS','POWER / PEOPLE / PLACES','疆界之外，世界之内','观察地缘格局，也看见格局中的人。'],
-  '科技与 AI': ['technology','THE NEXT POSSIBILITY','CODE / INTELLIGENCE / FUTURE','计算未来的可能','在技术的加速中，理解改变的方向。'],
-  '经济与投资': ['economy','THE SHAPE OF VALUE','CAPITAL / MARKETS / ECONOMY','理解价值的流向','透过数据与市场，阅读经济的温度。'],
-  '科学与探索': ['science','BEYOND THE KNOWN','SCIENCE / SPACE / DISCOVERY','向未知，再进一步','让证据引路，让好奇心继续远行。'],
-  '环境与气候': ['climate','ONE SHARED PLANET','EARTH / ENERGY / CLIMATE','同一个星球，共同的明天','关注地球的变化，与我们生活的联系。'],
-  '社会与文化': ['culture','THE HUMAN MOSAIC','SOCIETY / ARTS / CULTURE','每一种生活，都值得看见','在不同的声音中，理解人的丰富。']
+  '全部': ['world','A WORLD IN MOTION','地球上的每一天','从纷繁的新闻中，寻找世界的脉络。'],
+  '国际政治': ['politics','ACROSS THE BORDERS','疆界之外，世界之内','观察地缘格局，也看见格局中的人。'],
+  '科技与 AI': ['technology','THE NEXT POSSIBILITY','计算未来的可能','在技术的加速中，理解改变的方向。'],
+  '经济与投资': ['economy','THE SHAPE OF VALUE','理解价值的流向','透过数据与市场，阅读经济的温度。'],
+  '科学与探索': ['science','BEYOND THE KNOWN','向未知，再进一步','让证据引路，让好奇心继续远行。'],
+  '环境与气候': ['climate','ONE SHARED PLANET','同一颗星球','关注地球的变化，与我们生活的联系。'],
+  '社会与文化': ['culture','THE HUMAN MOSAIC','看见万种生活','在不同的声音中，理解人的丰富。']
 };
+// Each section uses the same printing grid, with a different second plate.
+function posterGraphic(theme) {
+  const plates = {
+    world: '<circle cx="410" cy="94" r="109"/>',
+    politics: '<path d="M243 -22H482L360 232Z"/><circle cx="466" cy="85" r="63"/>',
+    technology: '<path d="M334 0H480V50H527V172H334Z"/><path fill="url(#halftone)" d="M498 0H547V120H498Z"/>',
+    economy: '<path d="M330 135V40H373V135H390V10H433V135H450V-20H493V135Z"/>',
+    science: '<circle cx="459" cy="68" r="63"/><circle cx="555" cy="110" r="15"/><circle cx="530" cy="176" r="29"/>',
+    climate: '<path d="M340 187A175 175 0 0 1 515 12V187Z"/><path fill="url(#hatch)" d="M365 187A175 175 0 0 1 540 12V187Z"/>',
+    culture: '<path d="M423 -76L560 60L423 196L287 60Z"/>'
+  };
+  return `<svg class="print" viewBox="0 0 720 300" aria-hidden="true">
+    <path fill="url(#paper-grid)" d="M113 0H647V300H113Z"/>
+    <circle cx="252" cy="202" r="106" fill="url(#halftone)" opacity=".74"/>
+    <g fill="none" stroke="currentColor" stroke-width=".8">
+      <circle cx="360" cy="156" r="159"/><circle cx="360" cy="156" r="180" stroke-dasharray="2 5"/>
+      <path d="M48 300L609 -4M120 130H646M311 -5L411 306"/>
+    </g>
+    <g class="sun" fill="var(--accent)">${plates[theme]}</g>
+    <g class="beam">
+      <path d="M-25 328L580 -18H687L82 328Z" fill="var(--accent)"/>
+      <path d="M127 320L679 -2H699L147 320Z" fill="currentColor"/>
+    </g>
+    <g transform="translate(360 154)">
+      <use class="globe" href="#earth" transform="rotate(-16) scale(.523)"/>
+      <g transform="rotate(-27)">
+        <path d="M-114 -27C-337 -14 -172 66 112 45S312 -45 113 -50" stroke="currentColor" stroke-width="1.6" fill="none"/>
+        <circle class="satellite" cx="197" cy="28" r="8" fill="currentColor"/>
+        <circle cx="-204" cy="3" r="5" fill="currentColor"/>
+      </g>
+    </g>
+    <path class="stripe" d="M112 312L444 119L464 119L132 312Z" fill="var(--accent)"/>
+    <path d="M211 300L534 110" stroke="var(--accent)" stroke-width="1.5"/>
+    <path d="M70 279L210 199L217 211L77 291Z" fill="currentColor"/>
+    <circle cx="209" cy="59" r="15" fill="currentColor"/>
+    <circle cx="567" cy="232" r="33" fill="url(#hatch)"/>
+    <use href="#cross" x="118" y="130"/><use href="#cross" x="634" y="130"/>
+    <use href="#cross" x="270" y="252"/>
+  </svg>`;
+}
+
 function editionArt(){
-  const [theme,caption,footer,title,description]=themes[category];
+  const [theme,caption,title,description]=themes[category];
   const valid=/^\d{4}-\d{2}-\d{2}$/.test(edition.date||'');
   const d=valid?new Date(edition.date+'T12:00:00+08:00'):null;
   const month=d?d.toLocaleDateString('en-US',{month:'short',timeZone:'Asia/Shanghai'}).toUpperCase():'—';
   const day=valid?edition.date.slice(8):'—';
   const year=valid?edition.date.slice(0,4):'待刊';
   const weekday=d?d.toLocaleDateString('en-US',{weekday:'long',timeZone:'Asia/Shanghai'}).toUpperCase():'COMING SOON';
-  return `<section class="edition-art theme-${theme}" aria-label="${esc(category)} · ${esc(edition.date||'待刊')} 日报视觉"><div class="art-copy"><div class="eyebrow">${caption}</div><h2>${title}</h2><p>${description}</p><span class="art-edition">VOL. ${year} <b>/</b> ${String(categories.indexOf(category)).padStart(2,'0')} — ${esc(category==='全部'?'每日环球版':category)}</span></div><div class="date-poster"><div class="poster-grid" aria-hidden="true"></div><div class="poster-shape shape-one" aria-hidden="true"></div><div class="poster-shape shape-two" aria-hidden="true"></div><div class="poster-shape shape-three" aria-hidden="true"></div><div class="poster-month">${month}<span>${year}</span></div><div class="poster-day">${day}</div><div class="poster-weekday">${weekday}<span>DAILY EDITION / UTC+8</span></div></div><div class="poster-footer"><span>${footer}</span><span>${valid?esc(edition.date):'等待首版'} <b>↗</b></span></div></section>`;
+  return `<section class="edition-art theme-${theme}" aria-label="${esc(category)} · ${esc(edition.date||'待刊')} 日报视觉">
+    ${posterGraphic(theme)}
+    <div class="art-copy">
+      <div class="eyebrow">${caption}</div>
+      <h1>${title}</h1>
+      <p>${description}</p>
+    </div>
+    <div class="date-poster" aria-hidden="true">
+      <div class="poster-month">${month}<span>${year}</span></div>
+      <svg class="date-type" viewBox="0 0 200 160" focusable="false">
+        <title class="poster-day">${day}</title>
+        <g transform="rotate(-30 100 80)">
+          <ellipse class="date-orbit" cx="100" cy="80" rx="113" ry="50" pathLength="1"/>
+          <circle class="date-point" cx="213" cy="80" r="5.5"/>
+        </g>
+        ${valid?`<text class="date-tens" x="54" y="122">${day[0]}</text>
+        <text class="date-units" x="145" y="153">${day[1]}</text>`:'<text x="100" y="118">—</text>'}
+      </svg>
+      <div class="poster-weekday">${weekday}</div>
+    </div>
+  </section>`;
 }
 function comparisonPanel(a){
   const groups=a._event?.comparison?[a._event.comparison]:(edition.comparisons||[]).filter(g=>g.article_ids.includes(a.id));
@@ -60,7 +121,24 @@ function eventCard(a,i){
   const sourceNames=[...new Set(members.map(r=>name(r.source_id)))];
   const summary=a.summary_zh||a.summary||a.feed_excerpt||a._search||'';
   const developing=e.reporting_days>1;
-  return `<article class="news-row event-card theme-${themes[a.category]?.[0]||'world'}" id="${esc(e.id)}"><div class="event-rail"><span class="event-number">${String(i+1).padStart(2,'0')}</span>${kicker(a)}${developing?`<span class="event-state">追踪 ${e.reporting_days} 期进展</span>`:''}</div><div class="row-story"><h3>${esc(e.title||a.title_zh||a.title)}</h3><p class="news-summary">${esc(summary)}</p><div class="event-actions"><button class="story-open" data-story="${esc(e.story_id)}" aria-label="阅读事件：${esc(e.title||a.title_zh||a.title)}">阅读事件 <span aria-hidden="true">→</span></button><span>${e.article_ids.length} 篇报道${sourceNames.length>1?' · '+sourceNames.length+' 家媒体':''}</span></div></div>${geoMark(e.geography?{...a,geography:e.geography}:a)}</article>`;
+  const title=esc(e.title||a.title_zh||a.title);
+  const story=esc(e.story_id);
+  return `<article class="news-row event-card theme-${themes[a.category]?.[0]||'world'}" id="${esc(e.id)}">
+    <div class="event-rail">
+      <span class="event-number">${String(i+1).padStart(2,'0')}</span>
+      ${kicker(a)}
+      ${developing?`<span class="event-state">追踪 ${e.reporting_days} 期进展</span>`:''}
+    </div>
+    <div class="row-story">
+      <h3><button class="story-title" data-story="${story}" aria-haspopup="dialog">${title}</button></h3>
+      <p class="news-summary">${esc(summary)}</p>
+      <div class="event-actions">
+        <button class="story-open" data-story="${story}" aria-label="阅读事件：${title}" aria-haspopup="dialog">阅读事件 <span aria-hidden="true">→</span></button>
+        <span>${e.article_ids.length} 篇报道${sourceNames.length>1?' · '+sourceNames.length+' 家媒体':''}</span>
+      </div>
+    </div>
+    ${geoMark(e.geography?{...a,geography:e.geography}:a)}
+  </article>`;
 }
 function articleRow(a,i){
   if(readingMode==='events'&&a._event?.story_id)return eventCard(a,i);
@@ -68,13 +146,37 @@ function articleRow(a,i){
   const summary=a.summary_zh||a.summary||a.feed_excerpt||a._search;
   const kind=a.research_status==='preprint'?'预印本':a.content_type;
   const typeTag=kind&&kind!=='新闻'?`<span class="type-tag">${esc(kind)}</span>`:'';
-  const event=readingMode==='events'?a._event:null;
-  const eventTitle=event?.story_id?`<button class="event-title" data-story="${esc(event.story_id)}">${esc(event.title||a.title_zh||a.title)}</button>`:link(a);
-  const context=event?.story_id?`<div class="event-context"><span>${event.reporting_days>1?'持续追踪 · '+event.reporting_days+' 期':'事件初见'}</span><span>本期 ${event.article_ids.length} 篇 · ${event.source_count} 家来源</span><button data-story="${esc(event.story_id)}">事件档案 ↗</button></div>`:'';
-  return `<article class="news-row theme-${themes[a.category]?.[0]||'world'}" id="${esc(a._event?.id||'event-'+a.id)}"><div class="row-index"><span>${String(i+1).padStart(2,'0')}</span>${kicker(a)}<div class="row-source">${esc(name(a.source_id))}</div><time>${date(a.published_at)}</time></div><div class="row-story"><h3>${eventTitle}</h3>${bilingual}${context}${summary?`<p class="news-summary">${event?.story_id?'<strong class="latest-label">最新报道</strong>':''}${esc(summary)}</p>`:''}<div class="tags">${typeTag}${(a.tags||[]).slice(0,3).map(t=>`<span class="reading-tag">${esc(t)}</span>`).join('')}</div>${eventSources(a)}${comparisonPanel(a)}</div>${geoMark(event?.geography?{...a,geography:event.geography}:a)}</article>`;
+  const geography=readingMode==='events'&&a._event?.geography;
+  return `<article class="news-row theme-${themes[a.category]?.[0]||'world'}" id="${esc(a._event?.id||'event-'+a.id)}">
+    <div class="row-index">
+      <span>${String(i+1).padStart(2,'0')}</span>
+      ${kicker(a)}
+      <div class="row-source">${esc(name(a.source_id))}</div>
+      <time>${date(a.published_at)}</time>
+    </div>
+    <div class="row-story">
+      <h3>${link(a)}</h3>${bilingual}
+      ${summary?`<p class="news-summary">${esc(summary)}</p>`:''}
+      <div class="tags">
+        ${a.id?`<button class="report-save" data-save="${esc(a.id)}">${saved.has(a.id)?'已收藏':'收藏报道'}</button>`:''}
+        ${typeTag}${(a.tags||[]).slice(0,3).map(t=>`<span class="reading-tag">${esc(t)}</span>`).join('')}
+      </div>
+      ${eventSources(a)}${comparisonPanel(a)}
+    </div>
+    ${geoMark(geography?{...a,geography}:a)}
+  </article>`;
+}
+function locateEvent(row){
+  if(!row)return;
+  row.scrollIntoView({block:'start',behavior:'instant'});
+  row.querySelector?.('h3 button,h3 a')?.focus({preventScroll:true});
+  if(typeof matchMedia==='function'&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    row.animate?.([{backgroundColor:'var(--tint)'},{backgroundColor:'transparent'}],{duration:1250});
+  }
 }
 function readerTransition(){const node=$('#news-view');if(typeof matchMedia==='function'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)node.animate?.([{opacity:.55,transform:'translateY(5px)'},{opacity:1,transform:'translateY(0)'}],{duration:180,easing:'ease-out'});}
-function notify(t){$('#toast').textContent=t;$('#toast').style.display='block';setTimeout(()=>$('#toast').style.display='none',2200);}
+let toastTimer;
+function notify(t){clearTimeout(toastTimer);$('#toast').textContent=t;$('#toast').style.display='block';toastTimer=setTimeout(()=>$('#toast').style.display='none',2200);}
 function matches(a,q){
   if(!q)return true;
   const members=a._event?.article_ids.map(id=>rowById(id)).filter(Boolean)||[a];
@@ -111,9 +213,35 @@ function morning(){
     }
   }
   if(!items.length)return '';
-  const item=(b,i)=>`<li class="morning-card"><a href="#${esc(b.event_id)}"><div class="morning-card-top"><span class="morning-number">${String(i+1).padStart(2,'0')}</span><span class="morning-category">${esc(b.category)}</span><span class="morning-arrow" aria-hidden="true">↗</span></div><h3>${esc(b.title)}</h3><p>${esc(b.summary)}</p></a></li>`;
-  return `<section class="morning theme-${themes[category][0]}" aria-label="晨读提要"><div class="morning-heading"><div><span class="morning-label">THE MORNING LETTER / ${String(items.length).padStart(2,'0')}</span><h2>${category==='全部'?'晨读 · 今日提要':'晨读 · 本版提要'}</h2></div><p>先读要点，再看世界<span>选择一则，定位到对应事件</span></p></div><ol class="morning-grid">${items.slice(0,3).map(item).join('')}</ol>${items.length>3?`<details class="morning-more"><summary><span>继续晨读</span> 展开其余 ${items.length-3} 则 <b aria-hidden="true">＋</b></summary><ol class="morning-grid">${items.slice(3).map((b,i)=>item(b,i+3)).join('')}</ol></details>`:''}</section>`;
+  const item=(b,i)=>`<li class="morning-card theme-${themes[b.category]?.[0]||'world'}">
+    <a href="#${esc(b.event_id)}">
+      <div class="morning-card-top">
+        <span class="morning-number">${String(i+1).padStart(2,'0')}</span>
+        <span class="morning-category">${esc(b.category)}</span>
+        <span class="morning-arrow" aria-hidden="true">↘</span>
+      </div>
+      <h3>${esc(b.title)}</h3><p>${esc(b.summary)}</p>
+    </a>
+  </li>`;
+  const extra=items.length-3;
+  return `<section class="morning" aria-label="晨读提要">
+    <div class="section-heading">
+      <h2>晨读提要</h2><span>MORNING BRIEF</span>
+      ${extra>0?`<button id="more-briefs" aria-expanded="false" aria-controls="other-briefs">展开其余 ${extra} 则</button>`:''}
+    </div>
+    <ol class="morning-grid">${items.slice(0,3).map(item).join('')}</ol>
+    ${extra>0?`<ol class="morning-grid" id="other-briefs" start="4" hidden>${items.slice(3).map((b,i)=>item(b,i+3)).join('')}</ol>`:''}
+  </section>`;
 }
+$('#morning').addEventListener('click',event=>{
+  const button=event.target.closest('#more-briefs');
+  if(!button)return;
+  const list=$('#other-briefs');
+  list.hidden=!list.hidden;
+  button.setAttribute('aria-expanded',!list.hidden);
+  button.textContent=list.hidden?`展开其余 ${list.children.length} 则`:'收起提要';
+});
+
 function supplements(q){
   const rows=(edition.background_events||[]).map(e=>({...rowById(e.lead_id),_event:e})).filter(a=>(category==='全部'||a.category===category)&&matches(a,q));
   let html=rows.length?`<details class="background-reading"><summary>背景阅读 · ${rows.length} 条 <small>早于本期窗口，帮助理解持续议题</small></summary>${rows.map(articleRow).join('')}</details>`:'';
@@ -145,7 +273,7 @@ async function hydrateSaved(){
 function resetEdition(){currentPage=1;pageSignature='';directory=false;savedOnly=false;focusOnly=false;category='全部';$('#search').value='';updateEditionLabel();render();}
 async function revisionDialog(day){const history=await get('api/revisions/'+day+'.json');showDialog(`<h2>${esc(day)} · 版本记录</h2><p>初版与每次修订分别保存，可随时查阅当时内容。</p>${history.map(h=>`<button class="archive-day" data-rev="${h.revision}" data-date="${day}">${h.revision===1?'初版':'修订 '+h.revision} · ${date(h.published_at)}<br>${esc(h.note)}</button>`).join('')}`);}
 $('#focus-button').onclick=()=>{focusOnly=!focusOnly;render();};
-$('#latest-button').onclick=async()=>{try{edition=await latestEdition();resetEdition();}catch{notify('无法读取最新一期');}};
+$('#latest-button').onclick=async()=>{try{edition=await latestEdition();latestKey=null;resetEdition();}catch{notify('无法读取最新一期');}};
 $('#revision-button').onclick=async()=>{try{await revisionDialog(edition.date);}catch{notify('版本记录暂不可用');}};
 const chunkRequests=new WeakMap();
 async function loadRows(ids, snapshot=edition){
@@ -169,24 +297,32 @@ async function ensureFull(snapshot=edition){
   return indexRequests.get(snapshot);
 }
 async function decorateEdition(value){try{const view=await get('api/event-days/'+value.date+'.json');if((value.revision||1)===(view.revision||1))Object.assign(value,view);}catch{}return value;}
+let lastBrief;
 async function render(jumpId=null){
   const version=++renderVersion;
   if(edition.partial&&(category!=='全部'||savedOnly||focusOnly||trackingOnly||readingMode!=='events'||$('#search').value.trim()||currentPage>1)){try{await ensureFull();}catch{notify('完整索引暂未加载，请稍后重试');return;}if(version!==renderVersion)return;}
   const signature=JSON.stringify([edition.date,edition.revision,category,savedOnly,focusOnly,directory,readingMode,trackingOnly,$('#search').value]);
   if(signature!==pageSignature){currentPage=1;pageSignature=signature;}
-  $('#categories').innerHTML=categories.map(c=>`<button class="${c===category?'active':''}" aria-pressed="${c===category}" data-category="${c}">${c}</button>`).join('');
-  $('#news-view').hidden=directory;$('#sources-view').hidden=!directory;
-  $('#hero').hidden=directory;
-  $('#hero').innerHTML=directory?'':editionArt();
+  const nav=$('#categories');
+  for(const button of nav.children||[])button.setAttribute('aria-pressed',button.dataset.category===category);
+  $('#news-view').hidden=directory;
+  $('#sources-view').hidden=!directory;
+  const hero=$('#hero');
+  hero.hidden=directory;
+  $('.cover').hidden=directory;
+  const posterKey=JSON.stringify([edition.date,category]);
+  if(!directory && hero.dataset.poster!==posterKey){
+    hero.innerHTML=editionArt();
+    hero.dataset.poster=posterKey;
+  }
   $('#sources-button').textContent=directory?'返回日报':'信息源目录';
   $('#reader-menu').open=false;
-  $('#page-title').textContent=directory?'从一手来源，观察世界。':savedOnly?'留给下一次深入阅读。':category==='全部'?'今日，世界正在发生。':category+'，每日一读。';
   const q=$('#search').value.trim().toLowerCase();
   $('#saved-button').setAttribute('aria-pressed',savedOnly);
   $('#article-mode').setAttribute('aria-pressed',readingMode==='articles'&&!savedOnly&&!directory);
   $('#search-clear').hidden=!q;
   $('#reset-filters').hidden=!(q||category!=='全部'||focusOnly);
-  $('#focus-button').hidden=savedOnly||readingMode!=='events'||trackingOnly;
+  $('#focus-button').hidden=directory||savedOnly||readingMode!=='events'||trackingOnly;
   $('#search').placeholder=directory?'搜索信息源名称或地区':'搜索事件、关键词或媒体';
   $('#event-mode').setAttribute('aria-pressed',readingMode==='events'&&!trackingOnly&&!savedOnly&&!directory);$('#tracking-mode').setAttribute('aria-pressed',readingMode==='events'&&trackingOnly&&!savedOnly&&!directory);
   if(directory){
@@ -201,17 +337,17 @@ async function render(jumpId=null){
   const pool=savedOnly?Object.values(savedArticles).filter(a=>saved.has(a.id)):all;
   const featured=new Set((edition.briefing||[]).map(b=>b.article_id));
   const filtered=pool.filter(a=>(category==='全部'||a.category===category||a._event?.categories?.includes(category))&&(!focusOnly||savedOnly||featured.has(a.id)||a._event?.article_ids.some(id=>featured.has(id)))&&(!trackingOnly||readingMode==='articles'||savedOnly||(a._event?.reporting_days||0)>1)&&matches(a,q));
-    $('#result-count').textContent=`${edition.partial?edition.event_total:filtered.length} ${savedOnly?'条收藏':readingMode==='events'?'条事件':'篇报道'}${q?' · 搜索“'+$('#search').value.trim()+'”':''}`;
+  $('#result-count').textContent=`${edition.partial?edition.event_total:filtered.length} ${savedOnly?'条收藏':readingMode==='events'?'条事件':'篇报道'}${q?' · 搜索“'+$('#search').value.trim()+'”':''}`;
   const showMorning=!q&&!savedOnly&&readingMode==='events'&&!trackingOnly;
-  $('#morning').innerHTML=showMorning?morning():'';
+  const brief=showMorning?morning():'';
+  if(lastBrief!==brief){
+    $('#morning').innerHTML=brief;
+    lastBrief=brief;
+  }
   $('#focus-button').setAttribute('aria-pressed',focusOnly);
   $('#report-index-note').hidden=readingMode!=='articles'||savedOnly;
   $('#list-heading').textContent=savedOnly?'收藏报道':readingMode==='articles'?'逐篇报道':trackingOnly?'持续追踪':'今日事件';
-  $('#list-caption').textContent=readingMode==='articles'?'逐篇查阅各家来源':trackingOnly?'今天的新进展，放回事件的来路':'从发生，到理解';
-  const expected=new Date(Date.now()+3600000).toISOString().slice(0,10);
-  const ageNote=edition.date&&edition.date<expected?`正在阅读 ${edition.date} 往期日报 · `:'';
-  $('#window-note').textContent=edition.date?`${edition.date} · 本期日报`:'';
-  $('#latest-button').hidden=!ageNote;
+  $('#list-caption').textContent=savedOnly?'BOOKMARKS':readingMode==='articles'?'REPORTS':trackingOnly?'FOLLOW-UP':'DAILY EVENTS';
   const pages=Math.max(1,Math.ceil((edition.partial?edition.event_total:filtered.length)/PAGE_SIZE));
   currentPage=Math.max(1,Math.min(currentPage,pages));
   $('#result-count').textContent+=` · 第 ${currentPage} / ${pages} 页`;
@@ -221,7 +357,7 @@ async function render(jumpId=null){
 
   $('#articles').setAttribute('aria-busy','true');
   $('#articles').innerHTML=visible.map((a,i)=>(readingMode==='events'&&!savedOnly&&a._event?.editorial_section&&(i===0||visible[i-1]._event?.editorial_section!==a._event.editorial_section)?`<div class="editorial-divider"><span>${esc(a._event.editorial_section)}</span><i></i></div>`:'')+articleRow(a,start+i)).join('');
-  if(typeof jumpId==='string')document.getElementById(jumpId)?.scrollIntoView({block:'start',behavior:'instant'});
+  if(typeof jumpId==='string')locateEvent(document.getElementById(jumpId));
   if(readingMode!=='events'||!edition.events?.every(e=>e.story_id)){
   try{await loadRows(ids);}catch{if(version===renderVersion){$('#articles').insertAdjacentHTML('beforeend','<p role="alert">部分正文暂未加载，仍可阅读标题和摘要。</p><button data-retry>重新加载</button>');$('#articles').setAttribute('aria-busy','false');}return;}
   if(version!==renderVersion)return;
@@ -243,7 +379,16 @@ async function render(jumpId=null){
 }
 async function get(url){const r=await fetch(url,{cache:/api\/(chunks|readers)\//.test(url)?'force-cache':'no-cache'});if(!r.ok)throw Error('读取失败');return r.json();}
 function showDialog(html){$('#reader-menu').open=false;$('#dialog-content').innerHTML=html;if(!$('#dialog').open)$('#dialog').showModal();$('#dialog').scrollTop=0;}
-function updateEditionLabel(){ $('#edition').textContent=edition.date?`${edition.date.replaceAll('-',' / ')} · 刊期${edition.revision>1?' · 修订 '+edition.revision:''}`:'每日版 / DAILY EDITION'; }
+let latestKey;
+function updateEditionLabel(){
+  const key=edition.date+'-'+(edition.revision||1);
+  if(!latestKey)latestKey=key;
+  $('#latest-button').hidden=key===latestKey;
+  const day=edition.date?new Date(edition.date+'T12:00:00+08:00'):null;
+  const label=day?day.toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'long',day:'numeric',weekday:'long'}).replace('星期','  星期'):'等待首版';
+  $('#edition').textContent=label+(edition.revision>1?' · 修订 '+edition.revision:'');
+}
+$('#categories').innerHTML=categories.map(c=>`<button data-category="${c}" aria-pressed="${c===category}">${c}</button>`).join('');
 $('#categories').addEventListener('click',e=>{const b=e.target.closest('[data-category]');if(b){category=b.dataset.category;render().then(()=>readerTransition());}});
 let searchTimer;$('#search').addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>render(),120);});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-tag]');if(b){$('#search').value=b.dataset.tag;render();}});
@@ -256,7 +401,25 @@ $('#help-button').onclick=()=>showDialog('<h2>从事件出发，读懂来龙去�
 $('#archive-button').onclick=async()=>{try{const days=await get('api/archive.json');showDialog(`<h2>往期日报</h2><p>选择日期阅读该期日报。修订说明与各次版本可在“更多 → 本期版本记录”中查看。</p>${days.map(d=>`<button class="archive-day" data-day="${esc(d)}">${esc(d)} <span>阅读本期 ↗</span></button>`).join('')||'<p>尚无已发布日报。</p>'}`);}catch{notify('暂时无法读取往期日报');}};
 $('#dialog-content').addEventListener('click',async e=>{const day=e.target.closest('[data-day]');const rev=e.target.closest('[data-rev]');try{if(day){edition=await decorateEdition(await get('api/editions/'+day.dataset.day+'.json'));resetEdition();$('#dialog').close();}if(rev){edition=await decorateEdition(await get('api/revisions/'+rev.dataset.date+'/'+rev.dataset.rev+'.json'));resetEdition();$('#dialog').close();}}catch{notify('该期版本暂时不可用');}});
 
-$('#clock').textContent=new Date().toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'long',day:'numeric',weekday:'long'});
+function expandSearch(open){
+  $('#mobile-search').setAttribute('aria-expanded',open);
+  if(open)$('#search').focus();
+  else $('#mobile-search').focus();
+}
+$('#mobile-search').onclick=()=>expandSearch($('#mobile-search').getAttribute('aria-expanded')!=='true');
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape' && !$('#dialog').open && $('#mobile-search').offsetWidth && $('#mobile-search').getAttribute('aria-expanded')==='true'){
+    expandSearch(false);
+    return;
+  }
+  if(event.key!=='/'||event.ctrlKey||event.metaKey||event.altKey||$('#dialog').open||event.target.matches('input,textarea,[contenteditable]'))return;
+  event.preventDefault();
+  if($('#mobile-search').offsetWidth)expandSearch(true);
+  else $('#search').focus();
+});
+document.addEventListener('scroll',()=>{
+  $('.back-top').hidden=window.scrollY<window.innerHeight*.7;
+},{passive:true});
 latestEdition().then(n=>{edition=n;updateEditionLabel();render();ensureFull(n).catch(()=>{});loadAuxiliary().then(()=>{if(directory)render();else if(!savedOnly&&!focusOnly)$('#supplements').innerHTML=supplements($('#search').value.trim().toLowerCase());}).catch(()=>{});}).catch(()=>{$('#result-count').textContent='日报加载失败，请刷新重试。';$('#empty').hidden=false;$('#empty').textContent='暂时无法连接新闻服务。';});
 let auxiliaryPromise;
 function loadAuxiliary(){return auxiliaryPromise||(auxiliaryPromise=Promise.all([get('api/sources.json'),get('api/source-health.json').catch(()=>[]),get('api/social-status.json').catch(()=>({})),get('api/social-posts.json').catch(()=>[])]).then(([s,h,ss,sp])=>{sources=s.sources;health=h;socialStatus=ss;socialPosts=sp;}).catch(error=>{auxiliaryPromise=null;throw error;}));}
@@ -267,7 +430,7 @@ document.addEventListener('click',async e=>{
   const page=e.target.closest('[data-page]'),jump=e.target.closest('[data-jump]');
   if(page||jump){currentPage=page?Number(page.dataset.page):Math.max(1,Math.min(Number(jump.dataset.jump),Math.trunc(Number($('#page-number').value))||1));await render();$('#articles').scrollIntoView({block:'start'});return;}
   const morningLink=e.target.closest('#morning a[href^="#"]');
-  if(morningLink){e.preventDefault();const switched=readingMode!=='events'||trackingOnly;readingMode='events';trackingOnly=false;const id=morningLink.getAttribute('href').slice(1);const existing=document.getElementById(id);if(existing&&!switched){existing.scrollIntoView({block:'start',behavior:'instant'});return;}try{await ensureFull();}catch{notify('该事件索引暂未加载，请重试');return;}const events=(edition.events||[]).filter(a=>category==='全部'||a.category===category||a.categories?.includes(category));const at=events.findIndex(a=>a.id===id);if(at<0)return;focusOnly=false;currentPage=Math.floor(at/PAGE_SIZE)+1;pageSignature=JSON.stringify([edition.date,edition.revision,category,savedOnly,focusOnly,directory,readingMode,trackingOnly,$('#search').value]);await render(id);}
+  if(morningLink){e.preventDefault();const switched=readingMode!=='events'||trackingOnly;readingMode='events';trackingOnly=false;const id=morningLink.getAttribute('href').slice(1);const existing=document.getElementById(id);if(existing&&!switched){locateEvent(existing);return;}try{await ensureFull();}catch{notify('该事件索引暂未加载，请重试');return;}const events=(edition.events||[]).filter(a=>category==='全部'||a.category===category||a.categories?.includes(category));const at=events.findIndex(a=>a.id===id);if(at<0)return;focusOnly=false;currentPage=Math.floor(at/PAGE_SIZE)+1;pageSignature=JSON.stringify([edition.date,edition.revision,category,savedOnly,focusOnly,directory,readingMode,trackingOnly,$('#search').value]);await render(id);}
 });
 
 function enterEvents(tracking=false){readingMode='events';trackingOnly=tracking;savedOnly=false;directory=false;focusOnly=false;render().then(()=>readerTransition());}
@@ -343,7 +506,7 @@ async function openStory(id){
     const latest=timeline[0]?.reports[0];
     const related=(story.relations||[]).filter(r=>r.date<=asOf);
     const report=r=>`<div class="dossier-report"><div class="dossier-source"><span>${esc(r.source_name||name(r.source_id))}</span><time>${date(r.published_at)}</time></div><h4>${link(r)}</h4>${r.title_zh&&r.title!==r.title_zh?`<p class="dossier-original">${esc(r.title)}</p>`:''}<p>${esc(r.summary_zh||r.feed_excerpt||'')}</p><button class="report-save" data-save="${esc(r.id)}">${saved.has(r.id)?'已收藏':'收藏报道'}</button></div>`;
-    $('#dialog-content').innerHTML=`<section class="event-dossier theme-${themes[latest?.category]?.[0]||'world'}"><div class="dossier-heading"><span class="eyebrow">THE DEVELOPING STORY</span><h2>${esc(local?.title||story.title)}</h2><div class="dossier-stats"><span><b>${timeline.length}</b> 期追踪</span><span><b>${reports.length}</b> 篇报道</span><span>${esc(story.first_seen)} — ${esc(timeline[0]?.date||asOf)}</span></div></div><p class="dossier-lead">${esc(latest?.summary_zh||latest?.feed_excerpt||'')}</p>${local?topicLinks(local):''}<details class="dossier-disclosure"><summary>背景与延伸阅读 <span>展开 ＋</span></summary><div id="story-background"><p class="background-loading">正在翻阅背景资料…</p></div></details><details class="dossier-disclosure"><summary>各方说法与原始材料 <span>展开 ＋</span></summary>${claimsPanel(local,reports)}<div id="story-evidence"></div></details><h3 class="timeline-title">报道与时间线</h3><p class="dossier-caption">按刊期整理各来源报道，保留不同说法与报道时间。</p><div class="event-timeline">${timeline.map((p,i)=>`<details class="timeline-day" ${i===0?'open':''}><summary><time>${esc(p.date)}</time><span>${p.reports.length} 篇报道</span><b>＋</b></summary>${p.reports.map(report).join('')}</details>`).join('')}</div>${related.length?`<section class="event-connections"><h3>事件之间</h3>${related.map(r=>`<article><button data-story="${esc(r.target)}">${esc(r.title)} ↗</button><p class="connection-label">报道中的关联线索</p><blockquote>${esc(r.evidence)}</blockquote><a href="${safe(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.source_name)} · ${esc(r.date)} ↗</a></article>`).join('')}</section>`:''}</section>`;
+    $('#dialog-content').innerHTML=`<section class="event-dossier theme-${themes[latest?.category]?.[0]||'world'}"><div class="dossier-heading"><span class="eyebrow">THE DEVELOPING STORY</span><h2>${esc(local?.title||story.title)}</h2><div class="dossier-stats"><span><b>${timeline.length}</b> 期追踪</span><span><b>${reports.length}</b> 篇报道</span><span>${esc(story.first_seen)}${story.first_seen!==(timeline[0]?.date||asOf)?' — '+esc(timeline[0]?.date||asOf):''}</span></div></div><p class="dossier-lead">${esc(latest?.summary_zh||latest?.feed_excerpt||'')}</p>${local?topicLinks(local):''}<details class="dossier-disclosure"><summary>背景与延伸阅读 <span>＋</span></summary><div id="story-background"><p class="background-loading">正在翻阅背景资料…</p></div></details><details class="dossier-disclosure"><summary>各方说法与原始材料 <span>＋</span></summary>${claimsPanel(local,reports)}<div id="story-evidence"></div></details><h3 class="timeline-title">报道与时间线</h3><p class="dossier-caption">按刊期整理各来源报道，保留不同说法与报道时间。</p><div class="event-timeline">${timeline.map((p,i)=>`<details class="timeline-day" ${i===0?'open':''}><summary><time>${esc(p.date)}</time><span>${p.reports.length} 篇报道</span><b>＋</b></summary>${p.reports.map(report).join('')}</details>`).join('')}</div>${related.length?`<section class="event-connections"><h3>事件之间</h3>${related.map(r=>`<article><button data-story="${esc(r.target)}">${esc(r.title)} ↗</button><p class="connection-label">报道中的关联线索</p><blockquote>${esc(r.evidence)}</blockquote><a href="${safe(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.source_name)} · ${esc(r.date)} ↗</a></article>`).join('')}</section>`:''}</section>`;
     loadBackground(story,asOf,request);
     loadEvidence(story,asOf,request);
   }catch{if(request===dossierRequest&&$('#dialog').open)$('#dialog-content').innerHTML=`<h2>事件档案暂未加载</h2><p>可返回日报，在“逐篇报道”中查阅各家来源。</p><button data-story="${esc(id)}">重新读取档案</button>`;}
