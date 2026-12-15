@@ -1,68 +1,5 @@
 [
   {
-    "id": "f9ea762ec3f129bf",
-    "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-30T16:02:00+00:00",
-    "feed_excerpt": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Lenny Rachitsky"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
-    "id": "84fdaa7ff5403b19",
-    "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-    "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-30T13:04:13+00:00",
-    "feed_excerpt": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Claire Vo"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
-    "id": "b1a544f2fdbeb24f",
-    "title": "Be brief. Be brilliant. Be gone.",
-    "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-12-01T14:03:50+00:00",
-    "feed_excerpt": "How to communicate effectively to executives in high-stakes situations",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Yue Zhao"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
     "id": "a6af59a118bb8dc4",
     "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
     "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
@@ -238,6 +175,48 @@
     "category": "科技与 AI",
     "published_at": "2026-12-13T13:31:59+00:00",
     "feed_excerpt": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Lenny Rachitsky"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
+    "id": "0dae96d6ef66b039",
+    "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+    "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-15T13:31:52+00:00",
+    "feed_excerpt": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Lenny Rachitsky"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
+    "id": "eb351e2a25903df0",
+    "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-14T16:01:57+00:00",
+    "feed_excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
     "summary": "",
     "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
     "date_precision": "timestamp",

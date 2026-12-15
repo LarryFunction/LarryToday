@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-15",
+  "checked_at": "2026-12-15T16:44:25.138924+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "英国指控俄罗斯对英国能源行业发动网络攻击",
+      "article_ids": [
+        "926d73d337ff90f2",
+        "1f0bb31d8b9a6c4f",
+        "d1a0bc969f23d851",
+        "af8e00cd5cc9d9a9",
+        "f44151a01eab4191",
+        "f8f20fbec55b5457",
+        "e0f064bdd0abb56c",
+        "758949de3a42620c"
+      ],
+      "priority_score": 29,
+      "materials": [],
+      "searches": [
+        {
+          "query": "British leader Russia was behind cyberattack UK energy sector June official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 7
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "以色列新政府批准设立10月7日哈马斯袭击事件调查委员会",
+      "article_ids": [
+        "77757f9dbee33499",
+        "3c6fe79f207d7f4e",
+        "1fce51451e9b8508",
+        "8b4b3a03fe794aa5",
+        "e07d32ee3858e92f",
+        "124bcd90537a5eb8",
+        "e21f6864519ef88d"
+      ],
+      "priority_score": 28,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Israel Starts Oct Inquiry Including Into Netanyahu s Actions Before official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "澳大利亚悉尼邦迪海滩光明节枪击案一周年悼念",
+      "article_ids": [
+        "0ae50140faae47be",
+        "94fd469e465689e5",
+        "d97f51bcf396671c",
+        "de743ea7f991abf5",
+        "00e1f6d501bf612a"
+      ],
+      "priority_score": 20,
+      "materials": [],
+      "searches": [
+        {
+          "query": "L Australie rend hommage aux victimes de l attentat antis mite de la plage de Bondi Sydney official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 9,
+  "attempts": 1
+}

@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-14T10:39:04.401518+00:00",
+  "attempted_at": "2026-12-15T16:38:34.557427+00:00",
   "sources": [
     {
       "id": "guardian-0",
@@ -9,15 +9,15 @@
       "category": "国际政治",
       "url": "https://www.theguardian.com/world/rss",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.349250+00:00",
-      "last_success": "2026-12-14T10:37:41.349250+00:00",
+      "checked_at": "2026-12-15T16:37:38.634555+00:00",
+      "last_success": "2026-12-15T16:37:38.634555+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T10:05:14+00:00",
+      "latest_article": "2026-12-15T16:13:42+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "bbc-1",
@@ -27,15 +27,15 @@
       "category": "国际政治",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.350123+00:00",
-      "last_success": "2026-12-14T10:37:41.350123+00:00",
+      "checked_at": "2026-12-15T16:37:38.635245+00:00",
+      "last_success": "2026-12-15T16:37:38.635245+00:00",
       "ok": true,
       "state": "available",
-      "count": 22,
-      "latest_article": "2026-12-14T10:30:41+00:00",
+      "count": 24,
+      "latest_article": "2026-12-15T15:28:02+00:00",
       "item_limit": 24,
-      "limit_reached": false,
-      "latest_day": "2026-12-14"
+      "limit_reached": true,
+      "latest_day": "2026-12-15"
     },
     {
       "id": "france24-2",
@@ -45,15 +45,15 @@
       "category": "国际政治",
       "url": "https://www.france24.com/en/rss",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.350653+00:00",
-      "last_success": "2026-12-14T10:37:41.350653+00:00",
+      "checked_at": "2026-12-15T16:37:38.635578+00:00",
+      "last_success": "2026-12-15T16:37:38.635578+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T10:27:49+00:00",
+      "latest_article": "2026-12-15T15:59:43+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "fed-3",
@@ -63,8 +63,8 @@
       "category": "经济与投资",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.351165+00:00",
-      "last_success": "2026-12-14T10:37:41.351165+00:00",
+      "checked_at": "2026-12-15T16:37:38.635858+00:00",
+      "last_success": "2026-12-15T16:37:38.635858+00:00",
       "ok": true,
       "state": "available",
       "count": 20,
@@ -81,15 +81,15 @@
       "category": "科学与探索",
       "url": "https://www.nasa.gov/feed/",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.352137+00:00",
-      "last_success": "2026-12-14T10:37:41.352137+00:00",
+      "checked_at": "2026-12-15T16:37:38.636106+00:00",
+      "last_success": "2026-12-15T16:37:38.636106+00:00",
       "ok": true,
       "state": "available",
       "count": 10,
-      "latest_article": "2026-12-14T05:05:00+00:00",
+      "latest_article": "2026-12-15T16:32:13+00:00",
       "item_limit": 24,
       "limit_reached": false,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "guardian-5",
@@ -99,15 +99,15 @@
       "category": "科技与 AI",
       "url": "https://www.theguardian.com/technology/rss",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.445652+00:00",
-      "last_success": "2026-12-14T10:37:41.445652+00:00",
+      "checked_at": "2026-12-15T16:37:38.759878+00:00",
+      "last_success": "2026-12-15T16:37:38.759878+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T09:35:13+00:00",
+      "latest_article": "2026-12-15T16:08:57+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "guardian-6",
@@ -117,15 +117,15 @@
       "category": "经济与投资",
       "url": "https://www.theguardian.com/business/rss",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.501429+00:00",
-      "last_success": "2026-12-14T10:37:41.501429+00:00",
+      "checked_at": "2026-12-15T16:37:38.764166+00:00",
+      "last_success": "2026-12-15T16:37:38.764166+00:00",
       "ok": true,
       "state": "available",
-      "count": 19,
-      "latest_article": "2026-12-13T12:00:05+00:00",
+      "count": 18,
+      "latest_article": "2026-12-15T13:55:23+00:00",
       "item_limit": 24,
       "limit_reached": false,
-      "latest_day": "2026-12-13"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "guardian-7",
@@ -135,15 +135,15 @@
       "category": "环境与气候",
       "url": "https://www.theguardian.com/environment/rss",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.527718+00:00",
-      "last_success": "2026-12-14T10:37:41.527718+00:00",
+      "checked_at": "2026-12-15T16:37:38.792704+00:00",
+      "last_success": "2026-12-15T16:37:38.792704+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T09:03:06+00:00",
+      "latest_article": "2026-12-15T16:23:34+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "guardian-8",
@@ -153,15 +153,15 @@
       "category": "社会与文化",
       "url": "https://www.theguardian.com/culture/rss",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.561691+00:00",
-      "last_success": "2026-12-14T10:37:41.561691+00:00",
+      "checked_at": "2026-12-15T16:37:38.827683+00:00",
+      "last_success": "2026-12-15T16:37:38.827683+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-11T20:24:34+00:00",
+      "latest_article": "2026-12-15T14:00:02+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-11"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "nyt-9",
@@ -171,15 +171,15 @@
       "category": "国际政治",
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.574059+00:00",
-      "last_success": "2026-12-14T10:37:41.574059+00:00",
+      "checked_at": "2026-12-15T16:37:38.831813+00:00",
+      "last_success": "2026-12-15T16:37:38.831813+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T10:24:58+00:00",
+      "latest_article": "2026-12-15T16:29:07+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "nyt-10",
@@ -189,15 +189,15 @@
       "category": "科技与 AI",
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.587891+00:00",
-      "last_success": "2026-12-14T10:37:41.587891+00:00",
+      "checked_at": "2026-12-15T16:37:38.870228+00:00",
+      "last_success": "2026-12-15T16:37:38.870228+00:00",
       "ok": true,
       "state": "available",
-      "count": 24,
-      "latest_article": "2026-12-14T10:01:39+00:00",
+      "count": 21,
+      "latest_article": "2026-12-15T13:59:20+00:00",
       "item_limit": 24,
-      "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "limit_reached": false,
+      "latest_day": "2026-12-15"
     },
     {
       "id": "npr-11",
@@ -207,15 +207,15 @@
       "category": "国际政治",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.613801+00:00",
-      "last_success": "2026-12-14T10:37:41.613801+00:00",
+      "checked_at": "2026-12-15T16:37:38.903772+00:00",
+      "last_success": "2026-12-15T16:37:38.903772+00:00",
       "ok": true,
       "state": "available",
       "count": 10,
-      "latest_article": "2026-12-14T06:46:24+00:00",
+      "latest_article": "2026-12-15T13:58:16+00:00",
       "item_limit": 24,
       "limit_reached": false,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "pbs-12",
@@ -225,15 +225,15 @@
       "category": "国际政治",
       "url": "https://www.pbs.org/newshour/feeds/rss/world",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.623622+00:00",
-      "last_success": "2026-12-14T10:37:41.623622+00:00",
+      "checked_at": "2026-12-15T16:37:38.910188+00:00",
+      "last_success": "2026-12-15T16:37:38.910188+00:00",
       "ok": true,
       "state": "available",
       "count": 20,
-      "latest_article": "2026-12-13T23:16:05+00:00",
+      "latest_article": "2026-12-15T15:21:31+00:00",
       "item_limit": 24,
       "limit_reached": false,
-      "latest_day": "2026-12-13"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "dw-13",
@@ -243,15 +243,15 @@
       "category": "国际政治",
       "url": "https://rss.dw.com/rdf/rss-en-all",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.662072+00:00",
-      "last_success": "2026-12-14T10:37:41.662072+00:00",
+      "checked_at": "2026-12-15T16:37:38.971692+00:00",
+      "last_success": "2026-12-15T16:37:38.971692+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T10:06:00+00:00",
+      "latest_article": "2026-12-15T14:35:00+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "rfi-14",
@@ -261,15 +261,15 @@
       "category": "国际政治",
       "url": "https://www.rfi.fr/en/rss",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.712429+00:00",
-      "last_success": "2026-12-14T10:37:41.712429+00:00",
+      "checked_at": "2026-12-15T16:37:39.005850+00:00",
+      "last_success": "2026-12-15T16:37:39.005850+00:00",
       "ok": true,
       "state": "available",
-      "count": 17,
-      "latest_article": "2026-12-14T10:18:36+00:00",
+      "count": 21,
+      "latest_article": "2026-12-15T13:31:44+00:00",
       "item_limit": 24,
       "limit_reached": false,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "lemonde-15",
@@ -279,15 +279,15 @@
       "category": "国际政治",
       "url": "https://www.lemonde.fr/international/rss_full.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.737292+00:00",
-      "last_success": "2026-12-14T10:37:41.737292+00:00",
+      "checked_at": "2026-12-15T16:37:39.044729+00:00",
+      "last_success": "2026-12-15T16:37:39.044729+00:00",
       "ok": true,
       "state": "available",
       "count": 20,
-      "latest_article": "2026-12-14T10:30:06+00:00",
+      "latest_article": "2026-12-15T16:15:06+00:00",
       "item_limit": 24,
       "limit_reached": false,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "elpais-16",
@@ -297,15 +297,15 @@
       "category": "国际政治",
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.740571+00:00",
-      "last_success": "2026-12-14T10:37:41.740571+00:00",
+      "checked_at": "2026-12-15T16:37:39.089078+00:00",
+      "last_success": "2026-12-15T16:37:39.089078+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T10:21:35+00:00",
+      "latest_article": "2026-12-15T16:20:22+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "rthk-17",
@@ -315,15 +315,15 @@
       "category": "国际政治",
       "url": "https://rthk.hk/rthk/news/rss/c_expressnews_greaterchina.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.810032+00:00",
-      "last_success": "2026-12-14T10:37:41.810032+00:00",
+      "checked_at": "2026-12-15T16:37:39.097986+00:00",
+      "last_success": "2026-12-15T16:37:39.097986+00:00",
       "ok": true,
       "state": "available",
       "count": 20,
-      "latest_article": "2026-12-14T09:27:01+00:00",
+      "latest_article": "2026-12-15T15:16:14+00:00",
       "item_limit": 24,
       "limit_reached": false,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "scmp-18",
@@ -333,15 +333,15 @@
       "category": "国际政治",
       "url": "https://www.scmp.com/rss/91/feed",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.865021+00:00",
-      "last_success": "2026-12-14T10:37:41.865021+00:00",
+      "checked_at": "2026-12-15T16:37:39.113804+00:00",
+      "last_success": "2026-12-15T16:37:39.113804+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T10:35:27+00:00",
+      "latest_article": "2026-12-15T15:15:20+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "cna-19",
@@ -351,15 +351,15 @@
       "category": "国际政治",
       "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.915816+00:00",
-      "last_success": "2026-12-14T10:37:41.915816+00:00",
+      "checked_at": "2026-12-15T16:37:39.254084+00:00",
+      "last_success": "2026-12-15T16:37:39.254084+00:00",
       "ok": true,
       "state": "available",
       "count": 20,
-      "latest_article": "2026-12-14T10:03:20+00:00",
+      "latest_article": "2026-12-15T16:33:52+00:00",
       "item_limit": 24,
       "limit_reached": false,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "people-20",
@@ -369,8 +369,8 @@
       "category": "国际政治",
       "url": "https://www.people.com.cn/rss/politics.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:41.939130+00:00",
-      "last_success": "2026-12-14T10:37:41.939130+00:00",
+      "checked_at": "2026-12-15T16:37:39.485640+00:00",
+      "last_success": "2026-12-15T16:37:39.485640+00:00",
       "ok": true,
       "state": "stale",
       "count": 24,
@@ -387,7 +387,7 @@
       "category": "国际政治",
       "url": "https://www.chinadaily.com.cn/rss/china_rss.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:42.056130+00:00",
+      "checked_at": "2026-12-15T16:37:39.519076+00:00",
       "last_success": null,
       "ok": false,
       "state": "unavailable",
@@ -403,16 +403,16 @@
       "category": "国际政治",
       "url": "https://www.news.cn/politics/",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:42.345099+00:00",
-      "last_success": "2026-12-14T10:37:42.345099+00:00",
+      "checked_at": "2026-12-15T16:37:39.971685+00:00",
+      "last_success": "2026-12-15T16:37:39.971685+00:00",
       "article_errors": [],
       "ok": true,
       "state": "available",
       "count": 8,
-      "latest_article": "2026-12-14T01:13:53+00:00",
+      "latest_article": "2026-12-15T05:40:52+00:00",
       "item_limit": 8,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "openai-news-23",
@@ -422,15 +422,15 @@
       "category": "科技与 AI",
       "url": "https://openai.com/news/rss.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:42.478678+00:00",
-      "last_success": "2026-12-14T10:37:42.478678+00:00",
+      "checked_at": "2026-12-15T16:37:40.056753+00:00",
+      "last_success": "2026-12-15T16:37:40.056753+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-11T19:00:00+00:00",
+      "latest_article": "2026-12-15T06:00:00+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-11"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "arxiv-24",
@@ -440,15 +440,15 @@
       "category": "科技与 AI",
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:42.571663+00:00",
-      "last_success": "2026-12-14T10:37:42.571663+00:00",
+      "checked_at": "2026-12-15T16:37:40.173947+00:00",
+      "last_success": "2026-12-15T16:37:40.173947+00:00",
       "ok": true,
       "state": "available",
       "count": 200,
-      "latest_article": "2026-12-14T05:00:00+00:00",
+      "latest_article": "2026-12-15T05:00:00+00:00",
       "item_limit": 200,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "nature-25",
@@ -458,15 +458,15 @@
       "category": "科学与探索",
       "url": "https://www.nature.com/nature.rss",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:42.724084+00:00",
-      "last_success": "2026-12-14T10:37:42.724084+00:00",
+      "checked_at": "2026-12-15T16:37:40.305531+00:00",
+      "last_success": "2026-12-15T16:37:40.305531+00:00",
       "ok": true,
       "state": "date_only",
       "count": 24,
       "latest_article": null,
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-12"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "un-news-26",
@@ -476,15 +476,13 @@
       "category": "国际政治",
       "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:42.803997+00:00",
+      "checked_at": "2026-12-15T16:37:40.336858+00:00",
       "last_success": "2026-12-14T10:37:42.803997+00:00",
-      "ok": true,
-      "state": "available",
-      "count": 24,
-      "latest_article": "2026-12-13T12:00:00+00:00",
-      "item_limit": 24,
-      "limit_reached": true,
-      "latest_day": "2026-12-13"
+      "ok": false,
+      "state": "unavailable",
+      "error": "ParseError",
+      "error_kind": "parse_or_validation",
+      "http_status": null
     },
     {
       "id": "aljazeera-27",
@@ -494,15 +492,15 @@
       "category": "国际政治",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:42.941953+00:00",
-      "last_success": "2026-12-14T10:37:42.941953+00:00",
+      "checked_at": "2026-12-15T16:37:40.343431+00:00",
+      "last_success": "2026-12-15T16:37:40.343431+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T09:54:45+00:00",
+      "latest_article": "2026-12-15T16:32:22+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "chinanews-china",
@@ -512,15 +510,15 @@
       "category": "国际政治",
       "url": "https://www.chinanews.com.cn/rss/china.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:43.048709+00:00",
-      "last_success": "2026-12-14T10:37:43.048709+00:00",
+      "checked_at": "2026-12-15T16:37:40.442364+00:00",
+      "last_success": "2026-12-15T16:37:40.442364+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T10:29:05+00:00",
+      "latest_article": "2026-12-15T16:04:50+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "chinanews-finance",
@@ -530,15 +528,15 @@
       "category": "经济与投资",
       "url": "https://www.chinanews.com.cn/rss/finance.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:43.725390+00:00",
-      "last_success": "2026-12-14T10:37:43.725390+00:00",
+      "checked_at": "2026-12-15T16:37:40.659856+00:00",
+      "last_success": "2026-12-15T16:37:40.659856+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T10:28:19+00:00",
+      "latest_article": "2026-12-15T14:36:35+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "chinanews-world",
@@ -548,15 +546,15 @@
       "category": "国际政治",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:43.900390+00:00",
-      "last_success": "2026-12-14T10:37:43.900390+00:00",
+      "checked_at": "2026-12-15T16:37:40.997188+00:00",
+      "last_success": "2026-12-15T16:37:40.997188+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T10:30:17+00:00",
+      "latest_article": "2026-12-15T15:42:37+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "chinanews-culture",
@@ -566,15 +564,15 @@
       "category": "社会与文化",
       "url": "https://www.chinanews.com.cn/rss/culture.xml",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:43.958020+00:00",
-      "last_success": "2026-12-14T10:37:43.958020+00:00",
+      "checked_at": "2026-12-15T16:37:41.030647+00:00",
+      "last_success": "2026-12-15T16:37:41.030647+00:00",
       "ok": true,
       "state": "available",
       "count": 24,
-      "latest_article": "2026-12-14T10:00:54+00:00",
+      "latest_article": "2026-12-15T13:51:39+00:00",
       "item_limit": 24,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "arxiv-lg",
@@ -584,15 +582,15 @@
       "category": "科技与 AI",
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:44.059769+00:00",
-      "last_success": "2026-12-14T10:37:44.059769+00:00",
+      "checked_at": "2026-12-15T16:37:41.090511+00:00",
+      "last_success": "2026-12-15T16:37:41.090511+00:00",
       "ok": true,
       "state": "available",
       "count": 200,
-      "latest_article": "2026-12-14T05:00:00+00:00",
+      "latest_article": "2026-12-15T05:00:00+00:00",
       "item_limit": 200,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "arxiv-cv",
@@ -602,15 +600,15 @@
       "category": "科技与 AI",
       "url": "https://rss.arxiv.org/rss/cs.CV",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:44.061795+00:00",
-      "last_success": "2026-12-14T10:37:44.061795+00:00",
+      "checked_at": "2026-12-15T16:37:41.183871+00:00",
+      "last_success": "2026-12-15T16:37:41.183871+00:00",
       "ok": true,
       "state": "available",
       "count": 200,
-      "latest_article": "2026-12-14T05:00:00+00:00",
+      "latest_article": "2026-12-15T05:00:00+00:00",
       "item_limit": 200,
       "limit_reached": true,
-      "latest_day": "2026-12-14"
+      "latest_day": "2026-12-15"
     },
     {
       "id": "arxiv-cl",
@@ -620,15 +618,15 @@
       "category": "科技与 AI",
       "url": "https://rss.arxiv.org/rss/cs.CL",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:44.143496+00:00",
-      "last_success": "2026-12-14T10:37:44.143496+00:00",
+      "checked_at": "2026-12-15T16:37:41.227497+00:00",
+      "last_success": "2026-12-15T16:37:41.227497+00:00",
       "ok": true,
       "state": "available",
-      "count": 149,
-      "latest_article": "2026-12-14T05:00:00+00:00",
+      "count": 200,
+      "latest_article": "2026-12-15T05:00:00+00:00",
       "item_limit": 200,
-      "limit_reached": false,
-      "latest_day": "2026-12-14"
+      "limit_reached": true,
+      "latest_day": "2026-12-15"
     },
     {
       "id": "lenny-newsletter",
@@ -638,16 +636,16 @@
       "category": "科技与 AI",
       "url": "https://www.lennysnewsletter.com/feed",
       "enabled": true,
-      "checked_at": "2026-12-14T10:37:44.176899+00:00",
-      "last_success": "2026-12-14T10:37:44.176899+00:00",
+      "checked_at": "2026-12-15T16:37:41.278912+00:00",
+      "last_success": "2026-12-15T16:37:41.278912+00:00",
       "ok": true,
       "state": "available",
       "count": 20,
-      "latest_article": "2026-12-13T13:31:59+00:00",
+      "latest_article": "2026-12-15T13:31:52+00:00",
       "item_limit": 24,
       "limit_reached": false,
-      "latest_day": "2026-12-13"
+      "latest_day": "2026-12-15"
     }
   ],
-  "count": 308
+  "count": 986
 }
