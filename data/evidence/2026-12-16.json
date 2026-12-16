@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16",
+  "checked_at": "2026-12-16T10:17:15.516567+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "甘肃会宁震区仍可能发生余震 冬季地震避险应对指南请收好",
+      "article_ids": [
+        "0c7fdf42b05f8cd1"
+      ],
+      "priority_score": 12,
+      "materials": [],
+      "searches": [
+        {
+          "query": "甘肃会宁震区仍可能发生余震 冬季地震避险应对指南请收好 official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "俄乌启动战争以来最大规模换俘",
+      "article_ids": [
+        "293c17ada0fe1734"
+      ],
+      "priority_score": 12,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Russia Ukraine begin largest prisoner exchange war official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "教皇利奥警告AI战争风险及外太空军事化",
+      "article_ids": [
+        "2be0c5625cd72db6"
+      ],
+      "priority_score": 12,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Pope Leo decries dangers AI warfare outer space militarisation official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 10,
+  "attempts": 1
+}
