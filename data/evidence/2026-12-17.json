@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-17",
+  "checked_at": "2026-12-17T03:19:32.919641+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "特朗普在迈阿密G20峰会期间就乌克兰和平问题质疑泽连斯基并主张扩大人工智能监管",
+      "article_ids": [
+        "11fddc666dd201ae",
+        "ec3390fa92e16b6e",
+        "9561daf9bac50142",
+        "ba20ccca8140841a",
+        "e4e8f0d32889ff79",
+        "7c1aed1a3cbc6ac0",
+        "a85c717d45d24582",
+        "8900a59981467e2a",
+        "8f858912e695f758",
+        "d7ccbeea819e3f5c"
+      ],
+      "priority_score": 34,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Macron rebukes Trump over Ukraine remarks Zelenskyy seeks missile defense help Paris official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "迈阿密G20峰会",
+      "article_ids": [
+        "96533e18be44baf3",
+        "a43c2aaa30947b6e",
+        "91acc234f482cf34",
+        "7a37b1021ee51bee",
+        "0590d06fae23af05",
+        "ba8490f401e28420",
+        "fdf257cb22d2b4b4",
+        "751a9a2c623a52f9",
+        "941a43f4fdd93185",
+        "d8baebf6c6f83bf4",
+        "2e47cb550ba5c43d",
+        "aaf741778e6bf852",
+        "7248b4b9fedb0959",
+        "6a224a460542540b",
+        "03871bd09af82aab",
+        "907ffc402dbfe4b8",
+        "19bedf487902f799",
+        "40bb198d7bfffecf",
+        "2186d160e5c36550",
+        "55f2e16afb459d1f",
+        "bf6caed1b0fbb7bf"
+      ],
+      "priority_score": 33,
+      "materials": [],
+      "searches": [
+        {
+          "query": "World Leaders Push Back Trump Policies G Summit official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "欧盟与印度签署自由贸易协定",
+      "article_ids": [
+        "d40b937e4180e05a",
+        "10e55f6cea86b500",
+        "118e3103d84869ee",
+        "f8ddb38950ed4695",
+        "98a5348f41cd6250"
+      ],
+      "priority_score": 28,
+      "materials": [],
+      "searches": [
+        {
+          "query": "EU India sign mother all trade deals' official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 11,
+  "attempts": 1
+}
