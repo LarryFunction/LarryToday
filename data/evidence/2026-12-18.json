@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-18",
+  "checked_at": "2026-12-18T02:11:37.893832+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "美国国会推翻特朗普对爱泼斯坦案文件法案的否决",
+      "article_ids": [
+        "2752c02950d987ae",
+        "1bcc26730cddf72f",
+        "366d58deb72b2568",
+        "c874c9b96e989124",
+        "7433af8519ad72c0",
+        "64676b3e24e6051c",
+        "59c1762ce92593d3",
+        "5428409bd64e1557",
+        "447abfa1f3871d64",
+        "70ebb02f194adb2a"
+      ],
+      "priority_score": 31,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Trump blasts Congress overriding Epstein files bill official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "特朗普否决要求公开爱泼斯坦案文件的法案",
+      "article_ids": [
+        "3fee4dca5d7516ad",
+        "9459b75d340ec11d",
+        "072561016cd4095b",
+        "cce5e86fb37bc7eb",
+        "5fb3ab95932136e5",
+        "90cc95155ad05eb1"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Trump claims will veto Epstein bill again again' official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "美国商务部长卢特尼克就英伟达芯片对华出口管制在参议院听证会受质询",
+      "article_ids": [
+        "6022803ac3bc4c7f",
+        "ad44125aee917be1",
+        "a27edceed2a36f0d",
+        "a68faff0d1b13d7e",
+        "20db867a661cb205",
+        "4aabe6b5cf891da8",
+        "58aafdb2a0f05ea1"
+      ],
+      "priority_score": 22,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:nvidia.com Lutnick grilled US Senate over Nvidia scandal",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "Lutnick grilled US Senate over Nvidia scandal official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 10,
+  "attempts": 1
+}
