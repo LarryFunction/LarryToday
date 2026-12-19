@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-19",
+  "checked_at": "2026-12-19T02:06:04.263946+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "美国国会推翻特朗普对爱泼斯坦文件法案的否决",
+      "article_ids": [
+        "5641d8a496ab01cb",
+        "a5f1cd1011c79d98",
+        "19d5d88f27a3b815",
+        "4a201d6f9d470794",
+        "a1bbc6d02bcd0bda",
+        "10e7ff2737fac42d",
+        "cfa73e1ba53dd239",
+        "460e07b557bc5b4a",
+        "fc28896462fdfd6e",
+        "fc4eec59049231af",
+        "7dd4714951a4a282"
+      ],
+      "priority_score": 37,
+      "materials": [],
+      "searches": [
+        {
+          "query": "US Congress overrides Trump's Epstein veto humiliating rebuke official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "联合国安理会批准联黎部队从黎巴嫩撤离并延长部分任务",
+      "article_ids": [
+        "001c0c3c8a9d1376",
+        "2af18febf271853d",
+        "2d0e2758e0a175b1",
+        "112950f810608be6",
+        "48199f8ff47e2471",
+        "3c045cfaad12cb9a",
+        "23753c623e80f4b2"
+      ],
+      "priority_score": 25,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:un.org UN approves UNIFIL withdrawal Lebanon nearly years",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "UN approves UNIFIL withdrawal Lebanon nearly years official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "英国首相伯纳姆推动以参议院取代上议院",
+      "article_ids": [
+        "14a0ba106ebe2342",
+        "2531714e5ad13191",
+        "d680a6c3dd08e73e",
+        "0261bae98c80c336"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Burnham no royal rift King Charles over plan abolish UK House Lords official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 14,
+  "attempts": 1
+}
