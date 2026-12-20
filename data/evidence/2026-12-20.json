@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-20",
+  "checked_at": "2026-12-20T01:49:24.995718+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "以色列民众抗议艾森科特新政府并发生冲突",
+      "article_ids": [
+        "cd1c2115bf819fad",
+        "6dd5ec2a1bea1d30",
+        "f6a66887cf61ed66",
+        "c75243c26a0fa55d",
+        "80e70cdfd89954a2",
+        "625a36d57a9d4474"
+      ],
+      "priority_score": 21,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Israel protests turn violent Netanyahu calls toppling Eisenkot s government official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "罗马尼亚称俄罗斯无人机在黑海袭击商船",
+      "article_ids": [
+        "d4d299a5fe2315f5",
+        "d96b088a8d43bab9",
+        "f841ead6dcb4ef4a",
+        "9e4661032ffd110b",
+        "2a1c5efe4d0e01d2"
+      ],
+      "priority_score": 20,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Romania accuses Russia attacking three cargo ships Nato country's waters official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "媒体报道美国情报方面将塞尔维亚工厂致命爆炸归咎于俄罗斯",
+      "article_ids": [
+        "4de297e6d763ded9",
+        "f36a31157e803cbc",
+        "549c63d6508df97e",
+        "31491ad89360e781",
+        "900af532535d6610"
+      ],
+      "priority_score": 20,
+      "materials": [],
+      "searches": [
+        {
+          "query": "US believes Russia was behind Serbia explosives factory blast New York Times official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 11,
+  "attempts": 1
+}

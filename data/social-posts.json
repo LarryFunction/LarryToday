@@ -1,26 +1,5 @@
 [
   {
-    "id": "a6af59a118bb8dc4",
-    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
-    "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-12-05T17:02:08+00:00",
-    "feed_excerpt": "Community Wisdom 308",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Kiyani"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
     "id": "baa46e3bd8cd3dcc",
     "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
     "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
@@ -243,6 +222,27 @@
     "date_precision": "timestamp",
     "authors": [
       "Lenny Rachitsky"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
+    "id": "90b3c1c63b3e1fdf",
+    "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-19T16:10:03+00:00",
+    "feed_excerpt": "Community Wisdom 310",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Kiyani"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",
