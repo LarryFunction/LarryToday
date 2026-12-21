@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-21",
+  "checked_at": "2026-12-21T01:59:57.773832+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "乌克兰称袭击克里米亚大桥",
+      "article_ids": [
+        "fc8391569c14dff5",
+        "56ecb3b5cf986eeb",
+        "ce8486a07557196c",
+        "3959aab0cc89360b",
+        "1c96e54016d8379c",
+        "6ce64278ddd02f00",
+        "b8f78eb22c963b6d",
+        "6d2b35fe7ed31ed5"
+      ],
+      "priority_score": 40,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Russian shelling kills Ukraine attacks landmark Crimea bridge official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "以色列特拉维夫反新政府示威演变为暴力",
+      "article_ids": [
+        "057b6bbcc77ae3d9",
+        "d86454356cebf984",
+        "03e6a66f748ed0ef",
+        "233d4668b4e52273",
+        "4a270f396e9b69fd",
+        "b0897459b50d50a2",
+        "49a05dd30ac7482f",
+        "1ed118908a3f59c3",
+        "bea95d0241933b36",
+        "6299a9e563a82e9b",
+        "a736d71eeb3e87ec",
+        "ee17b3b0c9c8f52c"
+      ],
+      "priority_score": 36,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Israel s PM Eisenkot condemns anti-government protest turned violent official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "黎巴嫩真主党支持者在贝鲁特举行大规模反政府抗议",
+      "article_ids": [
+        "4a891e054e48a71c",
+        "399748b67a3cac3a",
+        "31427db9c09ca8fd",
+        "f670601957d1b457",
+        "89a53e119fa4c38c",
+        "af12d36c929ea0e9",
+        "96fc6ea961e2471d",
+        "ae18963e7629ffb1"
+      ],
+      "priority_score": 29,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Hezbollah supporters stream into Beirut biggest anti-government protest weeks official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 9,
+  "attempts": 1
+}
