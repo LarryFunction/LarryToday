@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-22",
+  "checked_at": "2026-12-22T03:53:18.589385+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "英国男子菲利普·杨迷奸前妻并邀人施暴案宣判",
+      "article_ids": [
+        "073425c9d4aeea2f",
+        "1938be5f33721eba",
+        "47492e3232e9d5dc",
+        "be2d07f5598a2d0d",
+        "2c2722a6d9c33bcb",
+        "df8a93871e8c147f"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "UK man who raped wife Pelicot-like case handed minimum year jail term official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "联合国安理会推荐凯瑟琳·波拉德任临时负责人",
+      "article_ids": [
+        "e8150df04e782a00",
+        "8f9ec8f26d7133a4",
+        "9a1a07c27c725be3",
+        "6008dd37b45470aa",
+        "4c9e0f0358055175",
+        "f9f7c30976e7437f"
+      ],
+      "priority_score": 18,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:un.org United Nations Set Appoint Caretaker Leader Crisis Looms",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "United Nations Set Appoint Caretaker Leader Crisis Looms official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "法国外长巴罗短暂进入加沙地带",
+      "article_ids": [
+        "1f86ea918a2ae7ca",
+        "9f110c9772914bd4",
+        "6ee0431167bbbf05"
+      ],
+      "priority_score": 17,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Jean-No l Barrot effectue une entr e courte mais symbolique dans la bande de Gaza official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 10,
+  "attempts": 1
+}
