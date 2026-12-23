@@ -1,5 +1,26 @@
 [
   {
+    "id": "0ebb2bce86ef845a",
+    "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+    "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-22T13:31:57+00:00",
+    "feed_excerpt": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Lenny Rachitsky"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
     "id": "6c6c35da222c52f5",
     "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
     "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
@@ -390,27 +411,6 @@
     "date_precision": "timestamp",
     "authors": [
       "Lenny Rachitsky"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
-    "id": "e219ea6f8fe83836",
-    "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
-    "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-28T21:00:32+00:00",
-    "feed_excerpt": "Community Wisdom 307",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Kiyani"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",
