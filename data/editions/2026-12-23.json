@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T03:24:31.330551+00:00",
+  "updated_at": "2026-12-23T06:35:51.966817+00:00",
   "mode": "live",
   "sources_status": [
     {
@@ -649,46 +649,47 @@
   ],
   "comparisons": [],
   "ai_status": {
-    "state": "partial",
+    "state": "complete",
     "model": "deepseek-flash",
-    "enriched": 0,
+    "enriched": 6,
     "cached": 0,
     "failed": 0,
     "reviewed": 0,
-    "budget_exhausted": false,
-    "processed_at": "2026-12-23T03:15:29.428246+00:00",
-    "basic_translated": 856,
-    "basic_cached": 10,
-    "planned_tokens": 370000,
-    "morning_selected": 7,
+    "budget_exhausted": true,
+    "processed_at": "2026-12-23T06:34:24.080364+00:00",
+    "basic_translated": 3,
+    "basic_cached": 959,
+    "planned_tokens": 60000,
+    "semantic_event_groups": 32,
+    "morning_selected": 8,
     "comparison_candidates": 12,
     "comparison_cached": 0,
     "comparison_state": "partial",
-    "remaining": 3,
-    "detailed_remaining": 965,
+    "remaining": 0,
+    "detailed_remaining": 959,
     "usage": {
-      "calls": 147,
+      "calls": 13,
       "retries": 0,
-      "prompt_tokens": 138040,
-      "completion_tokens": 63127,
+      "prompt_tokens": 36503,
+      "completion_tokens": 11436,
       "missing_usage": 0,
       "reasoning_tokens": 0,
       "stages": {
         "edit": {
-          "calls": 146,
-          "prompt_tokens": 135103,
-          "completion_tokens": 62318
+          "calls": 12,
+          "prompt_tokens": 33519,
+          "completion_tokens": 10528
         },
         "compare": {
           "calls": 1,
-          "prompt_tokens": 2937,
-          "completion_tokens": 809
+          "prompt_tokens": 2984,
+          "completion_tokens": 908
         }
       }
     },
     "token_budget": 500000,
-    "accounted_tokens": 201167,
-    "opening_daily_usage": 0,
+    "accounted_tokens": 249106,
+    "opening_daily_usage": 201167,
     "budget_basis": "UTF-8 bytes + framing + max output reserved before every attempt; settled from provider usage when available; unknown attempts retain reservation. Not a billing guarantee."
   },
   "articles": [
@@ -725,7 +726,12 @@
       "section": "本期新闻",
       "title_zh": "艾森科特抵达海湖庄园首次会晤特朗普",
       "summary_zh": "报道称，以色列总理加迪·艾森科特已抵达美国总统特朗普位于海湖庄园的庄园与其会面。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-69725749f75eb158",
+        "title": "以色列总理艾森科特与特朗普首次会晤",
+        "evidence": "以色列总理加迪·艾森科特已抵达美国总统特朗普位于海湖庄园的庄园与其会面"
+      }
     },
     {
       "id": "b655fe2a4fcf2ba6",
@@ -802,10 +808,15 @@
       "title_zh": "朝鲜金正恩呼吁2027年进一步扩充核力量",
       "summary_zh": "朝鲜领导人金正恩呼吁扩充核力量，并誓言抵抗外部削弱其核武国家战略地位的企图。",
       "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7d8ee05068b2e061",
+        "title": "朝鲜领导人金正恩关于扩充核力量的讲话与措施",
+        "evidence": "朝鲜领导人金正恩呼吁扩充核力量，并誓言抵抗外部削弱其核武国家战略地位的企图。"
+      },
       "editorial_pick": {
-        "order": 1,
-        "reason": "朝鲜明确2027年扩核，牵动东北亚安全与核扩散风险",
-        "evidence": "朝鲜领导人金正恩呼吁扩充核力量",
+        "order": 0,
+        "reason": "朝鲜领导人呼吁扩充核力量，直接影响地区安全与全球防扩散。",
+        "evidence": "金正恩呼吁扩充核力量",
         "basis": "ai_shortlist"
       }
     },
@@ -845,7 +856,12 @@
       "section": "本期新闻",
       "title_zh": "标普因黄仁勋丑闻下调英伟达信用评级",
       "summary_zh": "标普全球将英伟达评级下调一档至“AA-”，称黄仁勋婚外情丑闻暴露治理缺陷，并再次引发芯片走私中国的关注。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-b6a7b9fbd821e3e6",
+        "title": "英伟达黄仁勋丑闻及公司危机",
+        "evidence": "标普全球将英伟达评级下调一档至“AA-”，称黄仁勋婚外情丑闻暴露治理缺陷"
+      }
     },
     {
       "id": "9a9e74c7b6e2da62",
@@ -950,7 +966,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普首次会见以色列新总理艾森科特",
       "summary_zh": "这是艾森科特接任以色列领导人后两人的首次会晤，特朗普称目前“没有立即计划”对伊朗发动新袭击。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5a60d1c96618d078",
+        "title": "以色列总理艾森科特在佛罗里达首次与特朗普会面",
+        "evidence": "这是艾森科特接任以色列领导人后两人的首次会晤"
+      }
     },
     {
       "id": "7eddae429c00ed86",
@@ -1051,7 +1072,12 @@
       "section": "本期新闻",
       "title_zh": "以色列新总理艾森科特首次会见特朗普，伊朗议题居重要位置",
       "summary_zh": "以色列新总理飞往佛罗里达，此行将为其与唐纳德·特朗普的关系定下基调。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5a60d1c96618d078",
+        "title": "以色列总理艾森科特在佛罗里达首次与特朗普会面",
+        "evidence": "以色列新总理飞往佛罗里达，此行将为其与唐纳德·特朗普的关系定下基调。"
+      }
     },
     {
       "id": "7344017913278c9b",
@@ -1154,7 +1180,12 @@
       "section": "本期新闻",
       "title_zh": "2000亿件，中国快递跑量又提质",
       "summary_zh": "国家邮政局监测数据显示，截至12月21日，今年我国快递业务量已突破2000亿件，创历史新高。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-484d4a2b7bf026f5",
+        "title": "中国2026年快递年业务量首次突破2000亿件",
+        "evidence": "今年我国快递业务量已突破2000亿件，创历史新高"
+      }
     },
     {
       "id": "88970e045ed29aa7",
@@ -1261,10 +1292,15 @@
       "title_zh": "基辅市长称俄在圣诞节停火前袭击基辅",
       "summary_zh": "乌克兰国家紧急服务局称，俄对乌南部城市扎波罗热的袭击致6人死亡、9人受伤，其中包括一名儿童。",
       "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-30381e362b2b4c9e",
+        "title": "俄乌在圣诞停火前后的军事行动",
+        "evidence": "基辅市长称俄在圣诞节停火前袭击基辅"
+      },
       "editorial_pick": {
-        "order": 0,
-        "reason": "节日停火前持续袭击致平民伤亡，冲突紧迫且影响直接",
-        "evidence": "俄对乌南部城市扎波罗热的袭击致6人死亡、9人受伤，其中包括一名儿童",
+        "order": 1,
+        "reason": "基辅市长称俄在圣诞停火前袭击基辅，造成平民伤亡，冲突升级紧迫。",
+        "evidence": "基辅市长称俄在圣诞节停火前袭击基辅",
         "basis": "ai_shortlist"
       }
     },
@@ -1300,7 +1336,10 @@
         ],
         "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "NASA将直播美国太空行走，修复热控问题并更换泵模块",
+      "summary_zh": "NASA将直播一系列美国太空行走，恢复国际空间站一条外部冷却回路的功能。",
+      "ai_level": "basic_translation"
     },
     {
       "id": "ab70c07f1d8ce0f9",
@@ -1438,7 +1477,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普任命白宫新通讯总监",
       "summary_zh": "能源问题专家Jarrod Agen将接手总统通讯工作，白宫同时将于一月初更换发言人。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-9150c979b1d22328",
+        "title": "特朗普任命贾罗德·阿根为白宫新任通讯主任",
+        "evidence": "特朗普任命白宫新通讯总监"
+      }
     },
     {
       "id": "78a7d82d84b43f6d",
@@ -1510,7 +1554,12 @@
       "section": "本期新闻",
       "title_zh": "尼日利亚因难民涌入部分关闭尼日尔边境",
       "summary_zh": "近1.3万名阿拉伯游牧民越境后，尼日利亚关闭与尼日尔的主要边境口岸；另报道刚果钴矿隐藏的放射性威胁，以及考古学家发现与拉美西斯二世家族相关的墓葬。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4ef1404d1e53c31d",
+        "title": "尼日尔驱逐阿拉伯人后尼日利亚关闭边境口岸",
+        "evidence": "近1.3万名阿拉伯游牧民越境后，尼日利亚关闭与尼日尔的主要边境口岸"
+      }
     },
     {
       "id": "db939e12fc8e4087",
@@ -1576,7 +1625,12 @@
       "section": "本期新闻",
       "title_zh": "马拉多纳医疗团队因足球传奇之死获刑",
       "summary_zh": "阿根廷一家法院判处马拉多纳医疗团队三名成员入狱，涉及他2020年的死亡。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-b065cae203a1ad54",
+        "title": "阿根廷法院裁定马拉多纳医疗团队对其死亡负有责任并判刑",
+        "evidence": "阿根廷一家法院判处马拉多纳医疗团队三名成员入狱，涉及他2020年的死亡"
+      }
     },
     {
       "id": "c511a092aed534bd",
@@ -1648,7 +1702,12 @@
       "section": "本期新闻",
       "title_zh": "俄乌在首次圣诞节停火前加强对桥梁的袭击",
       "summary_zh": "桥梁遇袭之际，乌克兰称已成功发射一枚国产新型弹道导弹。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-30381e362b2b4c9e",
+        "title": "俄乌在圣诞停火前后的军事行动",
+        "evidence": "俄乌在首次圣诞节停火前加强对桥梁的袭击"
+      }
     },
     {
       "id": "553fa085e7d7a674",
@@ -1717,7 +1776,12 @@
       "section": "本期新闻",
       "title_zh": "真主党抗议是否是一场生存之战？",
       "summary_zh": "材料称，真主党与黎巴嫩国家之间的紧张关系再次升级。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-009f0ced5ae3e36b",
+        "title": "黎巴嫩真主党抗议及围绕解除武装的对峙",
+        "evidence": "材料称，真主党与黎巴嫩国家之间的紧张关系再次升级。"
+      }
     },
     {
       "id": "74ad51a706f73c8a",
@@ -1856,13 +1920,7 @@
       "section": "本期新闻",
       "title_zh": "美国计划“抹去”部分公共土地管理职能，引发广泛担忧",
       "summary_zh": "美国内政部长伯格姆重组负责公园和保护的基层机构，公共土地倡导者担忧管理变化、人员削减及对伐木采矿等监管的影响。",
-      "ai_level": "basic_translation",
-      "editorial_pick": {
-        "order": 5,
-        "reason": "美重组公共土地管理职能，可能改变环保与资源监管",
-        "evidence": "公共土地倡导者担忧管理变化、人员削减及对伐木采矿等监管的影响",
-        "basis": "ai_shortlist"
-      }
+      "ai_level": "basic_translation"
     },
     {
       "id": "85d287566307678c",
@@ -1929,7 +1987,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普称其基金会为白宫附楼购买红十字会总部",
       "summary_zh": "民主党人称该交易为“腐败的自我交易”，红十字会称出售“没有法律依据”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c15f1311ffd7d6f",
+        "title": "特朗普相关方收购美国红十字会总部大楼并拟并入白宫建筑群",
+        "evidence": "特朗普称其基金会为白宫附楼购买红十字会总部"
+      }
     },
     {
       "id": "fd2b69d2af602e31",
@@ -1998,7 +2061,10 @@
         ],
         "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "中国取消《沙丘》活动，凸显达赖喇嘛的意义",
+      "summary_zh": "服装设计师提及受达赖喇嘛启发后，中国取消《沙丘：第三部》首映及放映。",
+      "ai_level": "basic_translation"
     },
     {
       "id": "ae5c3bb2127674c9",
@@ -2139,7 +2205,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普任命能源官员贾罗德·阿根为白宫新任通讯主任",
       "summary_zh": "白宫通讯主任负责长期战略，阿根将接替史蒂芬·陈。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-9150c979b1d22328",
+        "title": "特朗普任命贾罗德·阿根为白宫新任通讯主任",
+        "evidence": "特朗普任命能源官员贾罗德·阿根为白宫新任通讯主任"
+      }
     },
     {
       "id": "8248cbbab6f6ea82",
@@ -2460,7 +2531,12 @@
       "section": "本期新闻",
       "title_zh": "中国最高外交官王毅呼吁欧盟视北京为伙伴而非对手",
       "summary_zh": "王毅与欧盟外长卡拉斯周二通话，双方称讨论具建设性，议题包括黑海袭击与恢复航行自由等，中方称中国是伙伴。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-10f2b223eb617f76",
+        "title": "王毅与欧盟外长卡拉斯通话谈中欧关系",
+        "evidence": "王毅与欧盟外长卡拉斯周二通话，双方称讨论具建设性"
+      }
     },
     {
       "id": "4323faec6b3db8e5",
@@ -2816,7 +2892,12 @@
       "section": "本期新闻",
       "title_zh": "乌克兰新型弹道导弹已知信息",
       "summary_zh": "泽连斯基总统称，乌方研制的弹道导弹首次成功击中俄方目标。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-56f756389f4cbde2",
+        "title": "乌克兰称FP-7弹道导弹首次成功打击目标",
+        "evidence": "泽连斯基总统称，乌方研制的弹道导弹首次成功击中俄方目标。"
+      }
     },
     {
       "id": "8b40fcb35574ffae",
@@ -2886,7 +2967,12 @@
       "section": "本期新闻",
       "title_zh": "直播：特朗普会见以色列艾森科特，称对伊朗“没有立即计划”",
       "summary_zh": "艾森科特在特朗普佛罗里达家中与他会面，绕过白宫和华盛顿，完成首次访美。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5a60d1c96618d078",
+        "title": "以色列总理艾森科特在佛罗里达首次与特朗普会面",
+        "evidence": "艾森科特在特朗普佛罗里达家中与他会面，绕过白宫和华盛顿，完成首次访美。"
+      }
     },
     {
       "id": "012fb157dd89fcca",
@@ -2956,7 +3042,12 @@
       "section": "本期新闻",
       "title_zh": "乌克兰称首次成功使用本国弹道导弹",
       "summary_zh": "乌克兰称已用本国弹道导弹FP-7成功打击俄军事目标，并正与美国商讨假日停火和防空供应。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-56f756389f4cbde2",
+        "title": "乌克兰称FP-7弹道导弹首次成功打击目标",
+        "evidence": "乌克兰称已用本国弹道导弹FP-7成功打击俄军事目标，并正与美国商讨假日停火和防空供应。"
+      }
     },
     {
       "id": "0d1e961d7e0243a4",
@@ -2990,7 +3081,12 @@
       "section": "本期新闻",
       "title_zh": "秘鲁山体滑坡将车辆冲入河中，至少23人死亡",
       "summary_zh": "这是该国两周内第二次遭遇重大滑坡，此前强降雨与厄尔尼诺有关。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1b36b873e65e61dc",
+        "title": "秘鲁南部山体滑坡致人员死亡",
+        "evidence": "秘鲁山体滑坡将车辆冲入河中，至少23人死亡"
+      }
     },
     {
       "id": "3ad98f0fac3edef3",
@@ -3064,7 +3160,12 @@
       "section": "本期新闻",
       "title_zh": "秘鲁厄尔尼诺引发新滑坡至少23人死亡",
       "summary_zh": "据摘要，秘鲁南部普诺省周一夜间滑坡致至少23人死亡，是受厄尔尼诺影响的安第斯国家两周内第二次重大滑坡。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1b36b873e65e61dc",
+        "title": "秘鲁南部山体滑坡致人员死亡",
+        "evidence": "秘鲁南部普诺省周一夜间滑坡致至少23人死亡"
+      }
     },
     {
       "id": "47426ba61b249514",
@@ -3097,7 +3198,12 @@
       "section": "本期新闻",
       "title_zh": "马拉多纳医疗团队因球王之死被判有罪",
       "summary_zh": "阿根廷法院认定六名医务人员在迭戈·马拉多纳之死中存在疏忽，并判处他们最高10年监禁。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-b065cae203a1ad54",
+        "title": "阿根廷法院裁定马拉多纳医疗团队对其死亡负有责任并判刑",
+        "evidence": "阿根廷法院认定六名医务人员在迭戈·马拉多纳之死中存在疏忽，并判处他们最高10年监禁"
+      }
     },
     {
       "id": "af1fec6a3c51e5de",
@@ -3205,7 +3311,12 @@
       "section": "本期新闻",
       "title_zh": "无人机疑按俄方命令点燃塞尔维亚军工厂",
       "summary_zh": "12月12日贝尔格莱德附近爆炸致至少20死、逾1700伤，西方情报官员称这似为莫斯科在欧洲破坏行动的一部分。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-38690a17d4471f4d",
+        "title": "塞尔维亚爆炸事件及俄罗斯参与指控",
+        "evidence": "12月12日贝尔格莱德附近爆炸致至少20死、逾1700伤"
+      }
     },
     {
       "id": "583beacd63a46021",
@@ -3244,7 +3355,12 @@
       "section": "本期新闻",
       "title_zh": "英伟达丑闻如何震动美国对华AI竞赛",
       "summary_zh": "一段恋情、一名被指间谍和走私至中国的芯片构成黄仁勋丑闻；报道提及他被传唤到国会作证，特朗普亲自介入，并称背后是AI主导权问题。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-b6a7b9fbd821e3e6",
+        "title": "英伟达黄仁勋丑闻及公司危机",
+        "evidence": "一段恋情、一名被指间谍和走私至中国的芯片构成黄仁勋丑闻"
+      }
     },
     {
       "id": "e7fd8ba43d6e1dec",
@@ -3382,7 +3498,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普欲将美国红十字会总部大楼纳入白宫",
       "summary_zh": "《华盛顿邮报》周一报道该笔售卖，红十字会与民主党议员表示谴责；此举将使这位亿万富翁在首都核心区获得持久立足点，距白宫仅数百米。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c15f1311ffd7d6f",
+        "title": "特朗普相关方收购美国红十字会总部大楼并拟并入白宫建筑群",
+        "evidence": "特朗普欲将美国红十字会总部大楼纳入白宫"
+      }
     },
     {
       "id": "67326958474c6386",
@@ -3419,7 +3540,12 @@
       "section": "本期新闻",
       "title_zh": "马拉多纳医生及护理人员因球王之死获刑",
       "summary_zh": "阿根廷法院判处六名医疗专业人员入狱，他们与马拉多纳2020年去世有关；马拉多纳在术后恢复期间因心力衰竭去世，终年60岁。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-b065cae203a1ad54",
+        "title": "阿根廷法院裁定马拉多纳医疗团队对其死亡负有责任并判刑",
+        "evidence": "阿根廷法院判处六名医疗专业人员入狱，他们与马拉多纳2020年去世有关"
+      }
     },
     {
       "id": "959ed26d0c759ee1",
@@ -3452,7 +3578,12 @@
       "section": "本期新闻",
       "title_zh": "黄仁勋称英伟达设立应急临时团队以维持危机中的公司运转",
       "summary_zh": "英伟达将保留部分AI芯片系统所有权并租给客户，以便追踪其位置并防止非法出口。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-b6a7b9fbd821e3e6",
+        "title": "英伟达黄仁勋丑闻及公司危机",
+        "evidence": "黄仁勋称英伟达设立应急临时团队以维持危机中的公司运转"
+      }
     },
     {
       "id": "ca94fcf67400c61e",
@@ -3519,7 +3650,12 @@
       "section": "本期新闻",
       "title_zh": "乔安妮·杨案：前夫等人强奸和性侵被定罪后，伯纳姆称“我们需要文化变革”",
       "summary_zh": "如吉赛尔·佩利科一样，这位49岁的三个孩子的母亲放弃匿名出庭作证；这是英国首起全国性药物迷奸案。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a15a33bb76e47a73",
+        "title": "乔安妮·杨案：施害者被判刑与定罪后呼吁文化变革",
+        "evidence": "乔安妮·杨案：前夫等人强奸和性侵被定罪后，伯纳姆称“我们需要文化变革”"
+      }
     },
     {
       "id": "4bb6c0e98f9aa0c3",
@@ -3553,7 +3689,12 @@
       "section": "本期新闻",
       "title_zh": "黎巴嫩前总统米歇尔·奥恩抨击港口爆炸案起诉",
       "summary_zh": "一名法官将奥恩提交议会、数名高官被捕后，奥恩称“指控的人是我”；该案涉及2020年致命港口爆炸。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-50e8f55bbf2ca7b3",
+        "title": "2020年贝鲁特港口爆炸案：法官发出逮捕令并遭前总统抨击",
+        "evidence": "黎巴嫩前总统米歇尔·奥恩抨击港口爆炸案起诉"
+      }
     },
     {
       "id": "217a0c8ce66d5f1b",
@@ -3654,7 +3795,12 @@
       "section": "本期新闻",
       "title_zh": "乔安妮·杨案：第六名被告获刑八年，审判令人联想到佩利科案",
       "summary_zh": "50岁的Philip Young因多年强奸并给妻子下药、将其交给陌生人被判终身监禁；同日另四名男子获刑九至十四年。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a15a33bb76e47a73",
+        "title": "乔安妮·杨案：施害者被判刑与定罪后呼吁文化变革",
+        "evidence": "50岁的Philip Young因多年强奸并给妻子下药、将其交给陌生人被判终身监禁；同日另四名男子获刑九至十四年。"
+      }
     },
     {
       "id": "4a37b5aa5088fac5",
@@ -3829,7 +3975,13 @@
       "section": "本期新闻",
       "title_zh": "英政府被告知：水务公司新规或造成40亿英镑公共财政缺口",
       "summary_zh": "材料称，财政部警告英格兰和威尔士水务业的负债将计入政府资产负债表，严格的新规或造成40亿英镑财政缺口。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "editorial_pick": {
+        "order": 3,
+        "reason": "英国水务新规或致40亿英镑财政缺口，影响公共财政与水务行业稳定。",
+        "evidence": "严格的新规或造成40亿英镑财政缺口",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "2f566aba592da69d",
@@ -3849,23 +4001,39 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
-        "国际事务",
-        "选举政治"
+        "意大利",
+        "反对派",
+        "乌克兰",
+        "议会选举"
       ],
       "geography": {
         "kind": "pair",
-        "code": "UA / IT",
-        "label": "乌克兰 / 意大利",
+        "code": "IT / UA",
+        "label": "意大利 / 乌克兰",
         "countries": [
-          "UA",
-          "IT"
+          "IT",
+          "UA"
         ],
-        "basis": "标题或摘要明确提及；不代表国家立场"
+        "basis": "AI 根据标题与摘要识别，附原始材料依据"
       },
       "section": "本期新闻",
-      "title_zh": "意大利左翼反对派在立法选举前就乌克兰问题弥合分歧",
-      "summary_zh": "在与意大利极右翼主导的梅洛尼政府对抗数月的谈判后，反对派周一晚就共同纲领达成一致，在军援基辅问题上采用可作不同解读的表述。",
-      "ai_level": "basic_translation"
+      "title_zh": "意大利左翼反对派就乌克兰问题弥合分歧 备战议会选举",
+      "summary_zh": "经过数月谈判，意大利反对梅洛尼极右翼政府的反对派力量周一晚间就共同纲领达成一致。在对基辅提供军事援助的问题上，它们采用了一处可作多种解读的表述，以容纳不同立场。",
+      "ai_level": "basic_translation",
+      "title_en": "En Italie, l’opposition de gauche surmonte ses divisions sur l’Ukraine en vue des élections législatives",
+      "country_mentions": [
+        {
+          "code": "IT",
+          "evidence": "En Italie"
+        },
+        {
+          "code": "UA",
+          "evidence": "sur l’Ukraine"
+        }
+      ],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "single_pass"
     },
     {
       "id": "7b1def862e29212b",
@@ -3897,7 +4065,12 @@
       "section": "本期新闻",
       "title_zh": "马拉多纳医疗团队六名成员被判对其死亡有责",
       "summary_zh": "马拉多纳在因脑部手术取出血块后于家中康复期间去世。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-b065cae203a1ad54",
+        "title": "阿根廷法院裁定马拉多纳医疗团队对其死亡负有责任并判刑",
+        "evidence": "马拉多纳医疗团队六名成员被判对其死亡有责"
+      }
     },
     {
       "id": "ea23c2a8745e8e2e",
@@ -3971,7 +4144,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普称红十字会大楼将并入白宫建筑群",
       "summary_zh": "特朗普宣布已同意以2500万美元把美国红十字会华盛顿总部出售给其基金会，红十字会称未获咨询；民主党议员另作表态。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c15f1311ffd7d6f",
+        "title": "特朗普相关方收购美国红十字会总部大楼并拟并入白宫建筑群",
+        "evidence": "特朗普宣布已同意以2500万美元把美国红十字会华盛顿总部出售给其基金会"
+      }
     },
     {
       "id": "dc8128b77033dda2",
@@ -4045,7 +4223,12 @@
       "section": "本期新闻",
       "title_zh": "美国收紧电子芯片出口管制以在人工智能竞赛中遏制中国",
       "summary_zh": "美国国会通过法案，加强限制美国企业芯片及制造所需设备的出口，北京威胁采取报复措施。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-06b17ccc2d87a16c",
+        "title": "美国国会通过收紧对华芯片及设备出口限制法案",
+        "evidence": "美国国会通过法案，加强限制美国企业芯片及制造所需设备的出口，北京威胁采取报复措施"
+      }
     },
     {
       "id": "6b8cd4d02badc4eb",
@@ -4080,7 +4263,12 @@
       "section": "本期新闻",
       "title_zh": "尼日利亚在遭尼日尔驱逐阿拉伯人入境后关闭边境口岸",
       "summary_zh": "当局称，尼日利亚正与乍得商讨近1.3万名阿拉伯移民的可能安置事宜。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4ef1404d1e53c31d",
+        "title": "尼日尔驱逐阿拉伯人后尼日利亚关闭边境口岸",
+        "evidence": "尼日利亚在遭尼日尔驱逐阿拉伯人入境后关闭边境口岸"
+      }
     },
     {
       "id": "2b5d000e4c77484d",
@@ -4114,7 +4302,12 @@
       "section": "本期新闻",
       "title_zh": "中国发现三例中东呼吸综合征冠状病毒病例的已知情况",
       "summary_zh": "该中东病毒2012年出现，比严重急性呼吸综合征（SRAS）病毒更致命但传染性更低。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1ab1ff7fd5ca54fe",
+        "title": "中国发现中东呼吸综合征冠状病毒病例",
+        "evidence": "该中东病毒2012年出现，比严重急性呼吸综合征（SRAS）病毒更致命但传染性更低。"
+      }
     },
     {
       "id": "d73ca3ae4ed4eeb0",
@@ -4149,7 +4342,12 @@
       "section": "本期新闻",
       "title_zh": "以色列新总理会见特朗普，伊朗问题笼罩",
       "summary_zh": "材料称，以色列新总理加迪·艾森科特将会见特朗普，并试图扭转美国对以支持减少的局面。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5a60d1c96618d078",
+        "title": "以色列总理艾森科特在佛罗里达首次与特朗普会面",
+        "evidence": "以色列新总理加迪·艾森科特将会见特朗普，并试图扭转美国对以支持减少的局面。"
+      }
     },
     {
       "id": "1cea8f16624b23cf",
@@ -4219,7 +4417,12 @@
       "section": "本期新闻",
       "title_zh": "黎巴嫩：法国总统誓言支持政府",
       "summary_zh": "马克龙周一访问驻联黎部队法军时建议部署新的多国任务，呼吁以色列撤出黎南部，联黎部队年底到期。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6c5b5663621f5313",
+        "title": "马克龙访问黎巴嫩：承诺支持黎巴嫩政府与重建",
+        "evidence": "黎巴嫩：法国总统誓言支持政府"
+      }
     },
     {
       "id": "dfd84b20bf95e9d3",
@@ -4288,7 +4491,12 @@
       "section": "本期新闻",
       "title_zh": "真主党抗议扩大，黎巴嫩与以色列推进解除武装",
       "summary_zh": "真主党呼吁黎巴嫩总理和总统下台，双方围绕政府迫使这一伊朗支持组织解除武装的努力对峙升级。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-009f0ced5ae3e36b",
+        "title": "黎巴嫩真主党抗议及围绕解除武装的对峙",
+        "evidence": "真主党呼吁黎巴嫩总理和总统下台，双方围绕政府迫使这一伊朗支持组织解除武装的努力对峙升级。"
+      }
     },
     {
       "id": "f66fe8fb89ff6f67",
@@ -4361,7 +4569,12 @@
       "section": "本期新闻",
       "title_zh": "图片：人群在巨石阵欢呼日出，标志白昼变长的回归",
       "summary_zh": "数千年来，巨石阵一直是冬至庆祝活动的中心。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-0b5e0a538ce3ec87",
+        "title": "人群在巨石阵迎接冬至日出",
+        "evidence": "数千年来，巨石阵一直是冬至庆祝活动的中心。"
+      }
     },
     {
       "id": "23bc57ef17efa3cf",
@@ -4507,7 +4720,12 @@
       "section": "本期新闻",
       "title_zh": "马克龙承诺支持黎巴嫩重建",
       "summary_zh": "法国总统马克龙重申支持黎巴嫩主权与重建，并结束包括走访在黎巴嫩联黎部队服役的法军人员在内的两天访问。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6c5b5663621f5313",
+        "title": "马克龙访问黎巴嫩：承诺支持黎巴嫩政府与重建",
+        "evidence": "马克龙承诺支持黎巴嫩重建"
+      }
     },
     {
       "id": "142fd76981c20fae",
@@ -4539,7 +4757,12 @@
       "section": "本期新闻",
       "title_zh": "马拉多纳私人医生被判10年监禁",
       "summary_zh": "马拉多纳医疗团队六名成员因球星之死被定罪。这位阿根廷足球传奇于2020年11月在布宜诺斯艾利斯附近家中因心脏骤停去世。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-b065cae203a1ad54",
+        "title": "阿根廷法院裁定马拉多纳医疗团队对其死亡负有责任并判刑",
+        "evidence": "马拉多纳私人医生被判10年监禁"
+      }
     },
     {
       "id": "ea87cbe112d688e6",
@@ -4594,8 +4817,10 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
-        "国际事务",
-        "体育赛事"
+        "西班牙",
+        "最高法院",
+        "体育",
+        "女足世界杯"
       ],
       "geography": {
         "kind": "single",
@@ -4604,12 +4829,28 @@
         "countries": [
           "ES"
         ],
-        "basis": "标题或摘要明确提及；不代表国家立场"
+        "basis": "AI 根据标题与摘要识别，附原始材料依据"
       },
       "section": "本期新闻",
-      "title_zh": "西班牙最高法院维持对路易斯·鲁维亚莱斯世界杯亲吻案的定罪",
-      "summary_zh": "鲁维亚莱斯因2023年世界杯决赛后未经同意亲吻队长珍妮·埃尔莫索被定罪，最高法院维持原判。",
-      "ai_level": "basic_translation"
+      "title_zh": "西班牙最高法院维持对路易斯·鲁维亚莱斯的定罪",
+      "summary_zh": "西班牙最高法院维持对鲁维亚莱斯的定罪。此前他因在2023年女足世界杯决赛后未经同意亲吻队长珍妮·埃尔莫索而被定罪。",
+      "ai_level": "basic_translation",
+      "editorial_pick": {
+        "order": 4,
+        "reason": "最高法院维持鲁维亚莱斯定罪，确立未经同意亲吻的司法先例，具制度意义。",
+        "evidence": "最高法院维持对路易斯·鲁维亚莱斯世界杯亲吻案的定罪",
+        "basis": "ai_shortlist"
+      },
+      "title_en": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "country_mentions": [
+        {
+          "code": "ES",
+          "evidence": "Spain's Supreme Court"
+        }
+      ],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "single_pass"
     },
     {
       "id": "988d0e14e9eca290",
@@ -4644,7 +4885,12 @@
       "section": "本期新闻",
       "title_zh": "马拉多纳医生因足球传奇之死被判最高10年监禁",
       "summary_zh": "阿根廷法院判处马拉多纳的医生、精神科医生和医疗协调人8至10年监禁，认定犯有刑事责任。这位1986年世界杯球星2020年11月25日因心脏病发作及肺水肿去世，终年60岁。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-b065cae203a1ad54",
+        "title": "阿根廷法院裁定马拉多纳医疗团队对其死亡负有责任并判刑",
+        "evidence": "阿根廷法院判处马拉多纳的医生、精神科医生和医疗协调人8至10年监禁"
+      }
     },
     {
       "id": "6ff5964b7a5614f7",
@@ -4686,7 +4932,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普与以色列艾森科特首次面对面会谈讨论伊朗、加沙和叙利亚",
       "summary_zh": "特朗普周二首次面对面会晤以色列新总理加迪·艾森科特，讨论伊朗战争及加沙、叙利亚和黎巴嫩局势。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5a60d1c96618d078",
+        "title": "以色列总理艾森科特在佛罗里达首次与特朗普会面",
+        "evidence": "特朗普周二首次面对面会晤以色列新总理加迪·艾森科特，讨论伊朗战争及加沙、叙利亚和黎巴嫩局势。"
+      }
     },
     {
       "id": "228805852f695a33",
@@ -4935,7 +5186,12 @@
       "section": "本期新闻",
       "title_zh": "马拉多纳医疗团队六名成员因足球运动员死亡被定罪",
       "summary_zh": "阿根廷法院裁定六名马拉多纳医疗团队成员在2020年其死亡事件中犯杀人罪，三人为不作为间接故意杀人。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-b065cae203a1ad54",
+        "title": "阿根廷法院裁定马拉多纳医疗团队对其死亡负有责任并判刑",
+        "evidence": "阿根廷法院裁定六名马拉多纳医疗团队成员在2020年其死亡事件中犯杀人罪"
+      }
     },
     {
       "id": "6d2aa140b855ce62",
@@ -5263,7 +5519,10 @@
         ],
         "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "法国剧团复活失传歌剧《仙女之吻》，称“这不是新闻里的乌克兰”",
+      "summary_zh": "基辅歌剧院遭俄袭三周后，法国歌剧团复排Akimenko失传逾百年的《仙女之吻》。",
+      "ai_level": "basic_translation"
     },
     {
       "id": "77f19981429962fe",
@@ -5295,7 +5554,12 @@
       "section": "本期新闻",
       "title_zh": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”",
       "summary_zh": "央视网消息：记者12月22日从国家邮政局了解到，截至21日，今年我国快递业务量已突破2000亿件，超过2025年全年的业务量1989.5亿件，创历史新高。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-484d4a2b7bf026f5",
+        "title": "中国2026年快递年业务量首次突破2000亿件",
+        "evidence": "今年我国快递业务量已突破2000亿件"
+      }
     },
     {
       "id": "80c9854ad56ef23c",
@@ -5368,7 +5632,12 @@
       "section": "本期新闻",
       "title_zh": "英教授：“封杀”中国汽车只能拖慢美国产业升级",
       "summary_zh": "英国伯明翰大学商学院教授大卫·贝利12月22日在《中国日报》撰文称，美国禁止中国汽车进入本土市场可能带来短期保护作用，但从长远来看，封杀竞争不是推动产业发展的最好办法，应该通过提升电池技术、生产力与电动车行业创新能力来增强竞争力，以应对全球化挑战并推动工业强国建设。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-08777875a448e33b",
+        "title": "美国禁止中国汽车进入本土市场的报道与评论",
+        "evidence": "英国伯明翰大学商学院教授大卫·贝利12月22日在《中国日报》撰文称，美国禁止中国汽车进入本土市场可能带来短期保护作用"
+      }
     },
     {
       "id": "d69dcd20b7372764",
@@ -5470,7 +5739,12 @@
       "section": "本期新闻",
       "title_zh": "新版“安保三文件”遭日本国内各界强烈批评与反对",
       "summary_zh": "日本政府12月18日召开内阁会议，正式通过新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》(统称“安保三文件”)。新文件提出将防卫开支大幅提升至66.3万亿日元(约合2.75万亿元人民币)，并明确表示将研究是否引进核动力潜艇。日本政府加速推进“再军事化”的举动，在日本国内引发了各界人士的强烈批评与抗议。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-37d6ccda74ad2632",
+        "title": "日本政府通过新版安保三文件引发国内外界反对与批评",
+        "evidence": "日本政府12月18日召开内阁会议，正式通过新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》"
+      }
     },
     {
       "id": "eef344f49d0660a7",
@@ -5580,7 +5854,12 @@
       "section": "本期新闻",
       "title_zh": "巴利亚多利德和莱昂两个小镇售出的三等奖彩票数超过登记人口",
       "summary_zh": "San Pedro de Latarce和Valcabado de los Páramos共有695名居民，售出超过1000张号码65539的彩票。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-66aa442b7bc2450a",
+        "title": "西班牙阿兰达德杜罗和贝纳文特圣诞彩票大奖销售",
+        "evidence": "San Pedro de Latarce和Valcabado de los Páramos共有695名居民，售出超过1000张号码65539的彩票"
+      }
     },
     {
       "id": "305786524dcaab80",
@@ -5614,7 +5893,12 @@
       "section": "本期新闻",
       "title_zh": "日本民众集会 反对政府加速推进军事扩张",
       "summary_zh": "据日本方面12月20日消息，日本防卫省预计将于明年在冲绳县北大东岛启动航空自卫队机动式警戒管制雷达基地的主体建设工程。此前，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-37d6ccda74ad2632",
+        "title": "日本政府通过新版安保三文件引发国内外界反对与批评",
+        "evidence": "日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”"
+      }
     },
     {
       "id": "4aa198a1bd6fab99",
@@ -5874,8 +6158,8 @@
       "summary_zh": "南苏丹民众面临干旱、冲突和援助削减，急需食物和医疗，基本生存要素正变得无法获得。",
       "ai_level": "basic_translation",
       "editorial_pick": {
-        "order": 3,
-        "reason": "南苏丹饥荒逼近，涉及大规模人道救援紧迫需求",
+        "order": 5,
+        "reason": "南苏丹饥荒逼近，民众失去希望，人道主义危机严重且紧迫。",
         "evidence": "南苏丹民众面临干旱、冲突和援助削减，急需食物和医疗",
         "basis": "ai_shortlist"
       }
@@ -5910,7 +6194,12 @@
       "section": "本期新闻",
       "title_zh": "王毅：中國是歐洲伙伴 冀歐堅持對華伙伴定位和互利合作主基調",
       "summary_zh": "中共中央政治局委員、外長王毅應約同歐盟外交與安全政策高級代表卡拉斯通電話。 王毅表示，中國作為負責任大國，對外及對歐政策保持穩定性、連續性，始終認為歐洲是世界多極化中的重要一極，支持歐盟實現戰略自主，共同推進國際關係民主化。中國是歐洲的伙伴而不是對手，希望歐方秉持對華客觀理性認知，堅持對華伙伴定位和互利合作主基調。中歐作為世界兩大重要力量，應加強戰略溝通，共同應對全球性挑戰，為促進世界和平穩定發揮積極作用。 新華社報道，卡拉斯表示，今年歐中關係穩定發展，雙方各層級交往密切。歐中領導人幾天前進行建設性會談，雙方經貿投資磋商也取得積極進展。歐方願同中方繼續保持交流對話良好勢頭，她期待赴華舉行新一輪歐中高級別戰略對話。歐方願同中方一道推進歐中關係健康穩定發展，並為解決當前緊迫國際地區問題共同作出努力。 雙方就黑海局勢、烏克蘭危機等交換了意見。 編輯：方潤南",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-10f2b223eb617f76",
+        "title": "王毅与欧盟外长卡拉斯通话谈中欧关系",
+        "evidence": "中共中央政治局委員、外長王毅應約同歐盟外交與安全政策高級代表卡拉斯通電話。"
+      }
     },
     {
       "id": "d2a221130fa61391",
@@ -6015,7 +6304,13 @@
       "section": "本期新闻",
       "title_zh": "中国和欧盟批评美国限制人工智能芯片出口的举措",
       "summary_zh": "中国商务部警告，若美国在通过新法律后继续推进此举，中方将采取反制措施。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "editorial_pick": {
+        "order": 2,
+        "reason": "中美欧芯片出口管制争端升级，中国威胁反制，影响全球科技供应链。",
+        "evidence": "中国商务部警告，若美国在通过新法律后继续推进此举，中方将采取反制措施。",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "7fe8fd22a291487f",
@@ -6082,7 +6377,12 @@
       "section": "本期新闻",
       "title_zh": "阿兰达德杜罗和贝纳文特两地圣诞彩票获9亿欧元：“目标达成”",
       "summary_zh": "据标题和摘要， El Gordo 和三等奖几乎全部售出在这两个卡斯蒂利亚-莱昂市镇，其余奖项遍及西班牙。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-66aa442b7bc2450a",
+        "title": "西班牙阿兰达德杜罗和贝纳文特圣诞彩票大奖销售",
+        "evidence": "阿兰达德杜罗和贝纳文特两地圣诞彩票获9亿欧元"
+      }
     },
     {
       "id": "2f41d50cede06ecd",
@@ -6188,7 +6488,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普最新举动：为其个人基金会从所领导政府购得红十字会总部",
       "summary_zh": "红十字会通过媒体得知历史建筑以四分之一价格售出后，请求在白宫会面。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c15f1311ffd7d6f",
+        "title": "特朗普相关方收购美国红十字会总部大楼并拟并入白宫建筑群",
+        "evidence": "特朗普最新举动：为其个人基金会从所领导政府购得红十字会总部"
+      }
     },
     {
       "id": "5001b27fa865f0c7",
@@ -6264,7 +6569,12 @@
       "section": "本期新闻",
       "title_zh": "尼日尔驱逐马哈米德阿拉伯人，尼日利亚关闭边境口岸",
       "summary_zh": "尼日尔下令马哈米德阿拉伯人离开后，数千名阿拉伯游牧民逃入尼日利亚东北部，尼日利亚已关闭部分边境口岸并向邻国和联合国求助。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4ef1404d1e53c31d",
+        "title": "尼日尔驱逐阿拉伯人后尼日利亚关闭边境口岸",
+        "evidence": "尼日尔下令马哈米德阿拉伯人离开后，数千名阿拉伯游牧民逃入尼日利亚东北部，尼日利亚已关闭部分边境口岸"
+      }
     },
     {
       "id": "178f237b7de86574",
@@ -6478,7 +6788,12 @@
       "section": "本期新闻",
       "title_zh": "数千人迎接巨石阵日出，白昼变长回归",
       "summary_zh": "据摘要，周二（12月22日）身着异教和德鲁伊服饰者跳舞欢呼，金色阳光照过史前立石。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-0b5e0a538ce3ec87",
+        "title": "人群在巨石阵迎接冬至日出",
+        "evidence": "据摘要，周二（12月22日）身着异教和德鲁伊服饰者跳舞欢呼，金色阳光照过史前立石。"
+      }
     },
     {
       "id": "1f7490f351165c57",
@@ -6686,7 +7001,12 @@
       "section": "本期新闻",
       "title_zh": "厄尔尼诺将于1月达峰，但到3月仍将非常强",
       "summary_zh": "联合国气象与气候机构周二（12月22日）表示，当前厄尔尼诺是1950年有现代记录以来最强，或于1月达“最大强度”后逐渐减弱。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-06a8bb9fa7055320",
+        "title": "厄尔尼诺将于1月达到峰值并继续引发极端天气",
+        "evidence": "厄尔尼诺将于1月达峰，但到3月仍将非常强"
+      }
     },
     {
       "id": "4e0d7107d7ed3ccd",
@@ -6864,7 +7184,12 @@
       "section": "本期新闻",
       "title_zh": "乌克兰称FP-7弹道导弹首次成功打击",
       "summary_zh": "泽连斯基在X发布疑似乌克兰国产新型FP-7弹道导弹命中目标的画面，未说明目标及地点。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-56f756389f4cbde2",
+        "title": "乌克兰称FP-7弹道导弹首次成功打击目标",
+        "evidence": "泽连斯基在X发布疑似乌克兰国产新型FP-7弹道导弹命中目标的画面，未说明目标及地点。"
+      }
     },
     {
       "id": "f4e4975eae8995bd",
@@ -6937,7 +7262,12 @@
       "section": "本期新闻",
       "title_zh": "法官就2020年贝鲁特港口爆炸案发出逮捕令",
       "summary_zh": "爆炸造成200多人死亡数年后，法官在持续政治压力威胁调查进展的情况下发出逮捕令。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-50e8f55bbf2ca7b3",
+        "title": "2020年贝鲁特港口爆炸案：法官发出逮捕令并遭前总统抨击",
+        "evidence": "法官就2020年贝鲁特港口爆炸案发出逮捕令"
+      }
     },
     {
       "id": "ae183103216e56ad",
@@ -7154,7 +7484,12 @@
       "section": "本期新闻",
       "title_zh": "朝鲜领导人金正恩呼吁2027年进一步扩充核力量",
       "summary_zh": "年末党会议召开前，朝鲜经历了活跃的军事展示之年，包括试射旨在压制韩日导弹防御的中程导弹。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7d8ee05068b2e061",
+        "title": "朝鲜领导人金正恩关于扩充核力量的讲话与措施",
+        "evidence": "朝鲜领导人金正恩呼吁2027年进一步扩充核力量"
+      }
     },
     {
       "id": "06014a6840954f1d",
@@ -7230,7 +7565,12 @@
       "section": "本期新闻",
       "title_zh": "法国重开班加西领事馆，哈夫塔尔之子将接掌军中指挥",
       "summary_zh": "法国时隔四十余年重开驻利比亚东部班加西总领馆，萨达姆·哈夫塔尔将接替其父出任利比亚国民军负责人。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-2c896cf5ba7b7e36",
+        "title": "利比亚东部军事指挥官萨达姆·哈夫塔尔",
+        "evidence": "法国时隔四十余年重开驻利比亚东部班加西总领馆，萨达姆·哈夫塔尔将接替其父出任利比亚国民军负责人。"
+      }
     },
     {
       "id": "2ba54860c300c72a",
@@ -7268,7 +7608,12 @@
       "section": "本期新闻",
       "title_zh": "澳大利亚称一波网络攻击由犯罪团伙而非国家行为体实施",
       "summary_zh": "材料称，官员认为黑客意在获利，而非造成大规模中断。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5a7aeeadf2d3a5e0",
+        "title": "澳大利亚称网络攻击由境外犯罪团伙实施",
+        "evidence": "材料称，官员认为黑客意在获利，而非造成大规模中断。"
+      }
     },
     {
       "id": "63b2edd445574fe2",
@@ -7519,7 +7864,12 @@
       "section": "本期新闻",
       "title_zh": "美国未来15年禁止中国汽车，批评者称此举损害美国驾驶者与气候",
       "summary_zh": "报道称美国将禁止中国汽车进入其市场15年，批评者认为这会让美国人承担更高车价并削弱应对气候危机的努力。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-08777875a448e33b",
+        "title": "美国禁止中国汽车进入本土市场的报道与评论",
+        "evidence": "美国未来15年禁止中国汽车，批评者称此举损害美国驾驶者与气候"
+      }
     },
     {
       "id": "9c4ed2d272b24054",
@@ -7554,7 +7904,12 @@
       "section": "本期新闻",
       "title_zh": "塞尔维亚爆炸死亡人数升至20人，俄罗斯继续否认参与",
       "summary_zh": "塞尔维亚当局未排除蓄意破坏，克里姆林宫称有关俄罗斯参与的指控“毫无根据”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-38690a17d4471f4d",
+        "title": "塞尔维亚爆炸事件及俄罗斯参与指控",
+        "evidence": "塞尔维亚爆炸死亡人数升至20人，俄罗斯继续否认参与"
+      }
     },
     {
       "id": "c66e898fd2cbae87",
@@ -8037,7 +8392,12 @@
       "section": "本期新闻",
       "title_zh": "破纪录厄尔尼诺将于1月达到峰值并继续引发“极端天气”",
       "summary_zh": "世界气象组织称，异常强烈的厄尔尼诺将于1月达到峰值，并警告其影响在未来三个月仍将“非常强烈”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-06a8bb9fa7055320",
+        "title": "厄尔尼诺将于1月达到峰值并继续引发极端天气",
+        "evidence": "破纪录厄尔尼诺将于1月达到峰值并继续引发“极端天气”"
+      }
     },
     {
       "id": "cd1e93e36f33ae0c",
@@ -8216,7 +8576,12 @@
       "section": "本期新闻",
       "title_zh": "以色列艾森科特赴佛罗里达与特朗普首次会谈加沙和伊朗问题",
       "summary_zh": "以色列新总理加迪·艾森科特周二在佛罗里达会见特朗普，加沙未来与地区安全为议程重点，这是其本月上任后两人首次面对面会谈。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5a60d1c96618d078",
+        "title": "以色列总理艾森科特在佛罗里达首次与特朗普会面",
+        "evidence": "以色列新总理加迪·艾森科特周二在佛罗里达会见特朗普，加沙未来与地区安全为议程重点"
+      }
     },
     {
       "id": "dda80c56c2512b01",
@@ -8253,7 +8618,12 @@
       "section": "本期新闻",
       "title_zh": "在据称“世界第一所大学”发现巨型马赛克，亚里士多德曾在此教亚历山大",
       "summary_zh": "希腊官员称，米耶扎约150平方米地板是古典时代保存最好的艺术品之一。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8c5507f27c645076",
+        "title": "希腊米埃萨/米耶扎遗址大型马赛克出土",
+        "evidence": "希腊官员称，米耶扎约150平方米地板是古典时代保存最好的艺术品之一"
+      }
     },
     {
       "id": "ff49746580cda1d5",
@@ -8786,7 +9156,12 @@
       "section": "本期新闻",
       "title_zh": "亚历山大大帝求学旧址出土罕见大型马赛克",
       "summary_zh": "考古人员在希腊米埃萨的皇家体育馆遗址发现疑似古典时期最佳马赛克艺术范例之一。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8c5507f27c645076",
+        "title": "希腊米埃萨/米耶扎遗址大型马赛克出土",
+        "evidence": "考古人员在希腊米埃萨的皇家体育馆遗址发现疑似古典时期最佳马赛克艺术范例之一"
+      }
     },
     {
       "id": "ac828a5048649da3",
@@ -8954,13 +9329,7 @@
       "section": "本期新闻",
       "title_zh": "中国就美国新芯片限制威胁采取“反制措施”",
       "summary_zh": "美国议员称，通过该立法对保持华盛顿在技术竞赛中的领先地位至关重要。",
-      "ai_level": "basic_translation",
-      "editorial_pick": {
-        "order": 2,
-        "reason": "美新芯片限制可能引发中方反制，冲击科技与贸易",
-        "evidence": "中国就美国新芯片限制威胁采取“反制措施”",
-        "basis": "ai_shortlist"
-      }
+      "ai_level": "basic_translation"
     },
     {
       "id": "0f1d7153430bbd6a",
@@ -9321,7 +9690,10 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
-        "人工智能"
+        "全国人大常委会",
+        "港澳人大代表",
+        "人工智能法",
+        "北京"
       ],
       "geography": {
         "kind": "topic",
@@ -9331,15 +9703,19 @@
         "basis": "主题归属，不推断国家"
       },
       "section": "本期新闻",
-      "title_zh": "人大常委會本月底開會 審議包括十五屆港澳區人大代表辦法草案",
-      "summary_zh": "十四屆全國人大常委會第二十六次會議將於本月28日至31日在北京舉行。 會議將審議第十五屆全國人大代表名額和選舉問題的決定草案、香港特區和澳門特區選舉第十五屆全國人大代表的辦法草案，以及召開第十四屆全國人民代表大會第五次會議的決定草案、人工智能法草案等。 會議其他議程還包括審議全國人大常委會代表資格審查委員會關於個別代表的代表資格報告和有關任免案等。 編輯：黃佩珊",
+      "title_zh": "人大常委会月底开会 审议港澳区人大代表办法草案等",
+      "summary_zh": "十四届全国人大常委会第二十六次会议将于本月28日至31日在北京举行，审议第十五届全国人大代表名额和选举问题的决定草案、香港和澳门特区选举办法草案、人工智能法草案等。",
       "ai_level": "original_chinese",
       "editorial_pick": {
-        "order": 4,
-        "reason": "人大常委会月底审议港澳人大代表选举办法，涉制度安排",
-        "evidence": "香港特區和澳門特區選舉第十五屆全國人大代表的辦法草案",
+        "order": 6,
+        "reason": "全国人大常委会将审议港澳人大代表选举办法草案，涉及制度安排。",
+        "evidence": "審議包括十五屆港澳區人大代表辦法草案",
         "basis": "ai_shortlist"
-      }
+      },
+      "title_en": "NPC Standing Committee to meet this month, reviewing draft measures for Hong Kong and Macau deputies",
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "single_pass"
     },
     {
       "id": "2aef7b86842d3b77",
@@ -33354,7 +33730,12 @@
       "section": "本期新闻",
       "title_zh": "中国和欧盟为何不满美国限制芯片出口的法律，特朗普会否决吗？",
       "summary_zh": "美国国会高票通过收紧半导体出口管制法案，引发北京和欧洲盟友不满，特朗普是否签署尚不清楚。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-06b17ccc2d87a16c",
+        "title": "美国国会通过收紧对华芯片及设备出口限制法案",
+        "evidence": "美国国会高票通过收紧半导体出口管制法案，引发北京和欧洲盟友不满"
+      }
     },
     {
       "id": "6e02fbcea51dc54c",
@@ -33386,7 +33767,12 @@
       "section": "本期新闻",
       "title_zh": "华盛顿邮报：特朗普政府同意将红十字会总部出售给特朗普图书馆基金会",
       "summary_zh": "仅据标题：华盛顿邮报：特朗普政府同意将红十字会总部出售给特朗普图书馆基金会",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c15f1311ffd7d6f",
+        "title": "特朗普相关方收购美国红十字会总部大楼并拟并入白宫建筑群",
+        "evidence": "特朗普政府同意将红十字会总部出售给特朗普图书馆基金会"
+      }
     },
     {
       "id": "ee236989c6c080f0",
@@ -33406,19 +33792,34 @@
       "original_category": "经济与投资",
       "content_type": "新闻",
       "tags": [
-        "经济观察"
+        "北京",
+        "高质量发展",
+        "蓝皮书",
+        "研讨会"
       ],
       "geography": {
-        "kind": "topic",
-        "code": "MARKETS",
-        "label": "经济与市场",
-        "countries": [],
-        "basis": "主题归属，不推断国家"
+        "kind": "single",
+        "code": "CN",
+        "label": "中国",
+        "countries": [
+          "CN"
+        ],
+        "basis": "AI 根据标题与摘要识别，附原始材料依据"
       },
       "section": "本期新闻",
-      "title_zh": "北京高质量发展蓝皮书发布 提出六条路径推进北京高质量发展",
-      "summary_zh": "中新网北京12月22日电 (记者 李京泽)12月22日，北京市科学技术研究院与社会科学文献出版社共同举办第八届首都高质量发展研讨会，会上发布了《北京高质量发展蓝皮书：北京高质量发展报告(2026)》。",
-      "ai_level": "original_chinese"
+      "title_zh": "北京高质量发展蓝皮书发布 提出六条路径",
+      "summary_zh": "北京市科学技术研究院与社会科学文献出版社在第八届首都高质量发展研讨会上发布《北京高质量发展蓝皮书：北京高质量发展报告(2026)》，提出六条路径推进北京高质量发展。",
+      "ai_level": "original_chinese",
+      "title_en": "Beijing high-quality development blue book released, proposing six paths",
+      "country_mentions": [
+        {
+          "code": "CN",
+          "evidence": "北京市科学技术研究院"
+        }
+      ],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "single_pass"
     },
     {
       "id": "7897fa763b3e6ea7",
@@ -33553,13 +33954,7 @@
       "section": "本期新闻",
       "title_zh": "伊朗军方攫取国家石油财富以资助战争机器",
       "summary_zh": "对多年公共支出的分析揭示将军们如何建立可在任何代价下确保自身存续的军火库；普通伊朗人付出代价。",
-      "ai_level": "basic_translation",
-      "editorial_pick": {
-        "order": 6,
-        "reason": "伊朗军方攫取石油财富资助战争机器，揭示权力与民生代价",
-        "evidence": "将军们如何建立可在任何代价下确保自身存续的军火库；普通伊朗人付出代价",
-        "basis": "ai_shortlist"
-      }
+      "ai_level": "basic_translation"
     },
     {
       "id": "e4e4767cb07e1d08",
@@ -33669,7 +34064,12 @@
       "section": "本期新闻",
       "title_zh": "澳大利亚警告网络攻击威胁加剧且手段日益复杂",
       "summary_zh": "澳情报官员警告针对企业和公共机构的网络攻击在频率、复杂性和持续性上都在增加，仅本月就有90多个组织遭袭，认为实施者应是资源充足的外国犯罪网络而非国家行为体。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5a7aeeadf2d3a5e0",
+        "title": "澳大利亚称网络攻击由境外犯罪团伙实施",
+        "evidence": "澳情报官员警告针对企业和公共机构的网络攻击在频率、复杂性和持续性上都在增加，仅本月就有90多个组织遭袭，认为实施者应是资源充足的外国犯罪网络而非国家行为体。"
+      }
     },
     {
       "id": "a4b96f05f88d6a77",
@@ -33840,7 +34240,12 @@
       "section": "本期新闻",
       "title_zh": "中国快递年业务量首次突破2000亿件",
       "summary_zh": "中新社北京12月22日电 (记者 王梦瑶)记者22日从中国国家邮政局获悉，12月21日，2026年中国第2000亿件快件产生，是一票从浙江杭州发往内蒙古乌兰察布的算力服务器。从2021年快递年业务量首次突破1000亿件，到2026年迈上2000亿件新台阶，中国邮政快递市场规模持续壮大，发展质量稳步提升。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-484d4a2b7bf026f5",
+        "title": "中国2026年快递年业务量首次突破2000亿件",
+        "evidence": "12月21日，2026年中国第2000亿件快件产生"
+      }
     },
     {
       "id": "cba0ae373f409877",
@@ -33942,7 +34347,12 @@
       "section": "本期新闻",
       "title_zh": "科威特回应导弹和无人机袭击，伊朗瞄准美国爱国者系统",
       "summary_zh": "科威特称遭导弹和无人机袭击，伊朗革命卫队称袭击了科威特一处美军基地的爱国者导弹防御系统。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1fd0f5d368f0561",
+        "title": "伊朗革命卫队称袭击科威特美军基地及科威特回应",
+        "evidence": "科威特称遭导弹和无人机袭击，伊朗革命卫队称袭击了科威特一处美军基地的爱国者导弹防御系统。"
+      }
     },
     {
       "id": "22050a13a7d48ae6",
@@ -33976,7 +34386,12 @@
       "section": "本期新闻",
       "title_zh": "日本多方反对新版“安保三文件”：朝危险方向越走越远",
       "summary_zh": "中新网12月22日电 综合日媒报道，日本政府近日通过内阁决议确定新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。连日来，日本各界持续发声，对此表达强烈担忧和反对。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-37d6ccda74ad2632",
+        "title": "日本政府通过新版安保三文件引发国内外界反对与批评",
+        "evidence": "日本政府近日通过内阁决议确定新版“安保三文件”，提出推动“防卫力变革”"
+      }
     },
     {
       "id": "3b3d59bbefdac378",
@@ -34010,7 +34425,12 @@
       "section": "本期新闻",
       "title_zh": "王沪宁对越南进行正式友好访问",
       "summary_zh": "中新社北京12月22日电 应越南共产党邀请，中共中央政治局常委、全国政协主席王沪宁于12月20日至22日率中共代表团对越南进行正式友好访问，在河内分别同越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦绣会见，同祖国阵线中央委员会主席裴氏明怀举行会谈。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-84754f04a94ca8a0",
+        "title": "王沪宁对越南进行正式友好访问",
+        "evidence": "应越南共产党邀请，中共中央政治局常委、全国政协主席王沪宁于12月20日至22日率中共代表团对越南进行正式友好访问，在河内分别同越共中央总书记、国家主席苏林，政府总理黎明兴，国"
+      }
     },
     {
       "id": "50229d3d763d3782",
@@ -34254,7 +34674,12 @@
       "section": "本期新闻",
       "title_zh": "以色列新总理寻求向特朗普表明自己是合适的盟友",
       "summary_zh": "伊朗与加沙和平计划预计主导会谈，以色列新总理在内塔尼亚胡离职后寻求重置与华盛顿的关系。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5a60d1c96618d078",
+        "title": "以色列总理艾森科特在佛罗里达首次与特朗普会面",
+        "evidence": "以色列新总理在内塔尼亚胡离职后寻求重置与华盛顿的关系。"
+      }
     },
     {
       "id": "dab3500d8e3db5d8",
@@ -34555,7 +34980,12 @@
       "section": "本期新闻",
       "title_zh": "王沪宁对越南进行正式友好访问",
       "summary_zh": "新华社河内12月22日电(记者董雪 邹学冕)应越南共产党邀请，中共中央政治局常委、全国政协主席王沪宁于12月20日至22日率中共代表团对越南进行正式友好访问，在河内分别同越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦绣会见，同祖国阵线中央委员会主席裴氏明怀举行会谈。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-84754f04a94ca8a0",
+        "title": "王沪宁对越南进行正式友好访问",
+        "evidence": "应越南共产党邀请，中共中央政治局常委、全国政协主席王沪宁于12月20日至22日率中共代表团对越南进行正式友好访问，在河内分别同越共中央总书记、国家主席苏林，"
+      }
     },
     {
       "id": "e562c4ad87c6cbaf",
@@ -34592,7 +35022,12 @@
       "section": "本期新闻",
       "title_zh": "中国对2015年曾出现的冠状病毒再现保持警惕",
       "summary_zh": "报道称已有1例死亡、2例中东呼吸综合征病例，该病可致严重肺炎，大规模接触者追踪正在进行。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1ab1ff7fd5ca54fe",
+        "title": "中国发现中东呼吸综合征冠状病毒病例",
+        "evidence": "报道称已有1例死亡、2例中东呼吸综合征病例，该病可致严重肺炎，大规模接触者追踪正在进行。"
+      }
     },
     {
       "id": "5f113af7dd5704f6",
@@ -34627,7 +35062,12 @@
       "section": "本期新闻",
       "title_zh": "Eisenkot出发参加与特朗普总统的首次会晤",
       "summary_zh": "以色列总理Gadi Eisenkot在启程参加首次会晤前称赞美国总统Donald Trump。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-69725749f75eb158",
+        "title": "以色列总理艾森科特与特朗普首次会晤",
+        "evidence": "以色列总理Gadi Eisenkot在启程参加首次会晤前称赞美国总统Donald Trump"
+      }
     },
     {
       "id": "f82211a838e0dc62",
@@ -34861,7 +35301,13 @@
       "section": "本期新闻",
       "title_zh": "SpaceX发射星舰火箭，尝试首次同时捕获助推器和飞船",
       "summary_zh": "SpaceX周一从得克萨斯州发射巨型星舰火箭，并在发射台成功捕获超重型助推器，尝试首次回收两级；上级将在释放24颗星链卫星后于周二返回。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "editorial_pick": {
+        "order": 7,
+        "reason": "SpaceX星舰尝试首次同时捕获助推器和飞船，标志可重复使用技术突破。",
+        "evidence": "SpaceX发射星舰火箭，尝试首次同时捕获助推器和飞船",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "98726e84ff8a382e",
@@ -35027,7 +35473,12 @@
       "section": "本期新闻",
       "title_zh": "中国成功发射微厘空间低轨卫星系统07组01星、02星",
       "summary_zh": "中新社北京12月22日电 北京时间12月22日2时37分，中国在酒泉卫星发射中心使用快舟一号甲运载火箭，将微厘空间低轨卫星系统07组01星、02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-696341eb63b98167",
+        "title": "中国在酒泉成功发射微厘空间低轨卫星系统07组01星、02星",
+        "evidence": "北京时间12月22日2时37分，中国在酒泉卫星发射中心使用快舟一号甲运载火箭，将微厘空间低轨卫星系统07组01星、02星发射升空"
+      }
     },
     {
       "id": "6ba021c05dc50727",
@@ -35097,7 +35548,12 @@
       "section": "本期新闻",
       "title_zh": "以色列的艾森科特将首次与特朗普会面，寻求重置关系",
       "summary_zh": "以色列总理加迪·艾森科特周二将在海湖庄园首次会见特朗普，寻求重建受损关系。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5a60d1c96618d078",
+        "title": "以色列总理艾森科特在佛罗里达首次与特朗普会面",
+        "evidence": "以色列总理加迪·艾森科特周二将在海湖庄园首次会见特朗普"
+      }
     },
     {
       "id": "c485de497ea1c2a4",
@@ -35443,7 +35899,12 @@
       "section": "本期新闻",
       "title_zh": "金正恩：朝鲜进入应对最新威胁的战备态势",
       "summary_zh": "中新网12月22日电 据朝中社22日报道，朝鲜劳动党总书记、国务委员长金正恩在发表讲话时表示，朝鲜的武力构成已发生变化，新部队列装新型武器系统，进入应对最新威胁的战备态势。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-7d8ee05068b2e061",
+        "title": "朝鲜领导人金正恩关于扩充核力量的讲话与措施",
+        "evidence": "朝鲜的武力构成已发生变化，新部队列装新型武器系统，进入应对最新威胁的战备态势。"
+      }
     },
     {
       "id": "8d75e4cc9a8dbb7e",
@@ -35780,7 +36241,12 @@
       "section": "本期新闻",
       "title_zh": "我国快递年业务量首次突破2000亿件",
       "summary_zh": "中新网12月22日电 据国家邮政局网站消息，国家邮政局监测数据显示，12月21日，2026年第2000亿件快件产生，是一票由顺丰速运承运、从浙江杭州发往内蒙古乌兰察布的算力服务器。从2021年快递年业务量首次突破1000亿件，到2026年迈上2000亿件的新台阶，我国邮政快递市场规模持续壮大，发展质量稳步提升，折射出国民经济稳健前行、动能向新、结构向优的良好态势。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-484d4a2b7bf026f5",
+        "title": "中国2026年快递年业务量首次突破2000亿件",
+        "evidence": "12月21日，2026年第2000亿件快件产生"
+      }
     },
     {
       "id": "b67608eea33d07ce",
@@ -35814,7 +36280,12 @@
       "section": "本期新闻",
       "title_zh": "秘鲁山体泥流致25人死亡后搜救结束",
       "summary_zh": "当局称已找到最后两具失踪者遗体：一名28岁男子和一名15岁少年，并将灾害归因于强降雨。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1b36b873e65e61dc",
+        "title": "秘鲁南部山体滑坡致人员死亡",
+        "evidence": "秘鲁山体泥流致25人死亡后搜救结束"
+      }
     },
     {
       "id": "43229a3e8aad1d9c",
@@ -35885,7 +36356,12 @@
       "section": "本期新闻",
       "title_zh": "美媒：黄仁勋致员工年终信中再次致歉 承诺全力以赴重赢信任",
       "summary_zh": "中新网12月22日电 据美国消费者新闻与商业频道(CNBC)报道，当地时间12月21日，英伟达首席执行官黄仁勋在给员工的年终内部信中，就公司过去几周接连陷入风波向员工道歉，承诺将竭尽全力重新赢得员工的信任。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-b6a7b9fbd821e3e6",
+        "title": "英伟达黄仁勋丑闻及公司危机",
+        "evidence": "就公司过去几周接连陷入风波向员工道歉，承诺将竭尽全力重新赢得员工"
+      }
     },
     {
       "id": "9a59dd27221d3697",
@@ -35921,7 +36397,12 @@
       "section": "本期新闻",
       "title_zh": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题",
       "summary_zh": "中新网12月22日电 据美联社及美国有线电视新闻网(CNN)报道，以色列新任总理艾森科特将于当地时间22日与美国总统特朗普在美佛罗里达州海湖庄园举行首次面对面会晤。伊朗战事和加沙问题预计将成为双方讨论的关键议题。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-5a60d1c96618d078",
+        "title": "以色列总理艾森科特在佛罗里达首次与特朗普会面",
+        "evidence": "以色列新任总理艾森科特将于当地时间22日与美国总统特朗普在美佛罗里达州海湖庄园举行首次面对面会晤。"
+      }
     },
     {
       "id": "b4bf848933e3057b",
@@ -35958,7 +36439,12 @@
       "section": "本期新闻",
       "title_zh": "澳大利亚将网络攻击归咎于“有能力的网络罪犯”并警告下一波攻击",
       "summary_zh": "情报官员称，澳大利亚企业和机构遭受的一波网络攻击来自境外犯罪分子而非国家行为者，并警告攻击手段正在升级。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5a7aeeadf2d3a5e0",
+        "title": "澳大利亚称网络攻击由境外犯罪团伙实施",
+        "evidence": "情报官员称，澳大利亚企业和机构遭受的一波网络攻击来自境外犯罪分子而非国家行为者，并警告攻击手段正在升级。"
+      }
     },
     {
       "id": "0237cddda1466c6e",
@@ -36266,7 +36752,12 @@
       "section": "本期新闻",
       "title_zh": "百万元“抗癌针”诊疗服务有了收费规范",
       "summary_zh": "百万元“抗癌针”诊疗服务有了收费规范-",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-8c25c2d09ba58031",
+        "title": "CAR-T细胞治疗医疗服务费用纳入医保支付",
+        "evidence": "百万元“抗癌针”诊疗服务有了收费规范"
+      }
     },
     {
       "id": "b2e9c770dc7aaa57",
@@ -36298,7 +36789,12 @@
       "section": "本期新闻",
       "title_zh": "事关肿瘤治疗 CAR-T医疗服务费用纳入医保支付",
       "summary_zh": "国家医保局今天印发通知，要求理顺嵌合抗原受体T细胞治疗，也就是“CAR-T细胞治疗”相关医疗服务收费渠道，推动新技术、新产品加快临床应用。CAR-T目前主要获批用于治疗血液系统肿瘤。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-8c25c2d09ba58031",
+        "title": "CAR-T细胞治疗医疗服务费用纳入医保支付",
+        "evidence": "事关肿瘤治疗 CAR-T医疗服务费用纳入医保支付"
+      }
     },
     {
       "id": "fad1e7d52d9718e6",
@@ -36372,7 +36868,12 @@
       "section": "本期新闻",
       "title_zh": "伊朗战争直播：革命卫队称袭击科威特；3名伊朗人在伊拉克遭袭身亡",
       "summary_zh": "革命卫队称在科威特空军基地瞄准“爱国者”导弹，伊拉克谴责巴格达以南致命无人机袭击。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1fd0f5d368f0561",
+        "title": "伊朗革命卫队称袭击科威特美军基地及科威特回应",
+        "evidence": "革命卫队称在科威特空军基地瞄准“爱国者”导弹"
+      }
     },
     {
       "id": "f0d10c2831494cc6",
@@ -36718,7 +37219,12 @@
       "section": "本期新闻",
       "title_zh": "朝鲜采取新措施加强核武库",
       "summary_zh": "领导人金正恩重申朝鲜核地位不可逆转的立场。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7d8ee05068b2e061",
+        "title": "朝鲜领导人金正恩关于扩充核力量的讲话与措施",
+        "evidence": "领导人金正恩重申朝鲜核地位不可逆转的立场。"
+      }
     },
     {
       "id": "2932a3e800cdbb6f",
@@ -36752,7 +37258,12 @@
       "section": "本期新闻",
       "title_zh": "利比亚东部新军事指挥官萨达姆·哈夫塔尔是谁",
       "summary_zh": "作为利比亚东部军事力量强大指挥官的之子，他在推动国家统一进程中着眼于总统职位。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-2c896cf5ba7b7e36",
+        "title": "利比亚东部军事指挥官萨达姆·哈夫塔尔",
+        "evidence": "作为利比亚东部军事力量强大指挥官的之子，他在推动国家统一进程中着眼于总统职位。"
+      }
     },
     {
       "id": "75462b282163bd94",
@@ -36894,7 +37405,12 @@
       "section": "本期新闻",
       "title_zh": "欧盟批评美国MATCH法案威胁欧洲经济主权",
       "summary_zh": "该措施对第三国向中国出口技术施加限制。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-06b17ccc2d87a16c",
+        "title": "美国国会通过收紧对华芯片及设备出口限制法案",
+        "evidence": "该措施对第三国向中国出口技术施加限制"
+      }
     },
     {
       "id": "1eaafeb1fd6f3a33",
@@ -36926,7 +37442,12 @@
       "section": "本期新闻",
       "title_zh": "我国成功发射微厘空间低轨卫星系统07组01星02星",
       "summary_zh": "12月22日2时37分，我国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-696341eb63b98167",
+        "title": "中国在酒泉成功发射微厘空间低轨卫星系统07组01星、02星",
+        "evidence": "12月22日2时37分，我国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星发射升空"
+      }
     },
     {
       "id": "3276ccdc899d0a4b",
@@ -37033,7 +37554,12 @@
       "section": "本期新闻",
       "title_zh": "美国国会批准计算机芯片出口限制，北京承诺“强有力”回应",
       "summary_zh": "美国议员措施恐加剧两大经济体紧张，也遭欧洲盟友批评；法案仍需唐纳德·特朗普颁布。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-06b17ccc2d87a16c",
+        "title": "美国国会通过收紧对华芯片及设备出口限制法案",
+        "evidence": "美国国会批准计算机芯片出口限制，北京承诺“强有力”回应"
+      }
     },
     {
       "id": "b170f113c7526db0",
@@ -37334,22 +37860,44 @@
       "original_category": "环境与气候",
       "content_type": "新闻",
       "tags": [
-        "环境观察"
+        "特朗普",
+        "乌克兰战争",
+        "G20",
+        "泽连斯基"
       ],
       "geography": {
-        "kind": "pair",
-        "code": "UA / RU",
-        "label": "乌克兰 / 俄罗斯",
+        "kind": "multi",
+        "code": "MULTI",
+        "label": "美国 / 乌克兰 / 俄罗斯",
         "countries": [
+          "US",
           "UA",
           "RU"
         ],
-        "basis": "标题或摘要明确提及；不代表国家立场"
+        "basis": "AI 根据标题与摘要识别，附原始材料依据"
       },
       "section": "背景阅读",
-      "title_zh": "特朗普称泽连斯基和普京都必须“解决”乌克兰战争终结问题",
-      "summary_zh": "特朗普称认为乌克兰对战争持续负有部分责任，相关报道为实时更新。",
-      "ai_level": "basic_translation"
+      "title_zh": "特朗普坚称泽连斯基和普京都必须“解决”乌克兰战争",
+      "summary_zh": "在G20其他领导人批评俄罗斯总统后，美国总统特朗普坚称结束乌克兰战争需要泽连斯基和普京共同努力，并称“一个巴掌拍不响”。报道同时提及巴西？",
+      "ai_level": "basic_translation",
+      "title_en": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+      "country_mentions": [
+        {
+          "code": "US",
+          "evidence": "US president speaks at ceremony"
+        },
+        {
+          "code": "UA",
+          "evidence": "Ukraine is in part to blame"
+        },
+        {
+          "code": "RU",
+          "evidence": "rebuke Russian president"
+        }
+      ],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "single_pass"
     },
     {
       "id": "055273d91af1fb58",
@@ -37584,7 +38132,10 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
-        "国际事务"
+        "乌克兰",
+        "流离失所",
+        "国际移民组织",
+        "战争"
       ],
       "geography": {
         "kind": "single",
@@ -37593,23 +38144,35 @@
         "countries": [
           "UA"
         ],
-        "basis": "标题或摘要明确提及；不代表国家立场"
+        "basis": "AI 根据标题与摘要识别，附原始材料依据"
       },
       "section": "背景阅读",
-      "title_zh": "乌克兰：战争与寒冷迫使近400万人逃离",
-      "summary_zh": "国际移民组织总干事艾米·波普警告，乌克兰过去一年近400万人被迫离开家园，寒冷和断电下需紧急行动。",
-      "ai_level": "basic_translation"
+      "title_zh": "乌克兰：战争与严寒迫使近400万人逃离",
+      "summary_zh": "国际移民组织负责人艾米·波普在访问乌克兰期间警告，过去一年乌克兰有近400万人被迫离开家园；若没有紧急行动，随着寒冷和停电持续，可能有更多人流离失所。",
+      "ai_level": "basic_translation",
+      "title_en": "Ukraine: War and cold forced nearly 4 million to flee",
+      "country_mentions": [
+        {
+          "code": "UA",
+          "evidence": "Nearly four million people in Ukraine were forced from their homes"
+        }
+      ],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "single_pass"
     }
   ],
   "events": [
     {
-      "id": "event-34c3310e20b92aac",
+      "id": "event-semantic-69725749f75eb158",
       "lead_id": "34c3310e20b92aac",
       "article_ids": [
-        "34c3310e20b92aac"
+        "34c3310e20b92aac",
+        "5f113af7dd5704f6"
       ],
       "category": "国际政治",
-      "title": "艾森科特抵达海湖庄园首次会晤特朗普"
+      "title": "以色列总理艾森科特与特朗普首次会晤",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-b655fe2a4fcf2ba6",
@@ -37621,22 +38184,30 @@
       "title": "凉爽变化缓解消防员压力，澳大利亚圣诞天气预测受关注"
     },
     {
-      "id": "event-56bc03b43aac0432",
+      "id": "event-semantic-7d8ee05068b2e061",
       "lead_id": "56bc03b43aac0432",
       "article_ids": [
-        "56bc03b43aac0432"
+        "56bc03b43aac0432",
+        "072eb90f9cfead92",
+        "eb7d3c423a30044d",
+        "e32502071a16acce"
       ],
       "category": "国际政治",
-      "title": "朝鲜金正恩呼吁2027年进一步扩充核力量"
+      "title": "朝鲜领导人金正恩关于扩充核力量的讲话与措施",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-0c9b1728f02247d5",
+      "id": "event-semantic-b6a7b9fbd821e3e6",
       "lead_id": "0c9b1728f02247d5",
       "article_ids": [
-        "0c9b1728f02247d5"
+        "0c9b1728f02247d5",
+        "583beacd63a46021",
+        "959ed26d0c759ee1",
+        "afba618629a845e4"
       ],
       "category": "科技与 AI",
-      "title": "标普因黄仁勋丑闻下调英伟达信用评级"
+      "title": "英伟达黄仁勋丑闻及公司危机",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-9a9e74c7b6e2da62",
@@ -37657,13 +38228,22 @@
       "title": "NASA公布阿尔忒弥斯三号短堆叠转运及加注测试安排"
     },
     {
-      "id": "event-66a94c54be957c9d",
+      "id": "event-semantic-5a60d1c96618d078",
       "lead_id": "66a94c54be957c9d",
       "article_ids": [
-        "66a94c54be957c9d"
+        "66a94c54be957c9d",
+        "673edea9ba5f3ab7",
+        "4dfd70a8cac18ecb",
+        "d73ca3ae4ed4eeb0",
+        "6ff5964b7a5614f7",
+        "3d5c7743f5bab928",
+        "5807b37ea1aa30da",
+        "48720299bbc08679",
+        "9a59dd27221d3697"
       ],
       "category": "国际政治",
-      "title": "特朗普首次会见以色列新总理艾森科特"
+      "title": "以色列总理艾森科特在佛罗里达首次与特朗普会面",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-7eddae429c00ed86",
@@ -37684,15 +38264,6 @@
       "title": "伊斯坦布尔一台起重机倒在六层公寓楼上"
     },
     {
-      "id": "event-673edea9ba5f3ab7",
-      "lead_id": "673edea9ba5f3ab7",
-      "article_ids": [
-        "673edea9ba5f3ab7"
-      ],
-      "category": "国际政治",
-      "title": "以色列新总理艾森科特首次会见特朗普，伊朗议题居重要位置"
-    },
-    {
       "id": "event-7344017913278c9b",
       "lead_id": "7344017913278c9b",
       "article_ids": [
@@ -37709,15 +38280,6 @@
       ],
       "category": "国际政治",
       "title": "墨西哥总统谴责又一名墨西哥人在美国ICE羁押期间死亡"
-    },
-    {
-      "id": "event-ed129bc9d047ae7c",
-      "lead_id": "ed129bc9d047ae7c",
-      "article_ids": [
-        "ed129bc9d047ae7c"
-      ],
-      "category": "经济与投资",
-      "title": "2000亿件，中国快递跑量又提质"
     },
     {
       "id": "event-88970e045ed29aa7",
@@ -37738,13 +38300,15 @@
       "title": "香港30天内遭遇4500万次网络攻击"
     },
     {
-      "id": "event-f51241f599de5296",
+      "id": "event-semantic-30381e362b2b4c9e",
       "lead_id": "f51241f599de5296",
       "article_ids": [
-        "f51241f599de5296"
+        "f51241f599de5296",
+        "d716f44dbb2d0c9d"
       ],
       "category": "国际政治",
-      "title": "基辅市长称俄在圣诞节停火前袭击基辅"
+      "title": "俄乌在圣诞停火前后的军事行动",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-32735b7ec05b5da9",
@@ -37753,7 +38317,7 @@
         "32735b7ec05b5da9"
       ],
       "category": "科学与探索",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module"
+      "title": "NASA将直播美国太空行走，修复热控问题并更换泵模块"
     },
     {
       "id": "event-ab70c07f1d8ce0f9",
@@ -37783,13 +38347,15 @@
       "title": "美国12月消费者信心指数环比降至92.2"
     },
     {
-      "id": "event-d0e1ff104f438f57",
+      "id": "event-semantic-9150c979b1d22328",
       "lead_id": "d0e1ff104f438f57",
       "article_ids": [
-        "d0e1ff104f438f57"
+        "d0e1ff104f438f57",
+        "b8985a4d698f355f"
       ],
       "category": "国际政治",
-      "title": "特朗普任命白宫新通讯总监"
+      "title": "特朗普任命贾罗德·阿根为白宫新任通讯主任",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-78a7d82d84b43f6d",
@@ -37801,13 +38367,16 @@
       "title": "普京：今年欧亚经济联盟成员国间贸易总额将突破千亿美元"
     },
     {
-      "id": "event-e5e5f150be0c8693",
+      "id": "event-semantic-4ef1404d1e53c31d",
       "lead_id": "e5e5f150be0c8693",
       "article_ids": [
-        "e5e5f150be0c8693"
+        "e5e5f150be0c8693",
+        "6b8cd4d02badc4eb",
+        "3a0d6f64e6248136"
       ],
       "category": "国际政治",
-      "title": "尼日利亚因难民涌入部分关闭尼日尔边境"
+      "title": "尼日尔驱逐阿拉伯人后尼日利亚关闭边境口岸",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-db939e12fc8e4087",
@@ -37819,13 +38388,20 @@
       "title": "SpaceX星舰上面级和助推器着陆，取得重大进展"
     },
     {
-      "id": "event-4be4325f27cc247e",
+      "id": "event-semantic-b065cae203a1ad54",
       "lead_id": "4be4325f27cc247e",
       "article_ids": [
-        "4be4325f27cc247e"
+        "4be4325f27cc247e",
+        "47426ba61b249514",
+        "67326958474c6386",
+        "7b1def862e29212b",
+        "142fd76981c20fae",
+        "988d0e14e9eca290",
+        "8732a79ea319d9c7"
       ],
       "category": "社会与文化",
-      "title": "马拉多纳医疗团队因足球传奇之死获刑"
+      "title": "阿根廷法院裁定马拉多纳医疗团队对其死亡负有责任并判刑",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-c511a092aed534bd",
@@ -37837,15 +38413,6 @@
       "title": "俄军袭击扎波罗热致至少六死，基辅亦遭袭"
     },
     {
-      "id": "event-d716f44dbb2d0c9d",
-      "lead_id": "d716f44dbb2d0c9d",
-      "article_ids": [
-        "d716f44dbb2d0c9d"
-      ],
-      "category": "国际政治",
-      "title": "俄乌在首次圣诞节停火前加强对桥梁的袭击"
-    },
-    {
       "id": "event-553fa085e7d7a674",
       "lead_id": "553fa085e7d7a674",
       "article_ids": [
@@ -37855,13 +38422,15 @@
       "title": "妻儿被以色列杀害后，父亲尝试在西班牙重建生活"
     },
     {
-      "id": "event-3d2d7a8e0192618b",
+      "id": "event-semantic-009f0ced5ae3e36b",
       "lead_id": "3d2d7a8e0192618b",
       "article_ids": [
-        "3d2d7a8e0192618b"
+        "3d2d7a8e0192618b",
+        "0378cf2add2b7987"
       ],
       "category": "国际政治",
-      "title": "真主党抗议是否是一场生存之战？"
+      "title": "黎巴嫩真主党抗议及围绕解除武装的对峙",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-74ad51a706f73c8a",
@@ -37909,13 +38478,18 @@
       "title": "联合国因以色列障碍抬高成本而上调巴勒斯坦援助呼吁"
     },
     {
-      "id": "event-b3e88dee3448f2ef",
+      "id": "event-semantic-4c15f1311ffd7d6f",
       "lead_id": "b3e88dee3448f2ef",
       "article_ids": [
-        "b3e88dee3448f2ef"
+        "b3e88dee3448f2ef",
+        "14bb348f17acb5a2",
+        "3a7d56e00050ba36",
+        "34d511c2b7df25b4",
+        "6e02fbcea51dc54c"
       ],
       "category": "国际政治",
-      "title": "特朗普称其基金会为白宫附楼购买红十字会总部"
+      "title": "特朗普相关方收购美国红十字会总部大楼并拟并入白宫建筑群",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-fd2b69d2af602e31",
@@ -37933,7 +38507,7 @@
         "f0d53536cea43504"
       ],
       "category": "社会与文化",
-      "title": "Why China's 'Dune' event cancellations highlight the Dalai Lama's significance"
+      "title": "中国取消《沙丘》活动，凸显达赖喇嘛的意义"
     },
     {
       "id": "event-ae5c3bb2127674c9",
@@ -37961,15 +38535,6 @@
       ],
       "category": "国际政治",
       "title": "民主党夺回参议院控制权后将传召赫格塞斯就伊朗战争作证"
-    },
-    {
-      "id": "event-b8985a4d698f355f",
-      "lead_id": "b8985a4d698f355f",
-      "article_ids": [
-        "b8985a4d698f355f"
-      ],
-      "category": "国际政治",
-      "title": "特朗普任命能源官员贾罗德·阿根为白宫新任通讯主任"
     },
     {
       "id": "event-8248cbbab6f6ea82",
@@ -38044,13 +38609,15 @@
       "title": "俄乌圣诞休战能否带来更长期停火？"
     },
     {
-      "id": "event-7b06f3aaa7652cde",
+      "id": "event-semantic-10f2b223eb617f76",
       "lead_id": "7b06f3aaa7652cde",
       "article_ids": [
-        "7b06f3aaa7652cde"
+        "7b06f3aaa7652cde",
+        "24db07df9f1729f0"
       ],
       "category": "国际政治",
-      "title": "中国最高外交官王毅呼吁欧盟视北京为伙伴而非对手"
+      "title": "王毅与欧盟外长卡拉斯通话谈中欧关系",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-4323faec6b3db8e5",
@@ -38134,13 +38701,16 @@
       "title": "巴西警方对弗拉维奥·博尔索纳罗展开洗钱调查"
     },
     {
-      "id": "event-dbc9daa894462d63",
+      "id": "event-semantic-56f756389f4cbde2",
       "lead_id": "dbc9daa894462d63",
       "article_ids": [
-        "dbc9daa894462d63"
+        "dbc9daa894462d63",
+        "eb5885104ce0d58b",
+        "cf3c8e3fbc198861"
       ],
       "category": "国际政治",
-      "title": "乌克兰新型弹道导弹已知信息"
+      "title": "乌克兰称FP-7弹道导弹首次成功打击目标",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-8b40fcb35574ffae",
@@ -38152,15 +38722,6 @@
       "title": "亚马逊的混乱正摆在我们眼前"
     },
     {
-      "id": "event-4dfd70a8cac18ecb",
-      "lead_id": "4dfd70a8cac18ecb",
-      "article_ids": [
-        "4dfd70a8cac18ecb"
-      ],
-      "category": "国际政治",
-      "title": "直播：特朗普会见以色列艾森科特，称对伊朗“没有立即计划”"
-    },
-    {
       "id": "event-012fb157dd89fcca",
       "lead_id": "012fb157dd89fcca",
       "article_ids": [
@@ -38170,22 +38731,16 @@
       "title": "斯洛文尼亚通过针对非政府组织外国资助的法律，重新引发威权倾向担忧"
     },
     {
-      "id": "event-eb5885104ce0d58b",
-      "lead_id": "eb5885104ce0d58b",
-      "article_ids": [
-        "eb5885104ce0d58b"
-      ],
-      "category": "国际政治",
-      "title": "乌克兰称首次成功使用本国弹道导弹"
-    },
-    {
-      "id": "event-0d1e961d7e0243a4",
+      "id": "event-semantic-1b36b873e65e61dc",
       "lead_id": "0d1e961d7e0243a4",
       "article_ids": [
-        "0d1e961d7e0243a4"
+        "0d1e961d7e0243a4",
+        "1fa19c13b7af10ff",
+        "b67608eea33d07ce"
       ],
       "category": "国际政治",
-      "title": "秘鲁山体滑坡将车辆冲入河中，至少23人死亡"
+      "title": "秘鲁南部山体滑坡致人员死亡",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-3ad98f0fac3edef3",
@@ -38195,24 +38750,6 @@
       ],
       "category": "科学与探索",
       "title": "星舰创造历史：首个完整返回地球的轨道火箭"
-    },
-    {
-      "id": "event-1fa19c13b7af10ff",
-      "lead_id": "1fa19c13b7af10ff",
-      "article_ids": [
-        "1fa19c13b7af10ff"
-      ],
-      "category": "国际政治",
-      "title": "秘鲁厄尔尼诺引发新滑坡至少23人死亡"
-    },
-    {
-      "id": "event-47426ba61b249514",
-      "lead_id": "47426ba61b249514",
-      "article_ids": [
-        "47426ba61b249514"
-      ],
-      "category": "社会与文化",
-      "title": "马拉多纳医疗团队因球王之死被判有罪"
     },
     {
       "id": "event-af1fec6a3c51e5de",
@@ -38233,22 +38770,15 @@
       "title": "数千名合法移民正被排除在联邦医疗保险和医疗补助之外"
     },
     {
-      "id": "event-bb8a8193ce938f62",
+      "id": "event-semantic-38690a17d4471f4d",
       "lead_id": "bb8a8193ce938f62",
       "article_ids": [
-        "bb8a8193ce938f62"
+        "bb8a8193ce938f62",
+        "9c4ed2d272b24054"
       ],
       "category": "国际政治",
-      "title": "无人机疑按俄方命令点燃塞尔维亚军工厂"
-    },
-    {
-      "id": "event-583beacd63a46021",
-      "lead_id": "583beacd63a46021",
-      "article_ids": [
-        "583beacd63a46021"
-      ],
-      "category": "经济与投资",
-      "title": "英伟达丑闻如何震动美国对华AI竞赛"
+      "title": "塞尔维亚爆炸事件及俄罗斯参与指控",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-e7fd8ba43d6e1dec",
@@ -38278,33 +38808,6 @@
       "title": "金融服务版ChatGPT借助GPT-6.3 Astra变得更智能"
     },
     {
-      "id": "event-14bb348f17acb5a2",
-      "lead_id": "14bb348f17acb5a2",
-      "article_ids": [
-        "14bb348f17acb5a2"
-      ],
-      "category": "国际政治",
-      "title": "特朗普欲将美国红十字会总部大楼纳入白宫"
-    },
-    {
-      "id": "event-67326958474c6386",
-      "lead_id": "67326958474c6386",
-      "article_ids": [
-        "67326958474c6386"
-      ],
-      "category": "社会与文化",
-      "title": "马拉多纳医生及护理人员因球王之死获刑"
-    },
-    {
-      "id": "event-959ed26d0c759ee1",
-      "lead_id": "959ed26d0c759ee1",
-      "article_ids": [
-        "959ed26d0c759ee1"
-      ],
-      "category": "科技与 AI",
-      "title": "黄仁勋称英伟达设立应急临时团队以维持危机中的公司运转"
-    },
-    {
       "id": "event-ca94fcf67400c61e",
       "lead_id": "ca94fcf67400c61e",
       "article_ids": [
@@ -38314,22 +38817,26 @@
       "title": "小型太阳能遭遇重大阻碍"
     },
     {
-      "id": "event-cdd0fd848a3a0771",
+      "id": "event-semantic-a15a33bb76e47a73",
       "lead_id": "cdd0fd848a3a0771",
       "article_ids": [
-        "cdd0fd848a3a0771"
+        "cdd0fd848a3a0771",
+        "3ebe9f54fb648e9e"
       ],
       "category": "国际政治",
-      "title": "乔安妮·杨案：前夫等人强奸和性侵被定罪后，伯纳姆称“我们需要文化变革”"
+      "title": "乔安妮·杨案：施害者被判刑与定罪后呼吁文化变革",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-4bb6c0e98f9aa0c3",
+      "id": "event-semantic-50e8f55bbf2ca7b3",
       "lead_id": "4bb6c0e98f9aa0c3",
       "article_ids": [
-        "4bb6c0e98f9aa0c3"
+        "4bb6c0e98f9aa0c3",
+        "aa4f558172c33161"
       ],
       "category": "国际政治",
-      "title": "黎巴嫩前总统米歇尔·奥恩抨击港口爆炸案起诉"
+      "title": "2020年贝鲁特港口爆炸案：法官发出逮捕令并遭前总统抨击",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-217a0c8ce66d5f1b",
@@ -38348,15 +38855,6 @@
       ],
       "category": "国际政治",
       "title": "梅根与哈里返英受阻：王室分裂记事"
-    },
-    {
-      "id": "event-3ebe9f54fb648e9e",
-      "lead_id": "3ebe9f54fb648e9e",
-      "article_ids": [
-        "3ebe9f54fb648e9e"
-      ],
-      "category": "国际政治",
-      "title": "乔安妮·杨案：第六名被告获刑八年，审判令人联想到佩利科案"
     },
     {
       "id": "event-4a37b5aa5088fac5",
@@ -38410,16 +38908,7 @@
         "2f566aba592da69d"
       ],
       "category": "国际政治",
-      "title": "意大利左翼反对派在立法选举前就乌克兰问题弥合分歧"
-    },
-    {
-      "id": "event-7b1def862e29212b",
-      "lead_id": "7b1def862e29212b",
-      "article_ids": [
-        "7b1def862e29212b"
-      ],
-      "category": "国际政治",
-      "title": "马拉多纳医疗团队六名成员被判对其死亡有责"
+      "title": "意大利左翼反对派就乌克兰问题弥合分歧 备战议会选举"
     },
     {
       "id": "event-ea23c2a8745e8e2e",
@@ -38431,15 +38920,6 @@
       "title": "SpaceX完成星舰历史性双捕获重大突破"
     },
     {
-      "id": "event-3a7d56e00050ba36",
-      "lead_id": "3a7d56e00050ba36",
-      "article_ids": [
-        "3a7d56e00050ba36"
-      ],
-      "category": "国际政治",
-      "title": "特朗普称红十字会大楼将并入白宫建筑群"
-    },
-    {
       "id": "event-dc8128b77033dda2",
       "lead_id": "dc8128b77033dda2",
       "article_ids": [
@@ -38449,40 +38929,28 @@
       "title": "剑桥大学要求校长在不当行为调查期间回避"
     },
     {
-      "id": "event-8a24802052183431",
+      "id": "event-semantic-06b17ccc2d87a16c",
       "lead_id": "8a24802052183431",
       "article_ids": [
-        "8a24802052183431"
+        "8a24802052183431",
+        "a4958c49bace5f8c",
+        "64918d8cded6dbd4",
+        "9c472650edae7a8c"
       ],
       "category": "科技与 AI",
-      "title": "美国收紧电子芯片出口管制以在人工智能竞赛中遏制中国"
+      "title": "美国国会通过收紧对华芯片及设备出口限制法案",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-6b8cd4d02badc4eb",
-      "lead_id": "6b8cd4d02badc4eb",
-      "article_ids": [
-        "6b8cd4d02badc4eb"
-      ],
-      "category": "国际政治",
-      "title": "尼日利亚在遭尼日尔驱逐阿拉伯人入境后关闭边境口岸"
-    },
-    {
-      "id": "event-2b5d000e4c77484d",
+      "id": "event-semantic-1ab1ff7fd5ca54fe",
       "lead_id": "2b5d000e4c77484d",
       "article_ids": [
-        "2b5d000e4c77484d"
+        "2b5d000e4c77484d",
+        "e562c4ad87c6cbaf"
       ],
       "category": "国际政治",
-      "title": "中国发现三例中东呼吸综合征冠状病毒病例的已知情况"
-    },
-    {
-      "id": "event-d73ca3ae4ed4eeb0",
-      "lead_id": "d73ca3ae4ed4eeb0",
-      "article_ids": [
-        "d73ca3ae4ed4eeb0"
-      ],
-      "category": "国际政治",
-      "title": "以色列新总理会见特朗普，伊朗问题笼罩"
+      "title": "中国发现中东呼吸综合征冠状病毒病例",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-1cea8f16624b23cf",
@@ -38494,13 +38962,15 @@
       "title": "“自由走廊”成为华盛顿非洲矿业雄心受阻的象征"
     },
     {
-      "id": "event-fd59fa8c242c3680",
+      "id": "event-semantic-6c5b5663621f5313",
       "lead_id": "fd59fa8c242c3680",
       "article_ids": [
-        "fd59fa8c242c3680"
+        "fd59fa8c242c3680",
+        "cd99862a3091864b"
       ],
       "category": "国际政治",
-      "title": "黎巴嫩：法国总统誓言支持政府"
+      "title": "马克龙访问黎巴嫩：承诺支持黎巴嫩政府与重建",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-dfd84b20bf95e9d3",
@@ -38512,15 +38982,6 @@
       "title": "袭击致17人死亡后胡塞武装与也门政府相互指责"
     },
     {
-      "id": "event-0378cf2add2b7987",
-      "lead_id": "0378cf2add2b7987",
-      "article_ids": [
-        "0378cf2add2b7987"
-      ],
-      "category": "国际政治",
-      "title": "真主党抗议扩大，黎巴嫩与以色列推进解除武装"
-    },
-    {
       "id": "event-f66fe8fb89ff6f67",
       "lead_id": "f66fe8fb89ff6f67",
       "article_ids": [
@@ -38530,13 +38991,15 @@
       "title": "美国在关塔那摩附近举行军事演习，并计划向基地增派人员"
     },
     {
-      "id": "event-da6aa32bda41b821",
+      "id": "event-semantic-0b5e0a538ce3ec87",
       "lead_id": "da6aa32bda41b821",
       "article_ids": [
-        "da6aa32bda41b821"
+        "da6aa32bda41b821",
+        "26ac868e392817bf"
       ],
       "category": "国际政治",
-      "title": "图片：人群在巨石阵欢呼日出，标志白昼变长的回归"
+      "title": "人群在巨石阵迎接冬至日出",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-23bc57ef17efa3cf",
@@ -38566,24 +39029,6 @@
       "title": "冰岛警方击毙上岸的北极熊"
     },
     {
-      "id": "event-cd99862a3091864b",
-      "lead_id": "cd99862a3091864b",
-      "article_ids": [
-        "cd99862a3091864b"
-      ],
-      "category": "国际政治",
-      "title": "马克龙承诺支持黎巴嫩重建"
-    },
-    {
-      "id": "event-142fd76981c20fae",
-      "lead_id": "142fd76981c20fae",
-      "article_ids": [
-        "142fd76981c20fae"
-      ],
-      "category": "社会与文化",
-      "title": "马拉多纳私人医生被判10年监禁"
-    },
-    {
       "id": "event-ea87cbe112d688e6",
       "lead_id": "ea87cbe112d688e6",
       "article_ids": [
@@ -38599,25 +39044,7 @@
         "ef1d3e2f4e32db9b"
       ],
       "category": "社会与文化",
-      "title": "西班牙最高法院维持对路易斯·鲁维亚莱斯世界杯亲吻案的定罪"
-    },
-    {
-      "id": "event-988d0e14e9eca290",
-      "lead_id": "988d0e14e9eca290",
-      "article_ids": [
-        "988d0e14e9eca290"
-      ],
-      "category": "社会与文化",
-      "title": "马拉多纳医生因足球传奇之死被判最高10年监禁"
-    },
-    {
-      "id": "event-6ff5964b7a5614f7",
-      "lead_id": "6ff5964b7a5614f7",
-      "article_ids": [
-        "6ff5964b7a5614f7"
-      ],
-      "category": "国际政治",
-      "title": "特朗普与以色列艾森科特首次面对面会谈讨论伊朗、加沙和叙利亚"
+      "title": "西班牙最高法院维持对路易斯·鲁维亚莱斯的定罪"
     },
     {
       "id": "event-228805852f695a33",
@@ -38672,15 +39099,6 @@
       ],
       "category": "科技与 AI",
       "title": "“否则你会被取代”：AI如何迫使初级员工“高级化”"
-    },
-    {
-      "id": "event-8732a79ea319d9c7",
-      "lead_id": "8732a79ea319d9c7",
-      "article_ids": [
-        "8732a79ea319d9c7"
-      ],
-      "category": "社会与文化",
-      "title": "马拉多纳医疗团队六名成员因足球运动员死亡被定罪"
     },
     {
       "id": "event-6d2aa140b855ce62",
@@ -38761,16 +39179,20 @@
         "a41f6e5884692fa2"
       ],
       "category": "社会与文化",
-      "title": "'Not the Ukraine of the news’: French company revives lost opera The Fairy’s Kiss"
+      "title": "法国剧团复活失传歌剧《仙女之吻》，称“这不是新闻里的乌克兰”"
     },
     {
-      "id": "event-77f19981429962fe",
+      "id": "event-semantic-484d4a2b7bf026f5",
       "lead_id": "77f19981429962fe",
       "article_ids": [
-        "77f19981429962fe"
+        "ed129bc9d047ae7c",
+        "77f19981429962fe",
+        "60b3e4e7c53cb8b8",
+        "dbc166d5230aaf49"
       ],
       "category": "经济与投资",
-      "title": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”"
+      "title": "中国2026年快递年业务量首次突破2000亿件",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-80c9854ad56ef23c",
@@ -38782,13 +39204,15 @@
       "title": "法国选民为将举行的选举预备在圣诞节爆发激烈辩论"
     },
     {
-      "id": "event-f598afad12993c18",
+      "id": "event-semantic-08777875a448e33b",
       "lead_id": "f598afad12993c18",
       "article_ids": [
-        "f598afad12993c18"
+        "f598afad12993c18",
+        "44458a57837402f6"
       ],
       "category": "国际政治",
-      "title": "英教授：“封杀”中国汽车只能拖慢美国产业升级"
+      "title": "美国禁止中国汽车进入本土市场的报道与评论",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-d69dcd20b7372764",
@@ -38809,13 +39233,16 @@
       "title": "叙利亚母亲和女儿因庇护争议滞留慕尼黑机场"
     },
     {
-      "id": "event-d39b60f617a9deb8",
+      "id": "event-semantic-37d6ccda74ad2632",
       "lead_id": "d39b60f617a9deb8",
       "article_ids": [
-        "d39b60f617a9deb8"
+        "d39b60f617a9deb8",
+        "305786524dcaab80",
+        "22050a13a7d48ae6"
       ],
       "category": "国际政治",
-      "title": "新版“安保三文件”遭日本国内各界强烈批评与反对"
+      "title": "日本政府通过新版安保三文件引发国内外界反对与批评",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-eef344f49d0660a7",
@@ -38836,22 +39263,15 @@
       "title": "巴拉瑞特附近发布紧急丛林火灾警告，塔斯曼国家公园步行者获救"
     },
     {
-      "id": "event-2a456efce68937c7",
+      "id": "event-semantic-66aa442b7bc2450a",
       "lead_id": "2a456efce68937c7",
       "article_ids": [
-        "2a456efce68937c7"
+        "2a456efce68937c7",
+        "458cd34c6a65583c"
       ],
       "category": "国际政治",
-      "title": "巴利亚多利德和莱昂两个小镇售出的三等奖彩票数超过登记人口"
-    },
-    {
-      "id": "event-305786524dcaab80",
-      "lead_id": "305786524dcaab80",
-      "article_ids": [
-        "305786524dcaab80"
-      ],
-      "category": "国际政治",
-      "title": "日本民众集会 反对政府加速推进军事扩张"
+      "title": "西班牙阿兰达德杜罗和贝纳文特圣诞彩票大奖销售",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-4aa198a1bd6fab99",
@@ -38917,15 +39337,6 @@
       "title": "饥荒逼近，世界最年轻国家南苏丹民众失去希望"
     },
     {
-      "id": "event-24db07df9f1729f0",
-      "lead_id": "24db07df9f1729f0",
-      "article_ids": [
-        "24db07df9f1729f0"
-      ],
-      "category": "国际政治",
-      "title": "王毅：中國是歐洲伙伴 冀歐堅持對華伙伴定位和互利合作主基調"
-    },
-    {
       "id": "event-d2a221130fa61391",
       "lead_id": "d2a221130fa61391",
       "article_ids": [
@@ -38962,15 +39373,6 @@
       "title": "“立春除夕春节三连下次在2084年”冲上热搜 专家回应"
     },
     {
-      "id": "event-458cd34c6a65583c",
-      "lead_id": "458cd34c6a65583c",
-      "article_ids": [
-        "458cd34c6a65583c"
-      ],
-      "category": "国际政治",
-      "title": "阿兰达德杜罗和贝纳文特两地圣诞彩票获9亿欧元：“目标达成”"
-    },
-    {
       "id": "event-2f41d50cede06ecd",
       "lead_id": "2f41d50cede06ecd",
       "article_ids": [
@@ -38989,15 +39391,6 @@
       "title": "2026年人工智能改变了工作——但并非多数人预测的方式"
     },
     {
-      "id": "event-34d511c2b7df25b4",
-      "lead_id": "34d511c2b7df25b4",
-      "article_ids": [
-        "34d511c2b7df25b4"
-      ],
-      "category": "国际政治",
-      "title": "特朗普最新举动：为其个人基金会从所领导政府购得红十字会总部"
-    },
-    {
       "id": "event-5001b27fa865f0c7",
       "lead_id": "5001b27fa865f0c7",
       "article_ids": [
@@ -39005,15 +39398,6 @@
       ],
       "category": "国际政治",
       "title": "关于中国新发神秘中东呼吸综合征病例需要了解的事"
-    },
-    {
-      "id": "event-3a0d6f64e6248136",
-      "lead_id": "3a0d6f64e6248136",
-      "article_ids": [
-        "3a0d6f64e6248136"
-      ],
-      "category": "国际政治",
-      "title": "尼日尔驱逐马哈米德阿拉伯人，尼日利亚关闭边境口岸"
     },
     {
       "id": "event-178f237b7de86574",
@@ -39061,15 +39445,6 @@
       "title": "2026年AAmA当代艺术展在浙江宁波启幕"
     },
     {
-      "id": "event-26ac868e392817bf",
-      "lead_id": "26ac868e392817bf",
-      "article_ids": [
-        "26ac868e392817bf"
-      ],
-      "category": "国际政治",
-      "title": "数千人迎接巨石阵日出，白昼变长回归"
-    },
-    {
       "id": "event-1f7490f351165c57",
       "lead_id": "1f7490f351165c57",
       "article_ids": [
@@ -39115,13 +39490,15 @@
       "title": "西班牙议会在立法会期最后一天批准多项社会措施及银行业税"
     },
     {
-      "id": "event-cc739eef3bf55ba8",
+      "id": "event-semantic-06a8bb9fa7055320",
       "lead_id": "cc739eef3bf55ba8",
       "article_ids": [
-        "cc739eef3bf55ba8"
+        "cc739eef3bf55ba8",
+        "a94bcf05fdf8e9f7"
       ],
       "category": "环境与气候",
-      "title": "厄尔尼诺将于1月达峰，但到3月仍将非常强"
+      "title": "厄尔尼诺将于1月达到峰值并继续引发极端天气",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-4e0d7107d7ed3ccd",
@@ -39160,15 +39537,6 @@
       "title": "2026年十大最佳爵士专辑"
     },
     {
-      "id": "event-cf3c8e3fbc198861",
-      "lead_id": "cf3c8e3fbc198861",
-      "article_ids": [
-        "cf3c8e3fbc198861"
-      ],
-      "category": "国际政治",
-      "title": "乌克兰称FP-7弹道导弹首次成功打击"
-    },
-    {
       "id": "event-f4e4975eae8995bd",
       "lead_id": "f4e4975eae8995bd",
       "article_ids": [
@@ -39176,15 +39544,6 @@
       ],
       "category": "社会与文化",
       "title": "Canal+因付费电视税上调威胁撤出法国电影业资助"
-    },
-    {
-      "id": "event-aa4f558172c33161",
-      "lead_id": "aa4f558172c33161",
-      "article_ids": [
-        "aa4f558172c33161"
-      ],
-      "category": "国际政治",
-      "title": "法官就2020年贝鲁特港口爆炸案发出逮捕令"
     },
     {
       "id": "event-ae183103216e56ad",
@@ -39232,15 +39591,6 @@
       "title": "忠诚写在每一公里——联勤保障部队汽车运输某团重装备运输营转型建设记事"
     },
     {
-      "id": "event-072eb90f9cfead92",
-      "lead_id": "072eb90f9cfead92",
-      "article_ids": [
-        "072eb90f9cfead92"
-      ],
-      "category": "国际政治",
-      "title": "朝鲜领导人金正恩呼吁2027年进一步扩充核力量"
-    },
-    {
       "id": "event-06014a6840954f1d",
       "lead_id": "06014a6840954f1d",
       "article_ids": [
@@ -39250,22 +39600,27 @@
       "title": "调查称中国间谍疑针对报道国家安全的美国新闻网站"
     },
     {
-      "id": "event-cc2506b668ab02e8",
+      "id": "event-semantic-2c896cf5ba7b7e36",
       "lead_id": "cc2506b668ab02e8",
       "article_ids": [
-        "cc2506b668ab02e8"
+        "cc2506b668ab02e8",
+        "2932a3e800cdbb6f"
       ],
       "category": "国际政治",
-      "title": "法国重开班加西领事馆，哈夫塔尔之子将接掌军中指挥"
+      "title": "利比亚东部军事指挥官萨达姆·哈夫塔尔",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-2ba54860c300c72a",
+      "id": "event-semantic-5a7aeeadf2d3a5e0",
       "lead_id": "2ba54860c300c72a",
       "article_ids": [
-        "2ba54860c300c72a"
+        "2ba54860c300c72a",
+        "a39b421194adc248",
+        "b4bf848933e3057b"
       ],
       "category": "国际政治",
-      "title": "澳大利亚称一波网络攻击由犯罪团伙而非国家行为体实施"
+      "title": "澳大利亚称网络攻击由境外犯罪团伙实施",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-63b2edd445574fe2",
@@ -39320,24 +39675,6 @@
       ],
       "category": "国际政治",
       "title": "埃及学家发现与拉美西斯二世之子有关的遗址"
-    },
-    {
-      "id": "event-44458a57837402f6",
-      "lead_id": "44458a57837402f6",
-      "article_ids": [
-        "44458a57837402f6"
-      ],
-      "category": "经济与投资",
-      "title": "美国未来15年禁止中国汽车，批评者称此举损害美国驾驶者与气候"
-    },
-    {
-      "id": "event-9c4ed2d272b24054",
-      "lead_id": "9c4ed2d272b24054",
-      "article_ids": [
-        "9c4ed2d272b24054"
-      ],
-      "category": "国际政治",
-      "title": "塞尔维亚爆炸死亡人数升至20人，俄罗斯继续否认参与"
     },
     {
       "id": "event-c66e898fd2cbae87",
@@ -39457,15 +39794,6 @@
       "title": "近400件（套）回归中国文物在北京展出"
     },
     {
-      "id": "event-a94bcf05fdf8e9f7",
-      "lead_id": "a94bcf05fdf8e9f7",
-      "article_ids": [
-        "a94bcf05fdf8e9f7"
-      ],
-      "category": "环境与气候",
-      "title": "破纪录厄尔尼诺将于1月达到峰值并继续引发“极端天气”"
-    },
-    {
       "id": "event-cd1e93e36f33ae0c",
       "lead_id": "cd1e93e36f33ae0c",
       "article_ids": [
@@ -39502,22 +39830,15 @@
       "title": "完善民企参与国家重大项目建设长效机制 相关方案发布"
     },
     {
-      "id": "event-3d5c7743f5bab928",
-      "lead_id": "3d5c7743f5bab928",
-      "article_ids": [
-        "3d5c7743f5bab928"
-      ],
-      "category": "国际政治",
-      "title": "以色列艾森科特赴佛罗里达与特朗普首次会谈加沙和伊朗问题"
-    },
-    {
-      "id": "event-dda80c56c2512b01",
+      "id": "event-semantic-8c5507f27c645076",
       "lead_id": "dda80c56c2512b01",
       "article_ids": [
-        "dda80c56c2512b01"
+        "dda80c56c2512b01",
+        "822a30a2e38beec7"
       ],
       "category": "国际政治",
-      "title": "在据称“世界第一所大学”发现巨型马赛克，亚里士多德曾在此教亚历山大"
+      "title": "希腊米埃萨/米耶扎遗址大型马赛克出土",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-ff49746580cda1d5",
@@ -39644,15 +39965,6 @@
       ],
       "category": "国际政治",
       "title": "欧洲转向乌克兰，欲打造不依赖中美的无人机产业"
-    },
-    {
-      "id": "event-822a30a2e38beec7",
-      "lead_id": "822a30a2e38beec7",
-      "article_ids": [
-        "822a30a2e38beec7"
-      ],
-      "category": "社会与文化",
-      "title": "亚历山大大帝求学旧址出土罕见大型马赛克"
     },
     {
       "id": "event-ac828a5048649da3",
@@ -39796,7 +40108,7 @@
         "7d72eb2a319d2ecb"
       ],
       "category": "科技与 AI",
-      "title": "人大常委會本月底開會 審議包括十五屆港澳區人大代表辦法草案"
+      "title": "人大常委会月底开会 审议港澳区人大代表办法草案等"
     },
     {
       "id": "event-2aef7b86842d3b77",
@@ -45172,31 +45484,13 @@
       "title": "今年离开我们的人：音乐和电影偶像、艺术家、记者、政界人士及难忘的Maricarmen"
     },
     {
-      "id": "event-a4958c49bace5f8c",
-      "lead_id": "a4958c49bace5f8c",
-      "article_ids": [
-        "a4958c49bace5f8c"
-      ],
-      "category": "科技与 AI",
-      "title": "中国和欧盟为何不满美国限制芯片出口的法律，特朗普会否决吗？"
-    },
-    {
-      "id": "event-6e02fbcea51dc54c",
-      "lead_id": "6e02fbcea51dc54c",
-      "article_ids": [
-        "6e02fbcea51dc54c"
-      ],
-      "category": "国际政治",
-      "title": "华盛顿邮报：特朗普政府同意将红十字会总部出售给特朗普图书馆基金会"
-    },
-    {
       "id": "event-ee236989c6c080f0",
       "lead_id": "ee236989c6c080f0",
       "article_ids": [
         "ee236989c6c080f0"
       ],
       "category": "经济与投资",
-      "title": "北京高质量发展蓝皮书发布 提出六条路径推进北京高质量发展"
+      "title": "北京高质量发展蓝皮书发布 提出六条路径"
     },
     {
       "id": "event-7897fa763b3e6ea7",
@@ -45253,15 +45547,6 @@
       "title": "世界看雄安·看见未来"
     },
     {
-      "id": "event-a39b421194adc248",
-      "lead_id": "a39b421194adc248",
-      "article_ids": [
-        "a39b421194adc248"
-      ],
-      "category": "国际政治",
-      "title": "澳大利亚警告网络攻击威胁加剧且手段日益复杂"
-    },
-    {
       "id": "event-a4b96f05f88d6a77",
       "lead_id": "a4b96f05f88d6a77",
       "article_ids": [
@@ -45298,15 +45583,6 @@
       "title": "澳大利亚阿尔巴尼斯誓言在网络攻击潮中保护供应链"
     },
     {
-      "id": "event-60b3e4e7c53cb8b8",
-      "lead_id": "60b3e4e7c53cb8b8",
-      "article_ids": [
-        "60b3e4e7c53cb8b8"
-      ],
-      "category": "经济与投资",
-      "title": "中国快递年业务量首次突破2000亿件"
-    },
-    {
       "id": "event-cba0ae373f409877",
       "lead_id": "cba0ae373f409877",
       "article_ids": [
@@ -45325,31 +45601,15 @@
       "title": "一个雪季挣两三万，雪场来了群“候鸟”教练"
     },
     {
-      "id": "event-a841b6d71c65cb5e",
-      "lead_id": "a841b6d71c65cb5e",
-      "article_ids": [
-        "a841b6d71c65cb5e"
-      ],
-      "category": "国际政治",
-      "title": "科威特回应导弹和无人机袭击，伊朗瞄准美国爱国者系统"
-    },
-    {
-      "id": "event-22050a13a7d48ae6",
-      "lead_id": "22050a13a7d48ae6",
-      "article_ids": [
-        "22050a13a7d48ae6"
-      ],
-      "category": "国际政治",
-      "title": "日本多方反对新版“安保三文件”：朝危险方向越走越远"
-    },
-    {
-      "id": "event-3b3d59bbefdac378",
+      "id": "event-semantic-84754f04a94ca8a0",
       "lead_id": "3b3d59bbefdac378",
       "article_ids": [
-        "3b3d59bbefdac378"
+        "3b3d59bbefdac378",
+        "dd38a667c7dd57c1"
       ],
       "category": "国际政治",
-      "title": "王沪宁对越南进行正式友好访问"
+      "title": "王沪宁对越南进行正式友好访问",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-50229d3d763d3782",
@@ -45404,15 +45664,6 @@
       ],
       "category": "国际政治",
       "title": "格陵兰曾准备应对美国像抓马杜罗那样抓走总理"
-    },
-    {
-      "id": "event-5807b37ea1aa30da",
-      "lead_id": "5807b37ea1aa30da",
-      "article_ids": [
-        "5807b37ea1aa30da"
-      ],
-      "category": "国际政治",
-      "title": "以色列新总理寻求向特朗普表明自己是合适的盟友"
     },
     {
       "id": "event-dab3500d8e3db5d8",
@@ -45485,33 +45736,6 @@
       ],
       "category": "社会与文化",
       "title": "David Lisnard推崇的“教育券”被指部分导致瑞典学校隔离"
-    },
-    {
-      "id": "event-dd38a667c7dd57c1",
-      "lead_id": "dd38a667c7dd57c1",
-      "article_ids": [
-        "dd38a667c7dd57c1"
-      ],
-      "category": "国际政治",
-      "title": "王沪宁对越南进行正式友好访问"
-    },
-    {
-      "id": "event-e562c4ad87c6cbaf",
-      "lead_id": "e562c4ad87c6cbaf",
-      "article_ids": [
-        "e562c4ad87c6cbaf"
-      ],
-      "category": "国际政治",
-      "title": "中国对2015年曾出现的冠状病毒再现保持警惕"
-    },
-    {
-      "id": "event-5f113af7dd5704f6",
-      "lead_id": "5f113af7dd5704f6",
-      "article_ids": [
-        "5f113af7dd5704f6"
-      ],
-      "category": "国际政治",
-      "title": "Eisenkot出发参加与特朗普总统的首次会晤"
     },
     {
       "id": "event-f82211a838e0dc62",
@@ -45613,13 +45837,15 @@
       "title": "AI短剧浪潮下影视产业园如何转型"
     },
     {
-      "id": "event-7b0c3dab5cd63b90",
+      "id": "event-semantic-696341eb63b98167",
       "lead_id": "7b0c3dab5cd63b90",
       "article_ids": [
-        "7b0c3dab5cd63b90"
+        "7b0c3dab5cd63b90",
+        "1eaafeb1fd6f3a33"
       ],
       "category": "国际政治",
-      "title": "中国成功发射微厘空间低轨卫星系统07组01星、02星"
+      "title": "中国在酒泉成功发射微厘空间低轨卫星系统07组01星、02星",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-6ba021c05dc50727",
@@ -45629,15 +45855,6 @@
       ],
       "category": "经济与投资",
       "title": "工业挑大梁、扩内需促投资：广东明确2027年经济工作重点"
-    },
-    {
-      "id": "event-48720299bbc08679",
-      "lead_id": "48720299bbc08679",
-      "article_ids": [
-        "48720299bbc08679"
-      ],
-      "category": "国际政治",
-      "title": "以色列的艾森科特将首次与特朗普会面，寻求重置关系"
     },
     {
       "id": "event-c485de497ea1c2a4",
@@ -45721,15 +45938,6 @@
       "title": "“十五五”开局良好 广东指明“六个加力”方向"
     },
     {
-      "id": "event-eb7d3c423a30044d",
-      "lead_id": "eb7d3c423a30044d",
-      "article_ids": [
-        "eb7d3c423a30044d"
-      ],
-      "category": "国际政治",
-      "title": "金正恩：朝鲜进入应对最新威胁的战备态势"
-    },
-    {
       "id": "event-8d75e4cc9a8dbb7e",
       "lead_id": "8d75e4cc9a8dbb7e",
       "article_ids": [
@@ -45811,24 +46019,6 @@
       "title": "大模型付费能解决盈利难题吗"
     },
     {
-      "id": "event-dbc166d5230aaf49",
-      "lead_id": "dbc166d5230aaf49",
-      "article_ids": [
-        "dbc166d5230aaf49"
-      ],
-      "category": "经济与投资",
-      "title": "我国快递年业务量首次突破2000亿件"
-    },
-    {
-      "id": "event-b67608eea33d07ce",
-      "lead_id": "b67608eea33d07ce",
-      "article_ids": [
-        "b67608eea33d07ce"
-      ],
-      "category": "国际政治",
-      "title": "秘鲁山体泥流致25人死亡后搜救结束"
-    },
-    {
       "id": "event-43229a3e8aad1d9c",
       "lead_id": "43229a3e8aad1d9c",
       "article_ids": [
@@ -45836,33 +46026,6 @@
       ],
       "category": "国际政治",
       "title": "前官员称台湾统一后支持独立的政党应被禁止"
-    },
-    {
-      "id": "event-afba618629a845e4",
-      "lead_id": "afba618629a845e4",
-      "article_ids": [
-        "afba618629a845e4"
-      ],
-      "category": "国际政治",
-      "title": "美媒：黄仁勋致员工年终信中再次致歉 承诺全力以赴重赢信任"
-    },
-    {
-      "id": "event-9a59dd27221d3697",
-      "lead_id": "9a59dd27221d3697",
-      "article_ids": [
-        "9a59dd27221d3697"
-      ],
-      "category": "国际政治",
-      "title": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题"
-    },
-    {
-      "id": "event-b4bf848933e3057b",
-      "lead_id": "b4bf848933e3057b",
-      "article_ids": [
-        "b4bf848933e3057b"
-      ],
-      "category": "科技与 AI",
-      "title": "澳大利亚将网络攻击归咎于“有能力的网络罪犯”并警告下一波攻击"
     },
     {
       "id": "event-0237cddda1466c6e",
@@ -45937,22 +46100,15 @@
       "title": "科威特遭伊朗袭击 警报响起"
     },
     {
-      "id": "event-a48a90c201466910",
+      "id": "event-semantic-8c25c2d09ba58031",
       "lead_id": "a48a90c201466910",
       "article_ids": [
-        "a48a90c201466910"
-      ],
-      "category": "国际政治",
-      "title": "百万元“抗癌针”诊疗服务有了收费规范"
-    },
-    {
-      "id": "event-b2e9c770dc7aaa57",
-      "lead_id": "b2e9c770dc7aaa57",
-      "article_ids": [
+        "a48a90c201466910",
         "b2e9c770dc7aaa57"
       ],
-      "category": "社会与文化",
-      "title": "事关肿瘤治疗 CAR-T医疗服务费用纳入医保支付"
+      "category": "国际政治",
+      "title": "CAR-T细胞治疗医疗服务费用纳入医保支付",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-fad1e7d52d9718e6",
@@ -45964,13 +46120,15 @@
       "title": "美国项目推动者离任后菲律宾克 Pax Silica 中心前景如何"
     },
     {
-      "id": "event-9bb1f133c8dbd1df",
+      "id": "event-semantic-a1fd0f5d368f0561",
       "lead_id": "9bb1f133c8dbd1df",
       "article_ids": [
+        "a841b6d71c65cb5e",
         "9bb1f133c8dbd1df"
       ],
       "category": "国际政治",
-      "title": "伊朗战争直播：革命卫队称袭击科威特；3名伊朗人在伊拉克遭袭身亡"
+      "title": "伊朗革命卫队称袭击科威特美军基地及科威特回应",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-f0d10c2831494cc6",
@@ -46054,24 +46212,6 @@
       "title": "好奇号博客，第5104-5110火星日：在“Valle Grande”拍摄沉积特征"
     },
     {
-      "id": "event-e32502071a16acce",
-      "lead_id": "e32502071a16acce",
-      "article_ids": [
-        "e32502071a16acce"
-      ],
-      "category": "国际政治",
-      "title": "朝鲜采取新措施加强核武库"
-    },
-    {
-      "id": "event-2932a3e800cdbb6f",
-      "lead_id": "2932a3e800cdbb6f",
-      "article_ids": [
-        "2932a3e800cdbb6f"
-      ],
-      "category": "国际政治",
-      "title": "利比亚东部新军事指挥官萨达姆·哈夫塔尔是谁"
-    },
-    {
       "id": "event-75462b282163bd94",
       "lead_id": "75462b282163bd94",
       "article_ids": [
@@ -46099,24 +46239,6 @@
       "title": "伊拉克在无人机袭击致4人死亡后下令调查"
     },
     {
-      "id": "event-64918d8cded6dbd4",
-      "lead_id": "64918d8cded6dbd4",
-      "article_ids": [
-        "64918d8cded6dbd4"
-      ],
-      "category": "经济与投资",
-      "title": "欧盟批评美国MATCH法案威胁欧洲经济主权"
-    },
-    {
-      "id": "event-1eaafeb1fd6f3a33",
-      "lead_id": "1eaafeb1fd6f3a33",
-      "article_ids": [
-        "1eaafeb1fd6f3a33"
-      ],
-      "category": "国际政治",
-      "title": "我国成功发射微厘空间低轨卫星系统07组01星02星"
-    },
-    {
       "id": "event-3276ccdc899d0a4b",
       "lead_id": "3276ccdc899d0a4b",
       "article_ids": [
@@ -46133,15 +46255,6 @@
       ],
       "category": "社会与文化",
       "title": "香港摄影师Alfred Ko镜头下变迁的中国：四十年历程"
-    },
-    {
-      "id": "event-9c472650edae7a8c",
-      "lead_id": "9c472650edae7a8c",
-      "article_ids": [
-        "9c472650edae7a8c"
-      ],
-      "category": "科技与 AI",
-      "title": "美国国会批准计算机芯片出口限制，北京承诺“强有力”回应"
     },
     {
       "id": "event-b170f113c7526db0",
@@ -46269,7 +46382,7 @@
         "9db4b87f50d017a2"
       ],
       "category": "国际政治",
-      "title": "乌克兰：战争与寒冷迫使近400万人逃离"
+      "title": "乌克兰：战争与严寒迫使近400万人逃离"
     },
     {
       "id": "event-c5ec74f0d8cf7b63",
@@ -46287,54 +46400,66 @@
         "8cf7a84e34bd3544"
       ],
       "category": "环境与气候",
-      "title": "特朗普称泽连斯基和普京都必须“解决”乌克兰战争终结问题"
+      "title": "特朗普坚称泽连斯基和普京都必须“解决”乌克兰战争"
     }
   ],
   "briefing": [
     {
-      "event_id": "event-f51241f599de5296",
-      "article_id": "f51241f599de5296",
-      "title": "基辅市长称俄在圣诞节停火前袭击基辅",
-      "summary": "乌克兰国家紧急服务局称，俄对乌南部城市扎波罗热的袭击致6人死亡、9人受伤，其中包括一名儿童。",
-      "category": "国际政治",
-      "selection": {
-        "impact": "节日停火前持续袭击致平民伤亡，冲突紧迫且影响直接",
-        "independent_sources": 1,
-        "social_heat": "unavailable"
-      }
-    },
-    {
-      "event_id": "event-56bc03b43aac0432",
+      "event_id": "event-semantic-7d8ee05068b2e061",
       "article_id": "56bc03b43aac0432",
       "title": "朝鲜金正恩呼吁2027年进一步扩充核力量",
       "summary": "朝鲜领导人金正恩呼吁扩充核力量，并誓言抵抗外部削弱其核武国家战略地位的企图。",
       "category": "国际政治",
       "selection": {
-        "impact": "朝鲜明确2027年扩核，牵动东北亚安全与核扩散风险",
+        "impact": "朝鲜领导人呼吁扩充核力量，直接影响地区安全与全球防扩散。",
         "independent_sources": 1,
         "social_heat": "unavailable"
       }
     },
     {
-      "event_id": "event-1c2cd4b26c4287cc",
-      "article_id": "1c2cd4b26c4287cc",
-      "title": "中国就美国新芯片限制威胁采取“反制措施”",
-      "summary": "美国议员称，通过该立法对保持华盛顿在技术竞赛中的领先地位至关重要。",
-      "category": "科技与 AI",
-      "selection": {
-        "impact": "美新芯片限制可能引发中方反制，冲击科技与贸易",
-        "independent_sources": 1,
-        "social_heat": "unavailable"
-      }
-    },
-    {
-      "event_id": "event-ea4c8a05d8067433",
-      "article_id": "ea4c8a05d8067433",
-      "title": "伊朗军方攫取国家石油财富以资助战争机器",
-      "summary": "对多年公共支出的分析揭示将军们如何建立可在任何代价下确保自身存续的军火库；普通伊朗人付出代价。",
+      "event_id": "event-semantic-30381e362b2b4c9e",
+      "article_id": "f51241f599de5296",
+      "title": "基辅市长称俄在圣诞节停火前袭击基辅",
+      "summary": "乌克兰国家紧急服务局称，俄对乌南部城市扎波罗热的袭击致6人死亡、9人受伤，其中包括一名儿童。",
       "category": "国际政治",
       "selection": {
-        "impact": "伊朗军方攫取石油财富资助战争机器，揭示权力与民生代价",
+        "impact": "基辅市长称俄在圣诞停火前袭击基辅，造成平民伤亡，冲突升级紧迫。",
+        "independent_sources": 1,
+        "social_heat": "unavailable"
+      }
+    },
+    {
+      "event_id": "event-ef1d3e2f4e32db9b",
+      "article_id": "ef1d3e2f4e32db9b",
+      "title": "西班牙最高法院维持对路易斯·鲁维亚莱斯的定罪",
+      "summary": "西班牙最高法院维持对鲁维亚莱斯的定罪。此前他因在2023年女足世界杯决赛后未经同意亲吻队长珍妮·埃尔莫索而被定罪。",
+      "category": "社会与文化",
+      "selection": {
+        "impact": "最高法院维持鲁维亚莱斯定罪，确立未经同意亲吻的司法先例，具制度意义。",
+        "independent_sources": 2,
+        "social_heat": "unavailable"
+      }
+    },
+    {
+      "event_id": "event-8ae9760aafa5f600",
+      "article_id": "8ae9760aafa5f600",
+      "title": "中国和欧盟批评美国限制人工智能芯片出口的举措",
+      "summary": "中国商务部警告，若美国在通过新法律后继续推进此举，中方将采取反制措施。",
+      "category": "科技与 AI",
+      "selection": {
+        "impact": "中美欧芯片出口管制争端升级，中国威胁反制，影响全球科技供应链。",
+        "independent_sources": 2,
+        "social_heat": "unavailable"
+      }
+    },
+    {
+      "event_id": "event-bd8b35964c536502",
+      "article_id": "bd8b35964c536502",
+      "title": "英政府被告知：水务公司新规或造成40亿英镑公共财政缺口",
+      "summary": "材料称，财政部警告英格兰和威尔士水务业的负债将计入政府资产负债表，严格的新规或造成40亿英镑财政缺口。",
+      "category": "经济与投资",
+      "selection": {
+        "impact": "英国水务新规或致40亿英镑财政缺口，影响公共财政与水务行业稳定。",
         "independent_sources": 1,
         "social_heat": "unavailable"
       }
@@ -46346,43 +46471,31 @@
       "summary": "南苏丹民众面临干旱、冲突和援助削减，急需食物和医疗，基本生存要素正变得无法获得。",
       "category": "社会与文化",
       "selection": {
-        "impact": "南苏丹饥荒逼近，涉及大规模人道救援紧迫需求",
+        "impact": "南苏丹饥荒逼近，民众失去希望，人道主义危机严重且紧迫。",
         "independent_sources": 1,
+        "social_heat": "unavailable"
+      }
+    },
+    {
+      "event_id": "event-863c92fa9292b1c8",
+      "article_id": "863c92fa9292b1c8",
+      "title": "SpaceX发射星舰火箭，尝试首次同时捕获助推器和飞船",
+      "summary": "SpaceX周一从得克萨斯州发射巨型星舰火箭，并在发射台成功捕获超重型助推器，尝试首次回收两级；上级将在释放24颗星链卫星后于周二返回。",
+      "category": "科学与探索",
+      "selection": {
+        "impact": "SpaceX星舰尝试首次同时捕获助推器和飞船，标志可重复使用技术突破。",
+        "independent_sources": 2,
         "social_heat": "unavailable"
       }
     },
     {
       "event_id": "event-7d72eb2a319d2ecb",
       "article_id": "7d72eb2a319d2ecb",
-      "title": "人大常委會本月底開會 審議包括十五屆港澳區人大代表辦法草案",
-      "summary": "十四屆全國人大常委會第二十六次會議將於本月28日至31日在北京舉行。 會議將審議第十五屆全國人大代表名額和選舉問題的決定草案、香港特區和澳門特區選舉第十五屆全國人大代表的辦法草案，以及召開第十四屆全國人民代表大會第五次會議的決定草案、人工智能法草案等。 會議其他議程還包括審議全國人大常委會代表資格審查委員會關於個別代表的代表資格報告和有關任免案等。 編輯：黃佩珊",
+      "title": "人大常委会月底开会 审议港澳区人大代表办法草案等",
+      "summary": "十四届全国人大常委会第二十六次会议将于本月28日至31日在北京举行，审议第十五届全国人大代表名额和选举问题的决定草案、香港和澳门特区选举办法草案、人工智能法草案等。",
       "category": "科技与 AI",
       "selection": {
-        "impact": "人大常委会月底审议港澳人大代表选举办法，涉制度安排",
-        "independent_sources": 1,
-        "social_heat": "unavailable"
-      }
-    },
-    {
-      "event_id": "event-48af8f6269a8a9bb",
-      "article_id": "48af8f6269a8a9bb",
-      "title": "美国计划“抹去”部分公共土地管理职能，引发广泛担忧",
-      "summary": "美国内政部长伯格姆重组负责公园和保护的基层机构，公共土地倡导者担忧管理变化、人员削减及对伐木采矿等监管的影响。",
-      "category": "环境与气候",
-      "selection": {
-        "impact": "美重组公共土地管理职能，可能改变环保与资源监管",
-        "independent_sources": 1,
-        "social_heat": "unavailable"
-      }
-    },
-    {
-      "event_id": "event-f1900409b152c50d",
-      "article_id": "f1900409b152c50d",
-      "title": "厄瓜多尔以东？西班牙格拉纳达西部发生4.7级地震，安达卢西亚东部部分地区有震感",
-      "summary": "17时33分发生一次未报告损失的地震，让格拉纳达居民想起今年夏天的事件，并促使安达卢西亚政府启动预紧急计划。",
-      "category": "国际政治",
-      "selection": {
-        "impact": "重大公共安全",
+        "impact": "全国人大常委会将审议港澳人大代表选举办法草案，涉及制度安排。",
         "independent_sources": 1,
         "social_heat": "unavailable"
       }
@@ -46430,5 +46543,32 @@
       "全球": 583
     }
   },
-  "reading_minutes": 174
+  "reading_minutes": 173,
+  "social_posts": [
+    {
+      "id": "0ebb2bce86ef845a",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "source_id": "lenny-newsletter",
+      "category": "科技与 AI",
+      "published_at": "2026-12-22T13:31:57+00:00",
+      "feed_excerpt": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "summary": "",
+      "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+      "date_precision": "timestamp",
+      "authors": [
+        "Lenny Rachitsky"
+      ],
+      "source_name": "Lenny's Newsletter",
+      "publisher_family": "lenny",
+      "source_region": "美国",
+      "source_kind": "opinion",
+      "content_type": "观点",
+      "section": "业界声音"
+    }
+  ],
+  "revision": 1,
+  "revision_note": "首次出版",
+  "published_at": "2026-12-23T06:35:56.862638+00:00",
+  "content_hash": "c4301629fee50aa42e73e8793651550e49a170ed0ef1fa3bb14a606e797d742b"
 }

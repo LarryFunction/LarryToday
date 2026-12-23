@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-23",
+  "checked_at": "2026-12-23T06:35:57.195644+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "以色列总理艾森科特在佛罗里达首次与特朗普会面",
+      "article_ids": [
+        "66a94c54be957c9d",
+        "673edea9ba5f3ab7",
+        "4dfd70a8cac18ecb",
+        "d73ca3ae4ed4eeb0",
+        "6ff5964b7a5614f7",
+        "3d5c7743f5bab928",
+        "5807b37ea1aa30da",
+        "48720299bbc08679",
+        "9a59dd27221d3697"
+      ],
+      "priority_score": 33,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Trump meets new Israeli PM Eisenkot first time official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "阿根廷法院裁定马拉多纳医疗团队对其死亡负有责任并判刑",
+      "article_ids": [
+        "4be4325f27cc247e",
+        "47426ba61b249514",
+        "67326958474c6386",
+        "7b1def862e29212b",
+        "142fd76981c20fae",
+        "988d0e14e9eca290",
+        "8732a79ea319d9c7"
+      ],
+      "priority_score": 28,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Maradona s medical team sentenced over football legend s death official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "朝鲜领导人金正恩关于扩充核力量的讲话与措施",
+      "article_ids": [
+        "56bc03b43aac0432",
+        "072eb90f9cfead92",
+        "eb7d3c423a30044d",
+        "e32502071a16acce"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "North Korea's Kim calls further expansion nuclear forces official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 10,
+  "attempts": 1
+}
