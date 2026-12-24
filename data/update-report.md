@@ -15,16 +15,16 @@ AI 状态：partial
 - 实际来源数：19
 - AI 缓存命中：2
 - AI 完整编辑：0
-- AI 基础翻译：948
-- 基础翻译缓存命中：9
+- AI 基础翻译：0
+- 基础翻译缓存命中：1078
 - AI 处理失败：0
 - 缺少完整中文内容：3
-- 输入 token：154001
-- 输出 token：68261
+- 输入 token：3975
+- 输出 token：1037
 - 未返回用量的请求：0
-- 预算核算用量：222262
+- 预算核算用量：227274
 - 预算上限：500000
-- 保守需求估算：400000
+- 保守需求估算：60000
 - 推理 tokens：0
 - AI 晨读选题数：8
 - 具有国别标识：302
@@ -38,14 +38,14 @@ AI 状态：partial
 ```json
 {
   "edit": {
-    "calls": 163,
-    "prompt_tokens": 151050,
-    "completion_tokens": 67882
+    "calls": 2,
+    "prompt_tokens": 1024,
+    "completion_tokens": 583
   },
   "compare": {
     "calls": 1,
     "prompt_tokens": 2951,
-    "completion_tokens": 379
+    "completion_tokens": 454
   }
 }
 ```

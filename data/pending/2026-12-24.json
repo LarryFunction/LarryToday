@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T03:17:59.064432+00:00",
+  "updated_at": "2026-12-24T06:45:34.643528+00:00",
   "mode": "live",
   "sources_status": [
     {
@@ -658,10 +658,10 @@
     "failed": 0,
     "reviewed": 0,
     "budget_exhausted": false,
-    "processed_at": "2026-12-24T03:07:54.244216+00:00",
-    "basic_translated": 948,
-    "basic_cached": 9,
-    "planned_tokens": 400000,
+    "processed_at": "2026-12-24T06:45:12.558275+00:00",
+    "basic_translated": 0,
+    "basic_cached": 1078,
+    "planned_tokens": 60000,
     "morning_selected": 8,
     "comparison_candidates": 12,
     "comparison_cached": 0,
@@ -669,28 +669,28 @@
     "remaining": 3,
     "detailed_remaining": 1085,
     "usage": {
-      "calls": 164,
+      "calls": 3,
       "retries": 0,
-      "prompt_tokens": 154001,
-      "completion_tokens": 68261,
+      "prompt_tokens": 3975,
+      "completion_tokens": 1037,
       "missing_usage": 0,
       "reasoning_tokens": 0,
       "stages": {
         "edit": {
-          "calls": 163,
-          "prompt_tokens": 151050,
-          "completion_tokens": 67882
+          "calls": 2,
+          "prompt_tokens": 1024,
+          "completion_tokens": 583
         },
         "compare": {
           "calls": 1,
           "prompt_tokens": 2951,
-          "completion_tokens": 379
+          "completion_tokens": 454
         }
       }
     },
     "token_budget": 500000,
-    "accounted_tokens": 222262,
-    "opening_daily_usage": 0,
+    "accounted_tokens": 227274,
+    "opening_daily_usage": 222262,
     "budget_basis": "UTF-8 bytes + framing + max output reserved before every attempt; settled from provider usage when available; unknown attempts retain reservation. Not a billing guarantee."
   },
   "articles": [
@@ -935,8 +935,8 @@
       "summary_zh": "美国财政部长斯科特·贝森特表示，此举旨在“在我们寻求重建关键产业之际，避免对经济造成可避免的干扰”。",
       "ai_level": "basic_translation",
       "editorial_pick": {
-        "order": 0,
-        "reason": "美中关税休战延长，直接影响两国贸易与关键产业",
+        "order": 1,
+        "reason": "美中延长关税休战影响全球经济与供应链稳定",
         "evidence": "美中延长关税休战至7月",
         "basis": "ai_shortlist"
       }
@@ -1074,13 +1074,7 @@
       "section": "本期新闻",
       "title_zh": "法国官方将2027年总统选举投票日期提前一周",
       "summary_zh": "中新社巴黎12月23日电 (记者 李洋)法国官方当地时间23日宣布将2027年总统选举投票日期提前一周。",
-      "ai_level": "original_chinese",
-      "editorial_pick": {
-        "order": 5,
-        "reason": "法国选举日程变动，影响欧洲政治节奏与选民安排",
-        "evidence": "法国官方当地时间23日宣布将2027年总统选举投票日期提前一周",
-        "basis": "ai_shortlist"
-      }
+      "ai_level": "original_chinese"
     },
     {
       "id": "ead34a839cced4f7",
@@ -3245,8 +3239,8 @@
       "summary_zh": "莫斯科与基辅商定的三次48小时停火中的首次原定周三午夜至周四开始。",
       "ai_level": "basic_translation",
       "editorial_pick": {
-        "order": 2,
-        "reason": "停火前夕大规模平民伤亡，凸显战事紧迫与人道影响",
+        "order": 0,
+        "reason": "停火前俄军大规模袭击致多名平民死亡，直接影响停火进程",
         "evidence": "俄罗斯轰炸乌克兰致至少15人死亡，距圣诞停火仅数小时",
         "basis": "ai_shortlist"
       }
@@ -3501,7 +3495,13 @@
       "section": "本期新闻",
       "title_zh": "法国将2027年总统选举提前一周",
       "summary_zh": "接替马克龙总统的竞选呈碎片化，已有30多名候选人。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "editorial_pick": {
+        "order": 3,
+        "reason": "法国提前总统选举日期，影响欧洲政治日程与竞选格局",
+        "evidence": "法国将2027年总统选举提前一周",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "c511a092aed534bd",
@@ -5654,9 +5654,9 @@
       "summary_zh": "欧盟对美国限制向中国等被视为对手国家出售半导体制造设备的新立法表示遗憾。",
       "ai_level": "basic_translation",
       "editorial_pick": {
-        "order": 1,
-        "reason": "芯片出口限制牵动欧美中科技产业链与盟友关系",
-        "evidence": "欧盟对美国限制向中国等被视为对手国家出售半导体制造设备的新立法表示遗憾",
+        "order": 2,
+        "reason": "美国芯片限制引发欧盟荷兰反对，科技战波及盟友关系",
+        "evidence": "欧盟和荷兰反对美国新芯片限制",
         "basis": "ai_shortlist"
       }
     },
@@ -5731,7 +5731,13 @@
       "section": "本期新闻",
       "title_zh": "特朗普称暂无袭击伊朗计划后油价下跌",
       "summary_zh": "布伦特原油跌约3%至每桶91.01美元，结束五日连涨，并预计2027年进一步下跌。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "editorial_pick": {
+        "order": 6,
+        "reason": "油价因美伊局势缓和下跌，影响全球能源市场预期",
+        "evidence": "特朗普称暂无袭击伊朗计划后油价下跌",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "0a05c19ce2e3a7ab",
@@ -6900,8 +6906,8 @@
       "ai_level": "basic_translation",
       "editorial_pick": {
         "order": 4,
-        "reason": "疫情正式结束，关系区域公共卫生与跨境防控",
-        "evidence": "肯尼亚政府在最后一名患者出院后42天无新增感染后于周三宣布该国无埃博拉",
+        "reason": "肯尼亚宣布埃博拉疫情结束，是重大公共卫生进展",
+        "evidence": "肯尼亚在42天无新增病例后宣布埃博拉疫情结束",
         "basis": "ai_shortlist"
       }
     },
@@ -9398,7 +9404,13 @@
       "section": "本期新闻",
       "title_zh": "克林特·伊斯特伍德去世 享年96岁",
       "summary_zh": "无论骑马还是步行、扮演牛仔、独行警察还是普通公民，克林特·伊斯特伍德凭一系列令人难忘的角色成为好莱坞偶像。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "editorial_pick": {
+        "order": 7,
+        "reason": "好莱坞标志性人物去世，具有广泛文化影响",
+        "evidence": "克林特·伊斯特伍德去世 享年96岁",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "d482f43986f70205",
@@ -38339,13 +38351,7 @@
       "section": "本期新闻",
       "title_zh": "海南自贸港封关运作成效显现 “零关税”带来多重利好",
       "summary_zh": "新华社海口12月22日电(记者王存福)2026年3月，满载混合二甲苯的“宁化417”轮顺利清关放行，标志着中国石化海南炼化公司打通了进口二甲苯“零关税”流程。2026年11月下旬，满载5900余吨进口混合二甲苯的“善能号”轮停靠公司成品油码头。按国家规定原本需缴纳2%关税的原料实现免税进厂，全年5.37万吨享惠，减免关税超过650万元。企业成本表上的第一行数字，就这样被改写。",
-      "ai_level": "original_chinese",
-      "editorial_pick": {
-        "order": 6,
-        "reason": "自贸港封关红利落地，直接关系企业成本与贸易便利",
-        "evidence": "海南自贸港封关运作成效显现 “零关税”带来多重利好",
-        "basis": "ai_shortlist"
-      }
+      "ai_level": "original_chinese"
     },
     {
       "id": "1829327b94777be6",
@@ -41218,13 +41224,7 @@
       "section": "本期新闻",
       "title_zh": "分析称金正恩淡化了核冻结希望，特朗普提出2027年会谈",
       "summary_zh": "分析人士称，即便明年再与特朗普会面，金正恩也基本排除了暂停核武计划的可能；他在年终讲话中承诺“无条件、前瞻性地加强核力量”。",
-      "ai_level": "basic_translation",
-      "editorial_pick": {
-        "order": 7,
-        "reason": "朝鲜核政策走向牵涉东北亚安全与未来会谈前景",
-        "evidence": "金正恩淡化了核冻结希望，特朗普提出2027年会谈",
-        "basis": "ai_shortlist"
-      }
+      "ai_level": "basic_translation"
     },
     {
       "id": "d1638f4b63624884",
@@ -41780,9 +41780,9 @@
       "summary_zh": "众议院通过两党“死亡下注法案”，禁止受联邦监管的预测市场列出涉及恐怖主义、暗杀或战争的合约。",
       "ai_level": "basic_translation",
       "editorial_pick": {
-        "order": 3,
-        "reason": "立法禁止战争死亡下注属制度变化，涉金融伦理",
-        "evidence": "众议院通过两党“死亡下注法案”",
+        "order": 5,
+        "reason": "美国立法禁止预测市场对战争死亡下注，涉及金融与伦理监管",
+        "evidence": "美国国会通过法案，禁止预测市场对战争和死亡下注",
         "basis": "ai_shortlist"
       }
     },
@@ -52094,26 +52094,38 @@
   ],
   "briefing": [
     {
-      "event_id": "event-e44e891087753643",
-      "article_id": "e44e891087753643",
-      "title": "美中延长关税休战至7月",
-      "summary": "美国财政部长斯科特·贝森特表示，此举旨在“在我们寻求重建关键产业之际，避免对经济造成可避免的干扰”。",
-      "category": "经济与投资",
-      "selection": {
-        "impact": "美中关税休战延长，直接影响两国贸易与关键产业",
-        "independent_sources": 1,
-        "social_heat": "unavailable"
-      }
-    },
-    {
       "event_id": "event-ca32266bb062d26d",
       "article_id": "ca32266bb062d26d",
       "title": "俄罗斯轰炸乌克兰致至少15人死亡，距圣诞停火仅数小时",
       "summary": "莫斯科与基辅商定的三次48小时停火中的首次原定周三午夜至周四开始。",
       "category": "国际政治",
       "selection": {
-        "impact": "停火前夕大规模平民伤亡，凸显战事紧迫与人道影响",
+        "impact": "停火前俄军大规模袭击致多名平民死亡，直接影响停火进程",
         "independent_sources": 2,
+        "social_heat": "unavailable"
+      }
+    },
+    {
+      "event_id": "event-9ed69b7da03d977f",
+      "article_id": "9ed69b7da03d977f",
+      "title": "法国将2027年总统选举提前一周",
+      "summary": "接替马克龙总统的竞选呈碎片化，已有30多名候选人。",
+      "category": "国际政治",
+      "selection": {
+        "impact": "法国提前总统选举日期，影响欧洲政治日程与竞选格局",
+        "independent_sources": 5,
+        "social_heat": "unavailable"
+      }
+    },
+    {
+      "event_id": "event-e44e891087753643",
+      "article_id": "e44e891087753643",
+      "title": "美中延长关税休战至7月",
+      "summary": "美国财政部长斯科特·贝森特表示，此举旨在“在我们寻求重建关键产业之际，避免对经济造成可避免的干扰”。",
+      "category": "经济与投资",
+      "selection": {
+        "impact": "美中延长关税休战影响全球经济与供应链稳定",
+        "independent_sources": 1,
         "social_heat": "unavailable"
       }
     },
@@ -52124,20 +52136,8 @@
       "summary": "欧盟对美国限制向中国等被视为对手国家出售半导体制造设备的新立法表示遗憾。",
       "category": "科技与 AI",
       "selection": {
-        "impact": "芯片出口限制牵动欧美中科技产业链与盟友关系",
+        "impact": "美国芯片限制引发欧盟荷兰反对，科技战波及盟友关系",
         "independent_sources": 1,
-        "social_heat": "unavailable"
-      }
-    },
-    {
-      "event_id": "event-0d0ad86d3fc8763a",
-      "article_id": "0d0ad86d3fc8763a",
-      "title": "法国官方将2027年总统选举投票日期提前一周",
-      "summary": "中新社巴黎12月23日电 (记者 李洋)法国官方当地时间23日宣布将2027年总统选举投票日期提前一周。",
-      "category": "国际政治",
-      "selection": {
-        "impact": "法国选举日程变动，影响欧洲政治节奏与选民安排",
-        "independent_sources": 3,
         "social_heat": "unavailable"
       }
     },
@@ -52148,7 +52148,19 @@
       "summary": "众议院通过两党“死亡下注法案”，禁止受联邦监管的预测市场列出涉及恐怖主义、暗杀或战争的合约。",
       "category": "国际政治",
       "selection": {
-        "impact": "立法禁止战争死亡下注属制度变化，涉金融伦理",
+        "impact": "美国立法禁止预测市场对战争死亡下注，涉及金融与伦理监管",
+        "independent_sources": 1,
+        "social_heat": "unavailable"
+      }
+    },
+    {
+      "event_id": "event-61f564cd0a186d6c",
+      "article_id": "61f564cd0a186d6c",
+      "title": "特朗普称暂无袭击伊朗计划后油价下跌",
+      "summary": "布伦特原油跌约3%至每桶91.01美元，结束五日连涨，并预计2027年进一步下跌。",
+      "category": "经济与投资",
+      "selection": {
+        "impact": "油价因美伊局势缓和下跌，影响全球能源市场预期",
         "independent_sources": 1,
         "social_heat": "unavailable"
       }
@@ -52160,32 +52172,20 @@
       "summary": "肯尼亚政府在最后一名患者出院后42天无新增感染后于周三宣布该国无埃博拉，疫情始于10月一名感染者经乌干达自刚果民主共和国入境。",
       "category": "国际政治",
       "selection": {
-        "impact": "疫情正式结束，关系区域公共卫生与跨境防控",
+        "impact": "肯尼亚宣布埃博拉疫情结束，是重大公共卫生进展",
         "independent_sources": 5,
         "social_heat": "unavailable"
       }
     },
     {
-      "event_id": "event-3da9cb5b0480b4e4",
-      "article_id": "3da9cb5b0480b4e4",
-      "title": "海南自贸港封关运作成效显现 “零关税”带来多重利好",
-      "summary": "新华社海口12月22日电(记者王存福)2026年3月，满载混合二甲苯的“宁化417”轮顺利清关放行，标志着中国石化海南炼化公司打通了进口二甲苯“零关税”流程。2026年11月下旬，满载5900余吨进口混合二甲苯的“善能号”轮停靠公司成品油码头。按国家规定原本需缴纳2%关税的原料实现免税进厂，全年5.37万吨享惠，减免关税超过650万元。企业成本表上的第一行数字，就这样被改写。",
-      "category": "经济与投资",
+      "event_id": "event-b047d8c9dbcc9835",
+      "article_id": "b047d8c9dbcc9835",
+      "title": "克林特·伊斯特伍德去世 享年96岁",
+      "summary": "无论骑马还是步行、扮演牛仔、独行警察还是普通公民，克林特·伊斯特伍德凭一系列令人难忘的角色成为好莱坞偶像。",
+      "category": "社会与文化",
       "selection": {
-        "impact": "自贸港封关红利落地，直接关系企业成本与贸易便利",
-        "independent_sources": 1,
-        "social_heat": "unavailable"
-      }
-    },
-    {
-      "event_id": "event-20d01aa020d879dc",
-      "article_id": "20d01aa020d879dc",
-      "title": "分析称金正恩淡化了核冻结希望，特朗普提出2027年会谈",
-      "summary": "分析人士称，即便明年再与特朗普会面，金正恩也基本排除了暂停核武计划的可能；他在年终讲话中承诺“无条件、前瞻性地加强核力量”。",
-      "category": "国际政治",
-      "selection": {
-        "impact": "朝鲜核政策走向牵涉东北亚安全与未来会谈前景",
-        "independent_sources": 1,
+        "impact": "好莱坞标志性人物去世，具有广泛文化影响",
+        "independent_sources": 11,
         "social_heat": "unavailable"
       }
     }

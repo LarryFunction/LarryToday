@@ -5,14 +5,14 @@
   "failed_sources": 2,
   "ai_stages": {
     "edit": {
-      "calls": 163,
-      "prompt_tokens": 151050,
-      "completion_tokens": 67882
+      "calls": 2,
+      "prompt_tokens": 1024,
+      "completion_tokens": 583
     },
     "compare": {
       "calls": 1,
       "prompt_tokens": 2951,
-      "completion_tokens": 379
+      "completion_tokens": 454
     }
   },
   "budget_exhausted": false,
@@ -28,17 +28,17 @@
   "ai_country_decisions": 2,
   "cached": 2,
   "enriched": 0,
-  "basic_translated": 948,
-  "basic_cached": 9,
+  "basic_translated": 0,
+  "basic_cached": 1078,
   "failed": 0,
   "remaining": 3,
-  "accounted_tokens": 222262,
+  "accounted_tokens": 227274,
   "token_budget": 500000,
-  "planned_tokens": 400000,
+  "planned_tokens": 60000,
   "morning_selected": 8,
-  "prompt_tokens": 154001,
-  "completion_tokens": 68261,
+  "prompt_tokens": 3975,
+  "completion_tokens": 1037,
   "missing_usage": 0,
   "reasoning_tokens": 0,
-  "finished_at": "2026-12-24T03:18:05.543342+00:00"
+  "finished_at": "2026-12-24T06:45:43.090834+00:00"
 }
