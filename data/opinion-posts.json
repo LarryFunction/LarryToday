@@ -1,5 +1,26 @@
 [
   {
+    "id": "585842aaab0ab4da",
+    "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+    "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-23T13:02:43+00:00",
+    "feed_excerpt": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Claire Vo"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
     "id": "0ebb2bce86ef845a",
     "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
     "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
@@ -390,27 +411,6 @@
     "date_precision": "timestamp",
     "authors": [
       "Claire Vo"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
-    "id": "5149a89ab6141197",
-    "title": "Coding is solved—now what do we do? | Simon Willison",
-    "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-29T13:31:32+00:00",
-    "feed_excerpt": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Lenny Rachitsky"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",

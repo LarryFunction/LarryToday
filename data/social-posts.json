@@ -1,26 +1,5 @@
 [
   {
-    "id": "94c128653694baf8",
-    "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
-    "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-12-09T13:02:44+00:00",
-    "feed_excerpt": "Watch now (39 mins) | 🎙️ Nick Mayhew (Metaview) walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to 90% AI adoption in under a year",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Claire Vo"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
     "id": "91c78784028e119c",
     "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
     "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
@@ -222,6 +201,27 @@
     "date_precision": "timestamp",
     "authors": [
       "Lenny Rachitsky"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
+    "id": "585842aaab0ab4da",
+    "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+    "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-23T13:02:43+00:00",
+    "feed_excerpt": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Claire Vo"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",

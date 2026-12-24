@@ -1,44 +1,43 @@
 {
-  "state": "complete",
+  "state": "partial",
   "model": "deepseek-flash",
-  "enriched": 6,
-  "cached": 0,
+  "enriched": 0,
+  "cached": 2,
   "failed": 0,
   "reviewed": 0,
-  "budget_exhausted": true,
-  "processed_at": "2026-12-23T06:34:24.080364+00:00",
-  "basic_translated": 3,
-  "basic_cached": 959,
-  "planned_tokens": 60000,
-  "semantic_event_groups": 32,
+  "budget_exhausted": false,
+  "processed_at": "2026-12-24T03:07:54.244216+00:00",
+  "basic_translated": 948,
+  "basic_cached": 9,
+  "planned_tokens": 400000,
   "morning_selected": 8,
   "comparison_candidates": 12,
   "comparison_cached": 0,
   "comparison_state": "partial",
-  "remaining": 0,
-  "detailed_remaining": 959,
+  "remaining": 3,
+  "detailed_remaining": 1085,
   "usage": {
-    "calls": 13,
+    "calls": 164,
     "retries": 0,
-    "prompt_tokens": 36503,
-    "completion_tokens": 11436,
+    "prompt_tokens": 154001,
+    "completion_tokens": 68261,
     "missing_usage": 0,
     "reasoning_tokens": 0,
     "stages": {
       "edit": {
-        "calls": 12,
-        "prompt_tokens": 33519,
-        "completion_tokens": 10528
+        "calls": 163,
+        "prompt_tokens": 151050,
+        "completion_tokens": 67882
       },
       "compare": {
         "calls": 1,
-        "prompt_tokens": 2984,
-        "completion_tokens": 908
+        "prompt_tokens": 2951,
+        "completion_tokens": 379
       }
     }
   },
   "token_budget": 500000,
-  "accounted_tokens": 249106,
-  "opening_daily_usage": 201167,
+  "accounted_tokens": 222262,
+  "opening_daily_usage": 0,
   "budget_basis": "UTF-8 bytes + framing + max output reserved before every attempt; settled from provider usage when available; unknown attempts retain reservation. Not a billing guarantee."
 }
