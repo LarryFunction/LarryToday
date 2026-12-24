@@ -126,24 +126,29 @@ kbd { font: 13px/18px monospace; padding: 0 5px; margin: 0 9px; border: 1px soli
 .section-heading h2 { display: flex; align-items: center; gap: 13px; font-size: 24px; letter-spacing: .04em }
 .section-heading h2::before { content: ""; width: 17px; height: 23px; margin-left: 4px; background: linear-gradient(90deg,var(--red) 40%,transparent 40% 60%,var(--red) 60%); transform: skewX(-21deg) }
 .section-heading > span { color: var(--muted); font-size: 10px }
-.morning .section-heading { margin: 20px 0 12px }
-#more-briefs { margin-left: auto; font-size: 14px }
-#more-briefs::after { content: "＋"; margin-left: 8px; font-size: 18px }
-#more-briefs[aria-expanded=true]::after { content: "－" }
-.morning-grid { display: grid; grid-template-columns: repeat(3,1fr); padding: 0; list-style: none; gap: 24px 0 }
-.morning-card { --pad: clamp(18px,2vw,32px); min-width: 0; padding: 0 var(--pad); border-left: 1px solid var(--rule) }
-.morning-card:nth-child(3n+1) { border: 0; padding-left: 0 }
-.morning-card:nth-child(3n) { padding-right: 0 }
+.event-number, .row-index > span { font: italic 34px/1 Georgia,serif; letter-spacing: -.06em; color: var(--accent) }
+.kicker { font-size: 13px; font-weight: bold }
+
+/* A three-plate insert, printed in the same inks as the edition cover. */
+.morning { margin-top: 24px; border-bottom: 4px solid; padding-bottom: 24px }
+.morning-heading { display: flex; align-items: center; gap: 18px; margin-bottom: 16px }
+.morning-heading h2 { padding: 5px 27px 5px 14px; color: var(--paper); background: var(--red); font-size: 23px; letter-spacing: .1em; clip-path: polygon(0 0,100% 0,calc(100% - 17px) 100%,0 100%) }
+.morning-heading span { font: 900 12px/1 Arial,sans-serif; letter-spacing: .16em; margin-left: -9px }
+.morning-heading::after { content: ""; flex: 1; height: 10px; background: linear-gradient(var(--ink),var(--ink)) left center / calc(100% - 56px) 2px no-repeat, repeating-linear-gradient(-63deg,var(--ink) 0 4px,transparent 4px 8px) right / 46px 100% no-repeat }
+.morning-grid { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0,1fr); gap: clamp(16px,2vw,30px); padding: 0; list-style: none }
 .morning-card a { display: block; height: 100% }
-.morning-card-top { display: flex; align-items: center; gap: 16px; color: var(--accent); margin-bottom: 12px }
-.morning-number, .event-number, .row-index > span { font: italic 34px/1 Georgia,serif; letter-spacing: -.06em; color: var(--accent) }
-.morning-category, .kicker { font-size: 13px; font-weight: bold }
-.morning-arrow { margin-left: auto; font-size: 23px; line-height: 1; color: var(--ink); transition: transform .25s var(--ease) }
-.morning-card a:hover .morning-arrow { transform: translate(3px,4px); color: var(--accent) }
-.morning-card h3 { font-size: clamp(19px,1.56vw,23px); line-height: 1.48 }
-.morning-card p { margin-top: 10px; color: #59564f; font-size: 14px; line-height: 1.8; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden }
-#other-briefs { border-top: 1px solid var(--rule); padding-top: 24px; margin-top: 24px }
-.morning { border-bottom: 3px solid; padding-bottom: 30px }
+.morning-art { position: relative; background: var(--tint); aspect-ratio: 5/2; overflow: hidden; color: var(--ink); container-type: inline-size }
+.morning-art svg { display: block; width: 100%; height: 100%; fill: currentColor }
+.morning-art span { position: absolute; left: 3.5%; top: 6%; font: 900 12cqw/1 Arial,sans-serif; letter-spacing: -.08em; transform: skew(-10deg) }
+.morning-meta { display: flex; align-items: center; color: var(--accent); font-size: 13px; gap: 12px; margin: 12px 0 6px }
+.morning-meta small { color: var(--muted); font-size: 12px; border-left: 1px solid var(--rule); padding-left: 12px; line-height: 1.1 }
+.morning-arrow { margin-left: auto; font-size: 22px; line-height: 1; color: var(--ink); transition: transform .25s var(--ease) }
+.morning-card a:hover .morning-arrow { transform: translate(2px,2px); color: var(--accent) }
+.morning-card h3 { font-size: clamp(19px,1.68vw,25px); line-height: 1.42; text-wrap: balance }
+.morning-card p { margin-top: 8px; color: #59564f; font-size: 14px; line-height: 1.75; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden }
+.morning-card:only-child a { display: grid; grid-template-columns: 35% 1fr; align-items: center; gap: 24px }
+.morning-card:only-child .morning-meta { margin-top: 0 }
+.morning-card:only-child .morning-art { max-height: 180px; width: 100% }
 
 /* Story list */
 .editorial-divider { display: flex; align-items: center; gap: 18px; font-size: 14px; letter-spacing: .1em; font-weight: bold; color: var(--muted); margin: 36px 0 0 }
@@ -318,8 +323,8 @@ blockquote { margin: 12px 0; padding: 0 16px; border-left: 2px solid var(--accen
   .reading-status { gap: 10px; font-size: 12px }
   .art-copy p { font-size: 1.7cqw }
   .issue { font-size: 11px; bottom: 2% }
-  .morning-card { --pad: 14px }
-  .morning-card-top { gap: 9px }
+  .morning-meta { gap: 7px }
+  .morning-meta small { padding-left: 7px; font-size: 11px }
   .morning-card h3 { font-size: 18px }
   .geo-label { font-size: 11px }
   .news-row { gap: 22px; grid-template-columns: minmax(0,1fr) 124px; padding: 24px 0 }
@@ -346,22 +351,34 @@ blockquote { margin: 12px 0; padding: 0 16px; border-left: 2px solid var(--accen
   .issue { gap: 6px; bottom: 0 }
   .issue::before { display: none }
   .issue:has(#latest-button:not([hidden])) { font-size: 10px }
+  .morning { margin-top: 14px; padding-bottom: 16px; border-width: 3px }
+  .morning-heading { margin-bottom: 12px; gap: 16px }
+  .morning-heading h2 { font-size: 19px; padding: 4px 22px 4px 10px }
+  .morning-heading span { font-size: 10px; letter-spacing: .12em }
+  .morning-heading::after { background: var(--ink); height: 2px }
   .morning-grid { display: block }
-  .morning-card:nth-child(n) { padding: 14px 0; border: 0 }
-  .morning-card + .morning-card { border-top: 1px solid var(--rule) }
-  .morning-card a { display: grid; grid-template-columns: 46px minmax(0,1fr) 24px; gap: 6px 0 }
-  .morning-card-top { display: contents }
-  .morning-number { grid-row: 1/3; font-size: 27px }
-  .morning-category { grid-area: 1/2; font-size: 12px }
-  .morning-arrow { grid-area: 1/3; font-size: 20px }
-  .morning-card h3 { grid-area: 2/2/3/4; font-size: 19px }
-  .morning-card p { grid-area: 3/2/4/4; margin: 0 }
-  .morning { padding-bottom: 8px }
-  #other-briefs { padding: 0; margin: 0 }
+  .morning-card + .morning-card { margin-top: 15px; padding-top: 15px; border-top: 1px solid var(--rule) }
+  .morning-card:first-child a { display: block }
+  .morning-card:first-child .morning-art { max-height: none }
+  .morning-card:first-child h3 { font-size: clamp(20px,5.6vw,24px) }
+  .morning-card:first-child .morning-meta { margin: 9px 0 5px }
+  .morning-card + .morning-card a { display: grid; grid-template-columns: 31% 1fr; gap: 13px }
+  .morning-card + .morning-card .morning-art {
+    aspect-ratio: auto; height: 100%; min-height: 100px; max-height: 145px;
+    background-image: linear-gradient(#201f1a0c 1px,transparent 1px),linear-gradient(90deg,#201f1a0c 1px,transparent 1px);
+    background-size: 18px 18px
+  }
+  .morning-card + .morning-card .morning-art svg { position: absolute; width: 139%; height: auto; top: 55%; left: 45%; transform: translate(-50%,-50%); overflow: visible }
+  .morning-card + .morning-card .morning-art svg > path { display: none }
+  .morning-card + .morning-card .morning-art span { left: 0; top: 0; padding: 3px 7px 4px 4px; font-size: 18px; background: var(--ink); color: var(--paper); transform: none }
+  .morning-meta { margin: 0 0 4px; font-size: 12px }
+  .morning-arrow { font-size: 18px }
+  .morning-card p { margin-top: 5px; line-height: 1.6 }
+  .morning-card + .morning-card p { font-size: 13px }
+  .morning-card + .morning-card h3 { font-size: clamp(16px,4.6vw,20px) }
   .section-heading { gap: 12px; margin: 20px 0 14px }
   .section-heading h2 { font-size: 20px; gap: 10px }
   .section-heading h2::before { height: 20px; width: 14px }
-  .morning .section-heading { margin: 10px 0 0 }
   .section-heading > span { font-size: 9px; letter-spacing: .1em }
   #pagination { justify-content: center }
   #pagination div { gap: 6px; justify-content: center; font-size: 13px }
@@ -409,8 +426,8 @@ blockquote { margin: 12px 0; padding: 0 16px; border-left: 2px solid var(--accen
   .reader-toolbar { margin-top: 0 }
   #saved-button { gap: 3px }
   .event-navigation button { font-size: clamp(13px,3.75vw,16px) }
-  .reading-status, #more-briefs { font-size: 12px }
-  #more-briefs::after { margin-left: 3px; font-size: 14px }
+  .reading-status { font-size: 12px }
+  .morning-card + .morning-card .morning-meta small { font-size: 10px }
   .news-row { grid-template-columns: minmax(0,1fr) 82px; gap: 12px; padding: 22px 0 }
   .event-rail, .row-index { grid-column: 1; align-self: center; gap: 4px 12px }
   .row-story { grid-column: 1/-1 }
@@ -492,7 +509,7 @@ blockquote { margin: 12px 0; padding: 0 16px; border-left: 2px solid var(--accen
   .date-orbit { stroke-dasharray: 1; animation: trace-date 1.05s .08s var(--ease) backwards }
   .date-point { transform-box: fill-box; transform-origin: center; animation: place-disc .4s .63s var(--ease) backwards }
   .art-copy .eyebrow::before, .event-navigation button[aria-pressed=true]::after { animation: tab .38s var(--ease); transform-origin: left }
-  .morning-card, #other-briefs, .reader-menu[open] > div, dialog[open], dialog details[open] > :not(summary), #toast { animation: slide-type .2s var(--ease) backwards }
+  .morning-card, .reader-menu[open] > div, dialog[open], dialog details[open] > :not(summary), #toast { animation: slide-type .2s var(--ease) backwards }
   .morning-card:nth-child(2) { animation-delay: .055s }
   .morning-card:nth-child(3) { animation-delay: .11s }
   @supports (animation-timeline: view()) {

@@ -127,15 +127,20 @@ def snapshot(row,day):
     return result
 
 def published_editions(root):
-    data=Path(root)/'data'; editions={}
+    return read_editions(Path(root)/'data')
+
+
+def read_editions(data, dates=None):
+    editions={}
     for p in sorted((data/'editions').glob('????-??-??.json')):
+        if dates is not None and p.stem not in dates:continue
         revisions=list((data/'revisions'/p.stem).glob('[0-9]*.json'))
         source=max(revisions,key=lambda x:int(x.stem)) if revisions else p
         editions[p.stem]=json.loads(source.read_text(encoding='utf-8'))
     latest=data/'latest.json'
     if latest.exists():
         value=json.loads(latest.read_text(encoding='utf-8'))
-        if value.get('date'):editions[value['date']]=value
+        if value.get('date') and (dates is None or value['date'] in dates):editions[value['date']]=value
     return [editions[k] for k in sorted(editions)]
 
 def build_event_views(root=None, editions=None):
@@ -143,6 +148,8 @@ def build_event_views(root=None, editions=None):
     from scripts.geography import country_mark, COUNTRIES
     editions=editions if editions is not None else published_editions(root)
     tracks={};days={};recent_index=defaultdict(set);article_track={};relations={}
+    from scripts.newsroom import recent_context, morning_brief
+    recent_editions=[]
     for edition in editions:
         day=edition['date'];rows=[r for r in edition.get('articles',[]) if r.get('section')!='背景阅读']
         by_id={r['id']:r for r in rows}
@@ -214,8 +221,9 @@ def build_event_views(root=None, editions=None):
                     pair=tuple(sorted((event['story_id'],other['story_id'])))
                     # This is an attributed lead, never an assertion of verified causality.
                     relations[pair]={'type':'reported_connection','date':day,'evidence':evidence,'source_id':r['source_id'],'source_name':r.get('source_name') or r['source_id'],'url':r['url'],'article_id':rid}
-        briefing=[{'event_id':e['id'],'article_id':e['lead_id'],'title':e['title'],'category':e['category'],
-                   'summary':e['guide']['latest']['text'],'selection_reason':e['priority']} for e in sorted(result,key=lambda e:-e['priority']['score'])[:8]]
+        context=recent_context(day,recent_editions,edition.get('social_posts',[]))
+        briefing=morning_brief(rows,result,context)
+        recent_editions=(recent_editions+[edition])[-2:]
         days[day]={'date':day,'revision':edition.get('revision',1),'event_version':2,'events':result,'topics':topics,'briefing':briefing}
 
     for (a,b),evidence in relations.items():

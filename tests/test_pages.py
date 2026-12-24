@@ -38,6 +38,12 @@ class PagesBuildTests(unittest.TestCase):
             self.assertNotIn("get('/api/news')", app)
             self.assertIn("'force-cache':'no-cache'", app)
             reader=json.loads((out / 'api/reader.json').read_text(encoding='utf-8'))
+            brief=reader['briefing']
+            self.assertEqual(len(brief),3)
+            self.assertEqual(len({b['event_id'] for b in brief}),3)
+            self.assertTrue({b['event_id'] for b in brief}<={e['id'] for e in reader['events']})
+            bootstrap=json.loads((out / 'api/bootstrap.json').read_text(encoding='utf-8'))
+            self.assertEqual(bootstrap['briefing'],brief)
             for row in reader['articles']:self.assertTrue((out / row['_chunk']).exists())
 
 

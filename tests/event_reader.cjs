@@ -7,6 +7,16 @@ vm.runInContext(`edition={date:'2026-11-03',revision:1,event_version:2,articles:
 (async()=>{
  let chunkCalls=0;context.get=async()=>{chunkCalls++;throw Error('offline');};
  await vm.runInContext('render()',context);
+ const fixture=vm.runInContext('edition.briefing',context);
+ context.oldBriefs=fixture;
+ const html=vm.runInContext(`edition.briefing=['导弹袭击','新增关税','法院判决','第四条'].map((title,i)=>({title,event_id:'e'+i,article_id:'a'+i,category:'国际政治'}));morning()`,context);
+ assert.equal((html.match(/<li /g)||[]).length,3);
+ assert.doesNotMatch(html,/第四条|other-briefs|more-briefs|展开其余/);
+ for(const plate of ['security','trade','law'])assert.ok(html.includes('#brief-'+plate));
+ assert.equal(vm.runInContext("category='科技与 AI';morning()",context),'','no padding with ordinary stories');
+ vm.runInContext("category='全部';edition.briefing=oldBriefs",context);
+ const plates=fs.readFileSync('public/index.html','utf8');
+ for(const id of vm.runInContext('briefPlates.map(p=>p[0])',context))assert.ok(plates.includes('id="brief-'+id+'"'));
  assert.equal(chunkCalls,0,'event summaries must render without a body request');
  assert.equal(el('#hero').hidden,false);
  assert.match(el('#hero').innerHTML,/poster-day">03</,'poster uses the selected edition date');

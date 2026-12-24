@@ -106,6 +106,25 @@ class SocialTests(unittest.TestCase):
 
 
 class CollectionIntegrationTests(unittest.TestCase):
+    def test_actions_x_requires_opt_in_and_retains_checkpoint(self):
+        from scripts import collect
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            (root/'config').mkdir()
+            (root/'config/social.json').write_text('{"enabled":false,"accounts":[]}',encoding='utf-8')
+            data=root/'data'
+            data.mkdir()
+            env={'X_BEARER_TOKEN':'fake-token','X_COLLECTION_ENABLED':'false'}
+            with patch.object(collect,'ROOT',root),patch('scripts.ai_news.settings',return_value=env),patch('scripts.social.fetch_accounts',return_value=([],[],{'123':'456'})) as fetch:
+                self.assertFalse(collect.collect_social(data)['enabled'])
+                fetch.assert_not_called()
+                env['X_COLLECTION_ENABLED']='true'
+                self.assertTrue(collect.collect_social(data)['enabled'])
+                self.assertEqual(fetch.call_args.args[1],'fake-token')
+                collect.collect_social(data)
+                self.assertEqual(fetch.call_args.args[3],{'123':'456'})
+                self.assertNotIn('fake-token',(data/'social-status.json').read_text(encoding='utf-8'))
+
     def test_author_feed_stays_out_of_news_pool_and_survives_x_disabled(self):
         from scripts import collect
         with tempfile.TemporaryDirectory(dir=Path(__file__).parent) as tmp:

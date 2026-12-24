@@ -203,44 +203,66 @@ function claimsPanel(event,reports=[]){
   return `<section class="claims-panel"><div class="evidence-heading"><span>说法与核对</span><h3>谁在说什么</h3></div>${claims.map(c=>`<article><span>${esc(c.kind)}</span><blockquote>${esc(c.text)}</blockquote><a href="${safe(c.url)}" target="_blank" rel="noopener noreferrer">据 ${esc(c.source)} ↗</a></article>`).join('')}<p class="evidence-note">待核对：这些说法是否有独立证据支持？不同来源是否引用同一当事方？</p></section>`;
 }
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-topic]');if(!b)return;try{await ensureFull();}catch{notify('专题索引暂未加载，请重试');return;}const topic=(edition.topics||[]).find(t=>t.id===b.dataset.topic);if(!topic)return;const ids=new Set(topic.event_ids);showDialog(`<section class="topic-dossier"><span class="eyebrow">THE BIGGER PICTURE</span><h2>${esc(topic.title)}</h2><p>同一主题下的独立事件，各自保留进展与报道。</p>${(edition.events||[]).filter(v=>ids.has(v.id)).map(v=>`<article><span>${esc(v.editorial_section||'本期事件')} · ${v.reporting_days} 期追踪</span><h3><button data-story="${esc(v.story_id)}">${esc(v.title)} ↗</button></h3><p>${esc(v.guide?.latest?.text||rowById(v.lead_id)?._search||rowById(v.lead_id)?.summary_zh||'')}</p></article>`).join('')}</section>`);});
+// Plates reference local SVGs only. Match a concrete subject before the broad desk.
+const briefPlates=[
+  ['security','politics','冲突与安全',/战争|战火|空袭|导弹|核武|袭击|军事|入侵|战场|\b(war|missiles?|attack|invasion)\b/i],
+  ['trade','technology','贸易与制裁',/制裁|贸易|关税|供应链|航运|进出口|禁运|出口管制|\b(tariffs?|trade|sanctions|shipping)\b/i],
+  ['law','economy','法律与监管',/法院|判决|裁定|被判|起诉|赔偿|罚款|诉讼|反垄断|立法|\b(court|lawsuit|verdict|fined)\b/i],
+  ['vote','politics','选举与政局',/选举|投票|竞选|大选|政变|\b(elections?|ballot|vote|coup)\b/i],
+  ['health','climate','公共卫生',/疫情|疫苗|病毒|埃博拉|医疗|临床|流行病|\b(health|outbreak|vaccine|pandemic)\b/i],
+  ['climate','climate','环境与气候',/气候|地震|洪水|台风|碳排放|山火|\b(climate|earthquake|wildfire)\b/i],
+  ['diplomacy','politics','国际外交',/停火|谈判|会谈|外交|峰会|和谈|\b(diplomacy|summit|talks|ceasefire)\b/i],
+  ['culture','culture','社会与文化',/抗议|罢工|示威|骚乱|\b(protests?|riots?)\b/i],
+  ['tech','technology','科技与 AI',/人工智能|芯片|半导体|大模型|网络安全|\b(ai|chip|cybersecurity)\b/i],
+  ['economy','economy','经济与投资',/油价|股市|利率|通胀|央行|降息|加息|\b(inflation|stocks?|central bank)\b/i],
+  ['science','science','科学与探索',/航天|太空|卫星|探测器|\b(nasa|spacecraft|satellite)\b/i]
+];
+function briefPlate(b){
+  return briefPlates.find(p=>p[3].test(b.title)) ||
+    briefPlates.find(p=>p[1]===themes[b.category]?.[0] && p[2]===b.category) ||
+    ['diplomacy','politics',b.category||'国际政治'];
+}
+function dailyBriefs(){
+  const seen=new Set();
+  return (edition.briefing||[]).filter(b=>{
+    if(!b.event_id||seen.has(b.event_id))return false;
+    seen.add(b.event_id);
+    return true;
+  }).slice(0,3);
+}
 function morning(){
-  const items=(edition.briefing||[]).filter(b=>category==='全部'||b.category===category);
-  if(category!=='全部' && !focusOnly && items.length<3){
-    for(const event of edition.events||[]){
-      const row=rowById(event.lead_id);
-      if(row?.category===category && !items.some(b=>b.event_id===event.id)) items.push({event_id:event.id,category:row.category,title:row.title_zh||row.title,summary:row.summary_zh||row.summary||row._search||''});
-      if(items.length>=3)break;
-    }
-  }
+  const items=dailyBriefs().filter(b=>category==='全部'||b.category===category||
+    edition.events?.find(e=>e.id===b.event_id)?.categories?.includes(category));
   if(!items.length)return '';
-  const item=(b,i)=>`<li class="morning-card theme-${themes[b.category]?.[0]||'world'}">
-    <a href="#${esc(b.event_id)}">
-      <div class="morning-card-top">
-        <span class="morning-number">${String(i+1).padStart(2,'0')}</span>
-        <span class="morning-category">${esc(b.category)}</span>
-        <span class="morning-arrow" aria-hidden="true">↘</span>
-      </div>
-      <h3>${esc(b.title)}</h3><p>${esc(b.summary)}</p>
-    </a>
-  </li>`;
-  const extra=items.length-3;
+  const item=(b,i)=>{
+    const [plate,theme,topic]=briefPlate(b);
+    const s=b.selection||{};
+    const signal=s.independent_sources>1?`${s.independent_sources} 家来源关注`:
+      s.social_heat>1?`${s.social_heat} 个账号讨论`:s.recent_days>1?`近 3 天 · ${s.recent_days} 期报道`:'';
+    const deck=s.reason||b.summary;
+    return `<li class="morning-card theme-${theme}">
+      <a href="#${esc(b.event_id)}">
+        <div class="morning-art" aria-hidden="true">
+          <svg width="360" height="144" viewBox="0 0 360 144" preserveAspectRatio="xMidYMid slice">
+            <path d="M0 0H360V144H0Z" fill="url(#paper-grid)" opacity=".38"/>
+            <use href="#brief-${plate}"/>
+            <use href="#cross" x="339" y="19"/>
+          </svg>
+          <span>0${i+1}</span>
+        </div>
+        <div class="morning-copy">
+          <div class="morning-meta"><b>${esc(topic)}</b>${signal?`<small>${esc(signal)}</small>`:''}<span class="morning-arrow" aria-hidden="true">↘</span></div>
+          <h3>${esc(b.title)}</h3>
+          ${deck&&deck!==b.title?`<p>${esc(deck)}</p>`:''}
+        </div>
+      </a>
+    </li>`;
+  };
   return `<section class="morning" aria-label="晨读提要">
-    <div class="section-heading">
-      <h2>晨读提要</h2><span>MORNING BRIEF</span>
-      ${extra>0?`<button id="more-briefs" aria-expanded="false" aria-controls="other-briefs">展开其余 ${extra} 则</button>`:''}
-    </div>
-    <ol class="morning-grid">${items.slice(0,3).map(item).join('')}</ol>
-    ${extra>0?`<ol class="morning-grid" id="other-briefs" start="4" hidden>${items.slice(3).map((b,i)=>item(b,i+3)).join('')}</ol>`:''}
+    <div class="morning-heading"><h2>晨读提要</h2><span lang="en">MORNING BRIEF</span></div>
+    <ol class="morning-grid">${items.map(item).join('')}</ol>
   </section>`;
 }
-$('#morning').addEventListener('click',event=>{
-  const button=event.target.closest('#more-briefs');
-  if(!button)return;
-  const list=$('#other-briefs');
-  list.hidden=!list.hidden;
-  button.setAttribute('aria-expanded',!list.hidden);
-  button.textContent=list.hidden?`展开其余 ${list.children.length} 则`:'收起提要';
-});
 
 function supplements(q){
   const rows=(edition.background_events||[]).map(e=>({...rowById(e.lead_id),_event:e})).filter(a=>(category==='全部'||a.category===category)&&matches(a,q));
@@ -335,7 +357,7 @@ async function render(jumpId=null){
   rememberSaved();
   const all=readingMode==='events'&&edition.events?edition.events.map(e=>({...rowById(e.lead_id),_event:e})):edition.articles.filter(a=>a.section!=='背景阅读');
   const pool=savedOnly?Object.values(savedArticles).filter(a=>saved.has(a.id)):all;
-  const featured=new Set((edition.briefing||[]).map(b=>b.article_id));
+  const featured=new Set(dailyBriefs().map(b=>b.article_id));
   const filtered=pool.filter(a=>(category==='全部'||a.category===category||a._event?.categories?.includes(category))&&(!focusOnly||savedOnly||featured.has(a.id)||a._event?.article_ids.some(id=>featured.has(id)))&&(!trackingOnly||readingMode==='articles'||savedOnly||(a._event?.reporting_days||0)>1)&&matches(a,q));
   $('#result-count').textContent=`${edition.partial?edition.event_total:filtered.length} ${savedOnly?'条收藏':readingMode==='events'?'条事件':'篇报道'}${q?' · 搜索“'+$('#search').value.trim()+'”':''}`;
   const showMorning=!q&&!savedOnly&&readingMode==='events'&&!trackingOnly;

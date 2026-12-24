@@ -110,7 +110,11 @@ def collect_social(data):
     from scripts.ai_news import settings,NoRedirect
     from scripts.update_news import atomic_json
     config=json.loads((ROOT/'config/social.json').read_text(encoding='utf-8'))
-    token=settings().get('X_BEARER_TOKEN','')
+    env=settings()
+    token=env.get('X_BEARER_TOKEN','').strip()
+    # Actions opts in via a repository variable. Local runs can still use social.json.
+    if 'X_COLLECTION_ENABLED' in env:
+        config['enabled']=env['X_COLLECTION_ENABLED'].strip().lower()=='true'
     status={'configured':bool(token),'enabled':config.get('enabled',False),'accounts':len(config.get('accounts',[])),'state':'disabled','checked_at':datetime.now(timezone.utc).isoformat()}
     from scripts.social import fetch_accounts
     checkpoints_path=data/'social-checkpoints.json'

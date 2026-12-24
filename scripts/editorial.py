@@ -140,14 +140,10 @@ def events(rows,comparisons):
     groups.sort(key=lambda e:by_id[e['lead_id']].get('published_at') or '',reverse=True)
     return groups
 
-def assemble(rows,comparisons,bounds):
+def assemble(rows,comparisons,bounds,context=((),())):
     main,background,excluded=partition(rows,bounds)
     background=diverse(background,12)
     current_events=events(main,comparisons)
-    by_lead={e['lead_id']:e for e in current_events}
-    from scripts.newsroom import select_briefing
-    choices=select_briefing(main,current_events,8)
-    selected=[r for r,reason in choices]
-    reasons={r['id']:reason for r,reason in choices}
-    briefing=[{'event_id':by_lead[r['id']]['id'],'article_id':r['id'],'title':r.get('title_zh',r['title']),'summary':r.get('summary_zh') or r.get('summary') or '阅读来源原文了解详情。','category':r['category'],'selection':reasons[r['id']]} for r in selected]
+    from scripts.newsroom import morning_brief
+    briefing=morning_brief(main,current_events,context)
     return {'articles':main+background,'events':current_events,'background_events':events(background,comparisons),'briefing':briefing,'window':bounds,'excluded':excluded,'coverage':{'sources':dict(Counter(r['source_id'] for r in main)),'regions':dict(Counter(r.get('source_region','未知') for r in main))},'reading_minutes':max(1,round(sum(len(r.get('summary_zh',''))+len(r.get('title_zh',r['title'])) for r in main)/450))}

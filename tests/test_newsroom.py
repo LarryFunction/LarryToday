@@ -59,3 +59,92 @@ class NewsroomTests(unittest.TestCase):
         c.model='other-provider'
         with patch.object(c,'request',return_value=response) as request:c.chat(0,'translate',[])
         self.assertNotIn('thinking',request.call_args.args[2])
+
+    def test_recent_attention_counts_original_accounts_and_only_two_prior_days(self):
+        from scripts.newsroom import recent_context
+        title='Pacific port workers halt container shipping'
+        rows=[self.row('quiet','Unrelated local news'),self.row('lead',title)]
+        def post(id,author):
+            return {'id':id,'author_id':author,'title':title}
+        previous=[{'date':'2026-11-01','articles':[self.row('past',title,'wire')],
+                   'social_posts':[post('old','alice')]},
+                  {'date':'2026-10-31','articles':[self.row('stale',title,'other')],
+                   'social_posts':[post('too-old','charlie')]},
+                  {'date':'2026-11-04','articles':[],'social_posts':[post('future','dave')]}]
+        context=recent_context('2026-11-03',previous,[
+            post('again','alice'),post('today','bob'),
+            dict(post('quote','eve'),referenced_tweets=[{'type':'quoted'}]),
+            {'id':'blog','title':title,'source_id':'newsletter'}])
+        lead,reason=select_briefing(rows,events(rows,[]),1,context)[0]
+        self.assertEqual(lead['id'],'lead')
+        self.assertEqual(reason['recent_days'],2)
+        self.assertEqual(reason['social_heat'],2)
+        self.assertEqual(reason['independent_sources'],1)
+
+    def test_brief_has_three_distinct_events_and_preserves_nonlead_ai_choice(self):
+        from scripts.newsroom import morning_brief
+        rows=[self.row('a','Local concert'),self.row('b','New cinema'),
+              self.row('c','Missile attack hits capital'),self.row('d','Central bank cuts interest rate'),
+              self.row('e','Oil exports halted'),self.row('f','New policy on oil shipments',
+                 editorial_pick={'basis':'ai_shortlist','order':0,'reason':'影响跨境运输'})]
+        groups=[{'id':r['id'],'lead_id':r['id'],'article_ids':[r['id']]} for r in rows[:-1]]
+        groups[-1]['article_ids'].append('f')
+        picks=morning_brief(rows,groups)
+        self.assertEqual(picks,morning_brief(rows,list(reversed(groups))))
+        self.assertEqual({p['event_id'] for p in picks},{'c','d','e'})
+        self.assertEqual(picks[0]['selection']['reason'],'影响跨境运输')
+
+    def test_morning_failure_uses_one_daily_reservation_and_no_retry(self):
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        from scripts.ai_news import BudgetExceeded
+        with TemporaryDirectory() as tmp:
+            config={'BASE_URL':'https://example.com','BASE_KEY_1':'x','BASE_KEY_2':'y','BASE_KEY_3':'z',
+                    'AI_DAILY_LEDGER':str(Path(tmp)/'budget.json')}
+            client=Client(config)
+            with patch.object(client.opener,'open',side_effect=TimeoutError) as network:
+                with self.assertRaises(RuntimeError):client.chat(2,'test',[],700,morning=True)
+                self.assertEqual(network.call_count,1)
+                self.assertLessEqual(client.used_bound,12000)
+                self.assertGreater(client.used_bound,0)
+            again=Client(config)
+            with patch.object(again.opener,'open') as network:
+                with self.assertRaises(BudgetExceeded):again.chat(2,'test',[],700,morning=True)
+                network.assert_not_called()
+
+    def test_morning_respects_headroom_and_per_request_cap(self):
+        from scripts.ai_news import BudgetExceeded
+        client=Client({'BASE_URL':'https://example.com','BASE_KEY_1':'x','BASE_KEY_2':'y','BASE_KEY_3':'z'})
+        with patch.object(client.opener,'open') as network:
+            with self.assertRaises(BudgetExceeded):client.chat(2,'test',['x'*12000],700,morning=True)
+            client.used_bound=client.budget-21000
+            with self.assertRaises(BudgetExceeded):client.chat(2,'test',[],700,morning=True)
+            self.assertFalse(client.morning_attempted)
+            network.assert_not_called()
+
+    def test_morning_cache_validates_and_limits_batch(self):
+        from scripts.ai_news import choose_morning
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        rows=[self.row(str(i),title,summary_zh='正文'*100) for i,title in enumerate([
+            'Missile attack hits capital','Earthquake in major city','Central bank cuts interest rate',
+            'New election results published','Peace talks resume','World oil prices surge'])]
+        client=Client({'BASE_URL':'https://example.com','BASE_KEY_1':'x','BASE_KEY_2':'y','BASE_KEY_3':'z'})
+        def reply(request,**kwargs):
+            payload=json.loads(request.data)
+            candidates=json.loads(payload['messages'][1]['content'])
+            self.assertLessEqual(len(request.data)+2048+payload['max_tokens'],12000)
+            self.assertLessEqual(len(candidates),16)
+            result={'picks':[{'id':p['id'],'reason':'影响多国','evidence':p['title']} for p in candidates]}
+            from unittest.mock import MagicMock
+            response=MagicMock()
+            response.__enter__.return_value.read.return_value=json.dumps({
+                'usage':{'prompt_tokens':80,'completion_tokens':60},
+                'choices':[{'finish_reason':'stop','message':{'content':json.dumps(result)}}]}).encode()
+            return response
+        with TemporaryDirectory() as tmp,patch.object(client.opener,'open',side_effect=reply) as network:
+            for _ in range(2):
+                self.assertEqual(choose_morning(client,rows,cache_dir=Path(tmp)),3)
+            self.assertEqual(network.call_count,1)
+            self.assertEqual(client.usage['stages']['morning']['calls'],1)
+            self.assertEqual(client.used_bound,140)

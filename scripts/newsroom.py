@@ -60,34 +60,128 @@ def related(a,b):
     shared=a&b
     return len(shared)>=3 and len(shared)/max(1,min(len(a),len(b)))>=.5
 
-def select_briefing(rows, events, limit=8):
-    by_id={r['id']:r for r in rows}; leads=[by_id[e['lead_id']] for e in events if e['lead_id'] in by_id]
-    tokens={r['id']:terms(r) for r in rows}; index=defaultdict(set)
-    for id,words in tokens.items():
-        for word in words:index[word].add(id)
-    scored={}; reasons={}
-    for row in leads:
-        title,_=material(row)
-        signals=[(weight,label) for weight,label,pattern in IMPACT if re.search(pattern,title,re.I)]
-        score,label=max(signals,default=(1,'本期观察'))
-        if row.get('content_type') in ('评测','评论','观点') or row.get('research_status')=='preprint':score-=3
-        if re.search(r'\b(board ?game|puzzle|horoscope|quiz|shopping|bounty)\b|桌游|谜题|星座|优惠|漏洞赏金',title,re.I):score-=5
-        if re.search(r'战争遗留|战争爆炸物|回顾|周年|\b(war remnants|anniversary|retrospective)\b',title,re.I):score-=5
-        candidates=set().union(*(index[t] for t in tokens[row['id']])) if tokens[row['id']] else set()
-        families={by_id[id].get('upstream_agency') or by_id[id].get('publisher_family') or by_id[id]['source_id'] for id in candidates if related(tokens[row['id']],tokens[id])}
-        support=max(1,len(families));score+=min(4,support-1)
-        pick=row.get('editorial_pick',{})
-        if pick.get('basis')=='ai_shortlist' and isinstance(pick.get('order'),int):
-            score+=max(10,20-pick['order'])
-            label=pick.get('reason') or label
-        scored[row['id']]=score
-        reasons[row['id']]={'impact':label,'independent_sources':support,'social_heat':'unavailable'}
-    selected=[];publishers=Counter();categories=Counter();impacts=Counter()
-    while leads and len(selected)<limit:
-        def adjusted(r):
-            repetition=max((8 if related(tokens[r['id']],tokens[p['id']]) else 0 for p in selected),default=0)
-            return scored[r['id']]-publishers[r.get('publisher_family',r['source_id'])]*.7-categories[r['category']]*.25-impacts[reasons[r['id']]['impact']]*1.5-repetition
-        best=max(leads,key=lambda r:(adjusted(r),r.get('published_at') or ''))
-        leads.remove(best);selected.append(best)
-        publishers[best.get('publisher_family',best['source_id'])]+=1;categories[best['category']]+=1;impacts[reasons[best['id']]['impact']]+=1
-    return [(r,reasons[r['id']]) for r in selected]
+# These affect the brief only. The event list retains its own section ordering.
+GLOBAL_IMPACT = [
+    (10, '国际安全', r'停火|和平协议|核武|导弹袭击|军事同盟|防务条约|战争升级|封锁海峡|\b(ceasefire|peace deal|nuclear weapons?|missile attack|defence pact|blockade)\b'),
+    (9, '外交谈判', r'和谈|三方会谈|三方谈判|恢复谈判|断交|恢复邦交|制裁|\b(peace talks|trilateral talks|sanctions|sever ties)\b'),
+    (9, '全球经贸', r'贸易协议|贸易战|出口管制|关税|供应链中断|降息|加息|主权违约|\b(trade deal|export controls|tariffs?|rate cut|sovereign default)\b'),
+    (8, '公共卫生', r'疫情暴发|疫情蔓延|全球卫生紧急|埃博拉|\b(outbreak|epidemic|ebola)\b'),
+    (8, '气候与能源', r'气候协定|减排协议|石油禁运|能源危机|油田.{0,8}袭击|\b(climate accord|oil embargo|energy crisis)\b'),
+    (7, '制度与科技', r'反垄断|数据隐私|芯片禁令|人工智能法|全球.{0,8}(故障|中断)|\b(antitrust|global outage|ai act)\b'),
+    (6, '社会动向', r'大规模抗议|全国罢工|骚乱|\b(mass protests?|general strike|riots?)\b'),
+]
+PROGRESS = re.compile(r'达成|签署|通过|获批|宣布|生效|判决|裁定|被判|重启|同意恢复|辞职|升级|实施|\b(signs?|approved?|approves|resigns?|verdict|agrees?|resumes?)\b',re.I)
+
+
+def recent_context(day, previous, posts):
+    """Use the current issue's voices and the two preceding calendar days, never future editions."""
+    from datetime import date
+    history=[]
+    voices=list(posts)
+    for edition in previous:
+        age=(date.fromisoformat(day)-date.fromisoformat(edition['date'])).days
+        if 1<=age<=2:
+            history.extend((age,r) for r in edition.get('articles',[]) if r.get('section')!='背景阅读')
+            voices.extend(edition.get('social_posts',[]))
+    # The archive also includes newsletters. Only original account posts count here.
+    return history,[p for p in voices if p.get('author_id') and not p.get('referenced_tweets')]
+
+
+def source_family(r):
+    return r.get('upstream_agency') or r.get('publisher_family') or r['source_id']
+
+
+def different_countries(a,b):
+    first=set((a.get('geography') or {}).get('countries',[]))
+    second=set((b.get('geography') or {}).get('countries',[]))
+    return bool(first and second and first.isdisjoint(second))
+
+
+def select_briefing(rows, events, limit=3, context=((),())):
+    """Rank concrete events independently of feed order. Similarity affects attention, never grouping."""
+    history,posts=context
+    by_id={r['id']:r for r in rows}
+    words={i:terms(r) for i,r in by_id.items()}
+    # Inverted index keeps comparisons local even on high-volume days.
+    index=defaultdict(list)
+    for age,row in [(0,r) for r in rows]+list(history)+[(-1,p) for p in posts]:
+        ts=terms(row) if age else words[row['id']]
+        entry=(age,row,ts)
+        for word in ts:
+            index[word].append(entry)
+
+    candidates=[]
+    for event in events:
+        lead=by_id.get(event['lead_id'])
+        if not lead:continue
+        members=[by_id[i] for i in event['article_ids'] if i in by_id]
+        current={source_family(r) for r in members}
+        past=set()
+        authors=set()
+        days=set()
+        seen=set()
+        for r in members:
+            ts=words[r['id']]
+            for word in ts:
+                for age,other,other_terms in index[word]:
+                    key=(r['id'],age,other['id'])
+                    if key in seen:continue
+                    seen.add(key)
+                    if not related(ts,other_terms) or different_countries(r,other):continue
+                    if age<0:authors.add(other['author_id'])
+                    elif age:
+                        days.add(age)
+                        past.add(source_family(other))
+                    else:current.add(source_family(other))
+
+        title,_=material(lead)
+        score,label=max(((w,label) for w,label,pattern in IMPACT+GLOBAL_IMPACT
+                         if re.search(pattern,title,re.I)),default=(1,'本期观察'))
+        if PROGRESS.search(title):score+=2
+        if lead.get('content_type') in ('评测','评论','观点','消费推荐') or lead.get('research_status')=='preprint':score-=6
+        if re.search(r'\b(board ?game|puzzle|horoscope|quiz|shopping|bounty|anniversary|retrospective|war remnants|world war)\b|桌游|谜题|星座|优惠|漏洞赏金|战争遗留|战争爆炸物|二战|回顾|周年|纪念',title,re.I):score-=8
+        # Distinct sources matter more than repetition. Cap each channel separately.
+        score+=min(10,2*(len(current)-1))+min(4,len(days)+len(past-current))
+        score+=min(10,2*len(authors))
+        picks=[r.get('editorial_pick') or {} for r in members]
+        pick=min((p for p in picks if p.get('basis')=='ai_shortlist' and
+                  type(p.get('order')) is int and 0<=p['order']<3),key=lambda p:p['order'],default={})
+        if pick:score+=14-2*pick['order']
+        reason={'impact':label,'independent_sources':len(current),'recent_days':1+len(days),
+                'social_heat':len(authors) or 'unavailable','basis':'ai_shortlist' if pick else 'local'}
+        if pick:reason['reason']=pick.get('reason')
+        candidates.append((lead,reason,score,[words[r['id']] for r in members]))
+
+    selected=[]
+    publishers=Counter()
+    impacts=Counter()
+    regions=[]
+    while candidates and len(selected)<limit:
+        def adjusted(item):
+            row,reason,score,_=item
+            countries=set((row.get('geography') or {}).get('countries',[]))
+            overlap=any(len(countries&other)>=2 and len(countries&other)>=.6*len(countries|other) for other in regions)
+            return (score-5*overlap-publishers[source_family(row)]-impacts[reason['impact']]*1.5,
+                    row.get('published_at') or '',row['id'])
+        winner=max(candidates,key=adjusted)
+        row,reason,_,signatures=winner
+        selected.append((row,reason))
+        regions.append(set((row.get('geography') or {}).get('countries',[])))
+        publishers[source_family(row)]+=1
+        impacts[reason['impact']]+=1
+        candidates=[item for item in candidates if item is not winner and
+                    (different_countries(row,item[0]) or
+                     not any(a and (a==b or related(a,b)) for a in signatures for b in item[3]))]
+    return selected
+
+
+def morning_brief(rows,events,context=((),())):
+    by_lead={e['lead_id']:e for e in events}
+    result=[]
+    for row,reason in select_briefing(rows,events,context=context):
+        event=by_lead[row['id']]
+        result.append({'event_id':event['id'],'article_id':row['id'],'category':row['category'],
+                       'title':event.get('title') or row.get('title_zh') or row['title'],
+                       'summary':row.get('summary_zh') or row.get('summary') or row.get('feed_excerpt') or '',
+                       'selection':reason})
+    return result

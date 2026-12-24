@@ -61,8 +61,8 @@ def paged_payload(edition):
         from scripts.editorial import events
         main=[r for r in articles if r.get('section')!='背景阅读']
         manifest['events']=events(main,edition.get('comparisons',[]))
-        event_for={id:e['id'] for e in manifest['events'] for id in e['article_ids']}
-        manifest['briefing']=[dict(b,event_id=event_for.get(b.get('article_id'),b.get('event_id'))) for b in edition.get('briefing',[])]
+        from scripts.newsroom import morning_brief
+        manifest['briefing']=morning_brief(main,manifest['events'])
     # Detailed guides only travel with front-page leads; other dossiers use their reports.
     manifest['events']=[dict(e,guide={k:v for k,v in e.get('guide',{}).items() if k!='claims'}) if e.get('editorial_section')=='今日主线' else {k:v for k,v in e.items() if k!='guide'} for e in manifest.get('events',[])]
     manifest['paged']=True

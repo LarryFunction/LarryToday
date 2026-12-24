@@ -9,7 +9,7 @@ import tempfile
 import urllib.request
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -179,7 +179,7 @@ def publish(manual=None, ai=True, ai_limit=None, existing=False, edition_date=No
         rows = list({r['url']:r for r in rows}.values())
         rows.sort(key=lambda r:r.get('published_at') or '', reverse=True)
         stage='validate_window'
-        from scripts.editorial import window,partition,diverse,assemble
+        from scripts.editorial import window,partition,diverse,assemble,timestamp
         bounds=window(now,edition_date or (previous['date'] if previous else None))
         day=bounds['date']
         target_date=day
@@ -189,21 +189,32 @@ def publish(manual=None, ai=True, ai_limit=None, existing=False, edition_date=No
         if not main: raise RuntimeError('本期窗口没有新闻，保留上一期；背景阅读不能单独出版')
         rows=main+diverse(background,12)
         if not rows: raise RuntimeError('窗口内无可用内容，保留上一期')
+        from scripts.event_graph import read_editions
+        from scripts.newsroom import recent_context
+        start,end=timestamp(bounds['start']),timestamp(bounds['end'])
+        social_path=DATA/'social-posts.json'
+        posts=(previous or {}).get('social_posts')
+        if posts is None:
+            posts=json.loads(social_path.read_text(encoding='utf-8')) if social_path.exists() else []
+        posts=[p for p in posts if (t:=timestamp(p.get('published_at'))) and start<=t<end]
+        dates={(datetime.fromisoformat(day).date()-timedelta(days=n)).isoformat() for n in (1,2)}
+        context=recent_context(day,read_editions(DATA,dates),posts)
         stage='edit'
         pending=DATA/'pending'/f'{day}.json'
         if require_complete:
             # Persist the complete captured edition before any paid request.
-            atomic_json(pending,{'date':day,'articles':rows,'sources_status':statuses})
+            atomic_json(pending,{'date':day,'articles':rows,'social_posts':posts,'sources_status':statuses})
         comparisons=[]
         ai_status={'state':'disabled'}
         if ai:
             from scripts.ai_news import enrich
-            try: rows,comparisons,ai_status=enrich(rows,DATA,ai_limit)
+            try: rows,comparisons,ai_status=enrich(rows,DATA,ai_limit,context)
             except Exception as error:
                 ai_status={'state':'unavailable','error_type':type(error).__name__,'stage':stage}
                 print('AI unavailable; retaining source data for publication checks',flush=True)
         edition = {'date':day,'updated_at':datetime.now(timezone.utc).isoformat(),'mode':'live','sources_status':statuses,'comparisons':comparisons,'ai_status':ai_status}
-        edition.update(assemble(rows,comparisons,bounds))
+        edition['social_posts']=posts
+        edition.update(assemble(rows,comparisons,bounds,context))
         edition['excluded']=excluded
         from scripts.publication_report import write_report, publication_report
         missing=translation_gap(rows)
