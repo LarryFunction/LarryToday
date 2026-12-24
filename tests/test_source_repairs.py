@@ -106,7 +106,7 @@ class SocialTests(unittest.TestCase):
 
 
 class CollectionIntegrationTests(unittest.TestCase):
-    def test_actions_x_requires_opt_in_and_retains_checkpoint(self):
+    def test_actions_x_requires_opt_in_and_keeps_only_counts(self):
         from scripts import collect
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)
@@ -119,10 +119,18 @@ class CollectionIntegrationTests(unittest.TestCase):
                 self.assertFalse(collect.collect_social(data)['enabled'])
                 fetch.assert_not_called()
                 env['X_COLLECTION_ENABLED']='true'
-                self.assertTrue(collect.collect_social(data)['enabled'])
+                bounds={'start':'2026-11-02T07:00:00+08:00','end':'2026-11-03T07:00:00+08:00'}
+                row={'title':'Pacific port workers halt container shipping'}
+                original=dict(title=row['title']+' private example',author_id='123',published_at=bounds['start'])
+                fetch.return_value=([original,original,dict(original,author_id='456',published_at=bounds['end']),
+                                     dict(original,author_id='789',referenced_tweets=[{'type':'quoted'}])],[],{'123':'456'})
+                self.assertTrue(collect.collect_social(data,[row],bounds)['aggregate_only'])
                 self.assertEqual(fetch.call_args.args[1],'fake-token')
-                collect.collect_social(data)
-                self.assertEqual(fetch.call_args.args[3],{'123':'456'})
+                self.assertEqual(fetch.call_args.args[0]['issue_window'],bounds)
+                self.assertEqual(row['x_account_count'],1)
+                self.assertEqual(json.loads((data/'social-posts.json').read_text(encoding='utf-8')),[])
+                self.assertFalse((data/'social-checkpoints.json').exists())
+                self.assertNotIn('private example',json.dumps(row))
                 self.assertNotIn('fake-token',(data/'social-status.json').read_text(encoding='utf-8'))
 
     def test_author_feed_stays_out_of_news_pool_and_survives_x_disabled(self):

@@ -73,6 +73,19 @@ GLOBAL_IMPACT = [
 PROGRESS = re.compile(r'达成|签署|通过|获批|宣布|生效|判决|裁定|被判|重启|同意恢复|辞职|升级|实施|\b(signs?|approved?|approves|resigns?|verdict|agrees?|resumes?)\b',re.I)
 
 
+def match_social_accounts(rows,posts,bounds):
+    """Retain only a per-headline count for the issue, including when translation is resumed."""
+    from scripts.editorial import timestamp
+    start,end=timestamp(bounds['start']),timestamp(bounds['end'])
+    originals=[(p['author_id'],terms(p)) for p in posts if p.get('author_id') and
+               not p.get('referenced_tweets') and (t:=timestamp(p.get('published_at'))) and start<=t<end]
+    if not originals:return
+    for row in rows:
+        words=terms(row)
+        count=len({account for account,headline in originals if related(words,headline)})
+        if count:row['x_account_count']=count
+
+
 def recent_context(day, previous, posts):
     """Use the current issue's voices and the two preceding calendar days, never future editions."""
     from datetime import date
@@ -118,6 +131,8 @@ def select_briefing(rows, events, limit=3, context=((),())):
         current={source_family(r) for r in members}
         past=set()
         authors=set()
+        # Counts across headlines or days may refer to the same account. Never add them.
+        peak=max((r.get('x_account_count',0) for r in members),default=0)
         days=set()
         seen=set()
         for r in members:
@@ -131,6 +146,7 @@ def select_briefing(rows, events, limit=3, context=((),())):
                     if age<0:authors.add(other['author_id'])
                     elif age:
                         days.add(age)
+                        peak=max(peak,other.get('x_account_count',0))
                         past.add(source_family(other))
                     else:current.add(source_family(other))
 
@@ -142,13 +158,14 @@ def select_briefing(rows, events, limit=3, context=((),())):
         if re.search(r'\b(board ?game|puzzle|horoscope|quiz|shopping|bounty|anniversary|retrospective|war remnants|world war)\b|桌游|谜题|星座|优惠|漏洞赏金|战争遗留|战争爆炸物|二战|回顾|周年|纪念',title,re.I):score-=8
         # Distinct sources matter more than repetition. Cap each channel separately.
         score+=min(10,2*(len(current)-1))+min(4,len(days)+len(past-current))
-        score+=min(10,2*len(authors))
+        attention=max(peak,len(authors))
+        score+=min(10,2*attention)
         picks=[r.get('editorial_pick') or {} for r in members]
         pick=min((p for p in picks if p.get('basis')=='ai_shortlist' and
                   type(p.get('order')) is int and 0<=p['order']<3),key=lambda p:p['order'],default={})
         if pick:score+=14-2*pick['order']
         reason={'impact':label,'independent_sources':len(current),'recent_days':1+len(days),
-                'social_heat':len(authors) or 'unavailable','basis':'ai_shortlist' if pick else 'local'}
+                'social_heat':attention or 'unavailable','basis':'ai_shortlist' if pick else 'local'}
         if pick:reason['reason']=pick.get('reason')
         candidates.append((lead,reason,score,[words[r['id']] for r in members]))
 

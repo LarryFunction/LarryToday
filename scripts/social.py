@@ -37,7 +37,12 @@ def fetch_accounts(config, token, opener, checkpoints):
                 result['state']='identity_mismatch';continue
             result['user_id']=user
             params={'max_results':100,'exclude':'retweets,replies','tweet.fields':'created_at,author_id,referenced_tweets,note_tweet'}
-            if checkpoints.get(user): params['since_id']=checkpoints[user]
+            window=config.get('issue_window')
+            if window:
+                # Daily publication reads disjoint 24-hour windows, independent of job delay.
+                params['end_time']=timestamp(window['end']).strftime('%Y-%m-%dT%H:%M:%SZ')
+                params['start_time']=timestamp(window['start']).strftime('%Y-%m-%dT%H:%M:%SZ')
+            elif checkpoints.get(user): params['since_id']=checkpoints[user]
             else: params['start_time']=(datetime.now(timezone.utc)-timedelta(days=14)).strftime('%Y-%m-%dT%H:%M:%SZ')
             collected=[];complete=False
             for _ in range(max(1,min(int(config.get('max_pages_per_account',3)),10))):

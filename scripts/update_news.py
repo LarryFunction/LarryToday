@@ -168,9 +168,6 @@ def publish(manual=None, ai=True, ai_limit=None, existing=False, edition_date=No
         else:
             from scripts.collect import collect,collect_social
             rows,statuses=collect(DATA)
-            try: collect_social(DATA)
-            except Exception:
-                print('Optional social collection failed; continuing news publication',flush=True)
             if not any(s.get('ok') for s in statuses): raise RuntimeError('本次全部订阅失败，保留已有日报')
         collected=len(rows)
         now = datetime.now(timezone.utc)
@@ -187,6 +184,10 @@ def publish(manual=None, ai=True, ai_limit=None, existing=False, edition_date=No
             raise ValueError('该期已发布；请提供 --revision-note 说明修订原因。初版不会覆盖')
         main,background,excluded=partition(rows,bounds)
         if not main: raise RuntimeError('本期窗口没有新闻，保留上一期；背景阅读不能单独出版')
+        if previous is None and not manual:
+            try: collect_social(DATA,main,bounds)
+            except Exception:
+                print('Optional social collection failed; continuing news publication',flush=True)
         rows=main+diverse(background,12)
         if not rows: raise RuntimeError('窗口内无可用内容，保留上一期')
         from scripts.event_graph import read_editions

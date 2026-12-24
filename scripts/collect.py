@@ -106,15 +106,18 @@ def _collect(data):
     atomic_json(data/'background-candidates.json',[r for r in articles if r.get('published_day') and not r.get('published_at') and recent(r)])
     return articles,statuses
 
-def collect_social(data):
+def collect_social(data, rows=(), bounds=None):
     from scripts.ai_news import settings,NoRedirect
     from scripts.update_news import atomic_json
     config=json.loads((ROOT/'config/social.json').read_text(encoding='utf-8'))
     env=settings()
     token=env.get('X_BEARER_TOKEN','').strip()
     # Actions opts in via a repository variable. Local runs can still use social.json.
-    if 'X_COLLECTION_ENABLED' in env:
+    aggregate_only='X_COLLECTION_ENABLED' in env
+    if aggregate_only:
         config['enabled']=env['X_COLLECTION_ENABLED'].strip().lower()=='true'
+        from scripts.editorial import window
+        config['issue_window']=bounds or window()
     status={'configured':bool(token),'enabled':config.get('enabled',False),'accounts':len(config.get('accounts',[])),'state':'disabled','checked_at':datetime.now(timezone.utc).isoformat()}
     from scripts.social import fetch_accounts
     checkpoints_path=data/'social-checkpoints.json'
@@ -122,6 +125,12 @@ def collect_social(data):
     posts=[];updates=None
     if config.get('enabled'):
         posts,accounts,updates=fetch_accounts(config,token,urllib.request.build_opener(NoRedirect),checkpoints)
+        if aggregate_only:
+            # Never serialize timeline text into public feeds, drafts, caches or archives.
+            from scripts.newsroom import match_social_accounts
+            match_social_accounts(rows,posts,config['issue_window'])
+            posts=[]
+            status['aggregate_only']=True
         status['account_statuses']=accounts
         failures=[a for a in accounts if a['state'] not in ('available','empty','disabled')]
         successes=[a for a in accounts if a['state'] in ('available','empty')]
@@ -134,10 +143,10 @@ def collect_social(data):
     atomic_json(data/'social-status.json',status)
     old=json.loads((data/'social-posts.json').read_text(encoding='utf-8')) if (data/'social-posts.json').exists() else []
     from scripts.editorial import timestamp
-    merged={p['id']:p for p in old if timestamp(p.get('published_at')) and 0<=(datetime.now(timezone.utc)-timestamp(p['published_at'])).total_seconds()<=14*86400}
+    merged={p['id']:p for p in old if not (aggregate_only and p.get('author_id')) and timestamp(p.get('published_at')) and 0<=(datetime.now(timezone.utc)-timestamp(p['published_at'])).total_seconds()<=14*86400}
     merged.update({p['id']:p for p in posts if timestamp(p.get('published_at')) and 0<=(datetime.now(timezone.utc)-timestamp(p['published_at'])).total_seconds()<=14*86400})
     atomic_json(data/'social-posts.json',list(merged.values()))
-    if updates is not None: atomic_json(checkpoints_path,updates)
+    if updates is not None and not aggregate_only: atomic_json(checkpoints_path,updates)
     return status
 
 if __name__=='__main__':
