@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-25",
+  "checked_at": "2026-12-25T03:06:33.676339+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "凯瑟琳·波拉德获任命为联合国代理秘书长",
+      "article_ids": [
+        "cd6f004cbc8e297b",
+        "24692627a46478cf",
+        "7febbca2c3d403fd",
+        "ed9af76fb239850d",
+        "7c5a8803cfbf7098",
+        "ca17377847f72661",
+        "6bf5f28b3a6354c0",
+        "d80c5d6988defed1"
+      ],
+      "priority_score": 37,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:un.org United Nations approves caretaker secretary-general failing pick leader first time since",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "United Nations approves caretaker secretary-general failing pick leader first time since official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "俄乌圣诞临时停火及互指违反",
+      "article_ids": [
+        "e4e9d26e90af91e3",
+        "3745445875418001",
+        "abda00364cc34fbc",
+        "33e154471c26a3fb",
+        "7bb4da8efbe086ea",
+        "a144df9fef2dc3df",
+        "93bbc32f5d40645e",
+        "379129b656d110a7",
+        "03ba444a70b06e1a",
+        "7eee39a5bda2c69a",
+        "5a5f096f126efeaa",
+        "0b7d4f9705f9ad93",
+        "b52dc5e7fc009627",
+        "7dd9af164ac8a06b",
+        "b9dab4571b8f9cf1",
+        "319263160f178b3e",
+        "50765c4a97376644",
+        "e7401d5a35903fe3",
+        "1ac2da348e583353",
+        "5cc86dbb798fa608",
+        "eb19d556d8d92163",
+        "a264e07123e5c26c"
+      ],
+      "priority_score": 36,
+      "materials": [],
+      "searches": [
+        {
+          "query": "EN DIRECT guerre en Ukraine l Ukraine c l bre un cinqui me No l en temps de guerre au c ur d un cessez-le-feu  official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "巴基斯坦开伯尔-普什图省葬礼自杀式爆炸",
+      "article_ids": [
+        "ea546768451cec63",
+        "b87f615ace2a4207",
+        "292add2befe58943",
+        "651884bf61a932bf",
+        "ab9451a121e3b12e",
+        "0cdca87d7b23ecd5"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Suicide Bombing Kills Least Funeral Pakistan official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 11,
+  "attempts": 1
+}

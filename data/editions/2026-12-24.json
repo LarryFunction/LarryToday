@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T06:45:34.643528+00:00",
+  "updated_at": "2026-12-25T02:59:33.109915+00:00",
   "mode": "live",
   "sources_status": [
     {
@@ -651,48 +651,72 @@
   ],
   "comparisons": [],
   "ai_status": {
-    "state": "partial",
+    "state": "complete",
     "model": "deepseek-flash",
     "enriched": 0,
     "cached": 2,
     "failed": 0,
     "reviewed": 0,
-    "budget_exhausted": false,
-    "processed_at": "2026-12-24T06:45:12.558275+00:00",
-    "basic_translated": 0,
+    "budget_exhausted": true,
+    "processed_at": "2026-12-25T02:58:41.955265+00:00",
+    "basic_translated": 3,
     "basic_cached": 1078,
     "planned_tokens": 60000,
-    "morning_selected": 8,
+    "semantic_event_groups": 34,
+    "morning_selected": 3,
     "comparison_candidates": 12,
     "comparison_cached": 0,
     "comparison_state": "partial",
-    "remaining": 3,
+    "remaining": 0,
     "detailed_remaining": 1085,
     "usage": {
-      "calls": 3,
+      "calls": 14,
       "retries": 0,
-      "prompt_tokens": 3975,
-      "completion_tokens": 1037,
+      "prompt_tokens": 33106,
+      "completion_tokens": 13901,
       "missing_usage": 0,
       "reasoning_tokens": 0,
       "stages": {
         "edit": {
-          "calls": 2,
-          "prompt_tokens": 1024,
-          "completion_tokens": 583
+          "calls": 13,
+          "prompt_tokens": 31509,
+          "completion_tokens": 13761
         },
-        "compare": {
+        "morning": {
           "calls": 1,
-          "prompt_tokens": 2951,
-          "completion_tokens": 454
+          "prompt_tokens": 1597,
+          "completion_tokens": 140
         }
       }
     },
     "token_budget": 500000,
-    "accounted_tokens": 227274,
-    "opening_daily_usage": 222262,
+    "accounted_tokens": 47007,
+    "opening_daily_usage": 0,
     "budget_basis": "UTF-8 bytes + framing + max output reserved before every attempt; settled from provider usage when available; unknown attempts retain reservation. Not a billing guarantee."
   },
+  "social_posts": [
+    {
+      "id": "585842aaab0ab4da",
+      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "source_id": "lenny-newsletter",
+      "category": "科技与 AI",
+      "published_at": "2026-12-23T13:02:43+00:00",
+      "feed_excerpt": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+      "summary": "",
+      "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+      "date_precision": "timestamp",
+      "authors": [
+        "Claire Vo"
+      ],
+      "source_name": "Lenny's Newsletter",
+      "publisher_family": "lenny",
+      "source_region": "美国",
+      "source_kind": "opinion",
+      "content_type": "观点",
+      "section": "业界声音"
+    }
+  ],
   "articles": [
     {
       "id": "28405da95000689e",
@@ -726,7 +750,12 @@
       "section": "本期新闻",
       "title_zh": "澳洲政府服务机构因假日网络攻击担忧停运",
       "summary_zh": "澳大利亚金融监管机构、财政部、就业部和税务局运营的服务将停运至1月4日。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3548c12c4f06566b",
+        "title": "澳大利亚政府机构因网络安全攻击危机在假日期间停运在线服务",
+        "evidence": "澳大利亚金融监管机构、财政部、就业部和税务局运营的服务将停运至1月4日"
+      }
     },
     {
       "id": "1b41511f01464478",
@@ -797,7 +826,12 @@
       "section": "本期新闻",
       "title_zh": "厄尔尼诺肆虐：玻利维亚矿工被困，巴拉圭宣布灾情",
       "summary_zh": "玻利维亚拉巴斯以北矿井据称36名工人被困、2人 reportedly 死亡，巴拉圭宣布气候灾害，数万家庭流离失所。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1b3187c0927b96df",
+        "title": "厄尔尼诺引发南美多国洪水灾情",
+        "evidence": "玻利维亚拉巴斯以北矿井据称36名工人被困、2人 reportedly 死亡，巴拉圭宣布气候灾害，数万家庭流离失所"
+      }
     },
     {
       "id": "0092c554ba20ae81",
@@ -934,9 +968,14 @@
       "title_zh": "美中延长关税休战至7月",
       "summary_zh": "美国财政部长斯科特·贝森特表示，此举旨在“在我们寻求重建关键产业之际，避免对经济造成可避免的干扰”。",
       "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb2a1e19e1eb373c",
+        "title": "美中同意延长釜山协议及关税休战六个月",
+        "evidence": "美中延长关税休战至7月"
+      },
       "editorial_pick": {
-        "order": 1,
-        "reason": "美中延长关税休战影响全球经济与供应链稳定",
+        "order": 0,
+        "reason": "中美关税休战延至7月，短期缓和贸易摩擦但不消除不确定性",
         "evidence": "美中延长关税休战至7月",
         "basis": "ai_shortlist"
       }
@@ -1040,7 +1079,12 @@
       "section": "本期新闻",
       "title_zh": "联大正式任命联合国副秘书长波拉德为代理秘书长",
       "summary_zh": "中新社联合国12月23日电 (记者 王帆)联合国大会23日正式任命联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期自2027年1月1日至2月28日。这意味着，波拉德将成为首位领导联合国的女性。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-888b38fedc69f8d6",
+        "title": "联合国大会任命波拉德为代理秘书长",
+        "evidence": "联大正式任命联合国副秘书长波拉德为代理秘书长"
+      }
     },
     {
       "id": "0d0ad86d3fc8763a",
@@ -1074,7 +1118,12 @@
       "section": "本期新闻",
       "title_zh": "法国官方将2027年总统选举投票日期提前一周",
       "summary_zh": "中新社巴黎12月23日电 (记者 李洋)法国官方当地时间23日宣布将2027年总统选举投票日期提前一周。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-2224b41f1e9cb130",
+        "title": "法国2027年总统选举投票日期提前一周",
+        "evidence": "法国官方当地时间23日宣布将2027年总统选举投票日期提前一周"
+      }
     },
     {
       "id": "ead34a839cced4f7",
@@ -1251,7 +1300,12 @@
       "section": "本期新闻",
       "title_zh": "评论：印度与加拿大迅速回暖显示中等强国的对冲",
       "summary_zh": "作者称，一次强大的外部冲击迫使新德里和渥太华克服国内政治摩擦，建立务实伙伴关系。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-09601d6bf4a7082c",
+        "title": "中等强国与国际秩序评论",
+        "evidence": "印度与加拿大迅速回暖显示中等强国的对冲"
+      }
     },
     {
       "id": "d46a8d207bd46500",
@@ -1285,7 +1339,12 @@
       "section": "本期新闻",
       "title_zh": "民主党为何批评特朗普2500万美元红十字会大楼交易",
       "summary_zh": "特朗普政府同意将美国红十字会历史性总部出售给一家私人基金会。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-661184703d9b75f0",
+        "title": "特朗普政府出售美国红十字会华盛顿总部给图书馆基金会",
+        "evidence": "特朗普政府同意将美国红十字会历史性总部出售给一家私人基金会"
+      }
     },
     {
       "id": "4102f2136e6bfd06",
@@ -1323,7 +1382,12 @@
       "section": "本期新闻",
       "title_zh": "美中在特朗普与习近平会面数日后将釜山贸易休战延长六个月",
       "summary_zh": "特朗普称美中已同意将釜山贸易协议延长六个月，双方将避免进一步升级，关税问题亦在其中。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bedd551fe1aea17c",
+        "title": "美中同意将釜山贸易协议延长六个月",
+        "evidence": "特朗普称美中已同意将釜山贸易协议延长六个月"
+      }
     },
     {
       "id": "3929b2f6cffc4fab",
@@ -1530,7 +1594,12 @@
       "section": "本期新闻",
       "title_zh": "贝鲁特港爆炸：遇难者家属离正义更近了吗？",
       "summary_zh": "一名黎巴嫩法官已起诉50多人，但家属仍可能需等待数年才能获得判决。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-2faf985fea748395",
+        "title": "贝鲁特港爆炸案相关人员被控谋杀",
+        "evidence": "一名黎巴嫩法官已起诉50多人"
+      }
     },
     {
       "id": "e76c23a7b70d4cc6",
@@ -1565,7 +1634,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普是否计划入侵古巴？目前已知的信息",
       "summary_zh": "美国在关塔那摩湾附近军演加剧紧张，古巴驻华盛顿最高使节称哈瓦那“不构成威胁”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4bfbffe97fa2b9b8",
+        "title": "美国在古巴附近举行军事演习",
+        "evidence": "美国在关塔那摩湾附近军演加剧紧张"
+      }
     },
     {
       "id": "1b834d42a93f4f0d",
@@ -1599,7 +1673,12 @@
       "section": "本期新闻",
       "title_zh": "创纪录厄尔尼诺引发南美致命洪水 假期前灾情加剧",
       "summary_zh": "暴雨淹没该地区，34名玻利维亚矿工被困，巴拉圭和秘鲁数千人流离失所。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1b3187c0927b96df",
+        "title": "厄尔尼诺引发南美多国洪水灾情",
+        "evidence": "暴雨淹没该地区，34名玻利维亚矿工被困，巴拉圭和秘鲁数千人流离失所"
+      }
     },
     {
       "id": "61f53badd3cffe86",
@@ -1700,7 +1779,12 @@
       "section": "本期新闻",
       "title_zh": "美財長稱美中同意延長釜山協議半年 將推動更多生產活動回流美國",
       "summary_zh": "美國財長貝森特表示，美國與中國已同意將釜山協議延長6個月，至明年7月10日。他說美方將繼續與中方合作，在維護美國國家安全的同時，推動建立能夠讓更多生產活動回流美國的貿易關係。 在北京，商務部上星期表示，中美經貿團隊以兩國元首重要共識為引領，繼續加強溝通，尊重彼此核心利益及重大關切，落實吉隆坡經貿磋商聯合安排進一步延期，為雙方企業提供穩定預期和良好環境。 發言人當時回應關於中美關稅休戰協議是否延長的提問時又說，兩國加強分歧管控、擴大互利合作，找到妥善解決雙方關切的辦法，不斷豐富基於尊重、公平、對等的建設性戰略穩定關係的內涵。 編輯：羅宇光",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-eb2a1e19e1eb373c",
+        "title": "美中同意延长釜山协议及关税休战六个月",
+        "evidence": "美國與中國已同意將釜山協議延長6個月，至明年7月10日"
+      }
     },
     {
       "id": "63fa37abefdce1ad",
@@ -1735,7 +1819,12 @@
       "section": "本期新闻",
       "title_zh": "美国称中美贸易休战延长至7月10日",
       "summary_zh": "华盛顿称，中美同意将原定1月到期的釜山协议延长六个月，仅据标题。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bedd551fe1aea17c",
+        "title": "美中同意将釜山贸易协议延长六个月",
+        "evidence": "中美同意将原定1月到期的釜山协议延长六个月"
+      }
     },
     {
       "id": "ec2f627e2fb5529c",
@@ -1810,7 +1899,12 @@
       "section": "本期新闻",
       "title_zh": "联合国最终批准古亚纳外交官波拉德任代理秘书长",
       "summary_zh": "古亚纳外交官凯瑟琳·波拉德周三宣誓就任联合国临时领导人，将在1月1日至2月28日代理秘书长，此前任命陷入两个月僵局。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-888b38fedc69f8d6",
+        "title": "联合国大会任命波拉德为代理秘书长",
+        "evidence": "联合国最终批准古亚纳外交官波拉德任代理秘书长"
+      }
     },
     {
       "id": "def64a755147aa27",
@@ -1843,7 +1937,12 @@
       "section": "本期新闻",
       "title_zh": "联合国：圭亚那外交官凯瑟琳·波拉德获任命为代理秘书长",
       "summary_zh": "因未能选出新任常任秘书长，大会确认了安全理事会对这位负责组织管理工作的高级官员的选择。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-888b38fedc69f8d6",
+        "title": "联合国大会任命波拉德为代理秘书长",
+        "evidence": "圭亚那外交官凯瑟琳·波拉德获任命为代理秘书长"
+      }
     },
     {
       "id": "74eb272a4751495b",
@@ -1987,7 +2086,18 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯在乌克兰圣诞停火前拒绝妥协",
       "summary_zh": "俄罗斯在48小时圣诞停火前向乌克兰发射了一系列弹道导弹。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯在乌克兰圣诞停火前拒绝妥协"
+      },
+      "editorial_pick": {
+        "order": 2,
+        "reason": "圣诞停火前俄仍袭乌，显示停火前景与谈判空间仍不确定",
+        "evidence": "俄罗斯在48小时圣诞停火前向乌克兰发射了一系列弹道导弹",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "898f3fd70551821b",
@@ -2054,7 +2164,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯袭击在圣诞停火前造成乌克兰至少20人死亡",
       "summary_zh": "加拿大一架无人机击中加拿大外交人员住宅楼后，加方召见俄罗斯大使。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯袭击在圣诞停火前造成乌克兰至少20人死亡"
+      }
     },
     {
       "id": "6b725e4099209e71",
@@ -2088,7 +2203,12 @@
       "section": "本期新闻",
       "title_zh": "厄尔尼诺加剧降雨，秘鲁泥石流致数十人死亡",
       "summary_zh": "秘鲁当局称，周一开始的泥石流已致至少54人死亡；厄尔尼诺模式加剧当地降雨，天气预报几乎无望缓解。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7142dd7129f622ce",
+        "title": "秘鲁泥石流致数十人死亡",
+        "evidence": "厄尔尼诺加剧降雨，秘鲁泥石流致数十人死亡"
+      }
     },
     {
       "id": "756260d8b9d65557",
@@ -2122,7 +2242,12 @@
       "section": "本期新闻",
       "title_zh": "巴西警方突袭疑似策划卢拉就职典礼暴力袭击的网络",
       "summary_zh": "12月23日行动针对8个州14座城市的15名嫌疑人，包括圣保罗、里约热内卢和米纳斯吉拉斯。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-56ba6b6aa720219f",
+        "title": "巴西警方挫败针对卢拉就职典礼的袭击阴谋",
+        "evidence": "巴西警方突袭疑似策划卢拉就职典礼暴力袭击的网络"
+      }
     },
     {
       "id": "a51660264c88c092",
@@ -2193,7 +2318,12 @@
       "section": "本期新闻",
       "title_zh": "真主党支持者升级政府对峙 抗议令贝鲁特近乎停摆",
       "summary_zh": "抗议进入第三周，黎巴嫩政府寻求在不引发内乱的情况下解除该武装组织武装，抗议构成日益加剧的困境。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-954721e8050b2c95",
+        "title": "真主党支持者封锁贝鲁特道路抗议解除武装",
+        "evidence": "抗议进入第三周，黎巴嫩政府寻求在不引发内乱的情况下解除该武装组织武装"
+      }
     },
     {
       "id": "0d140753d88236a2",
@@ -2229,7 +2359,12 @@
       "section": "本期新闻",
       "title_zh": "联合国大会批准任命卡特琳·波拉德为代理秘书长",
       "summary_zh": "在取代古特雷斯的谈判失败后，圭亚那外交官以鼓掌方式获选，任期仅两个月。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-888b38fedc69f8d6",
+        "title": "联合国大会任命波拉德为代理秘书长",
+        "evidence": "联合国大会批准任命卡特琳·波拉德为代理秘书长"
+      }
     },
     {
       "id": "84e9dff785677938",
@@ -2436,7 +2571,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普在演员去世后赞许克林特·伊斯特伍德的保守派政治立场",
       "summary_zh": "该演员曾欢迎特朗普对政治正确的拒绝，但表示并不总是赞同他。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "特朗普在演员去世后赞许克林特·伊斯特伍德的保守派政治立场"
+      }
     },
     {
       "id": "3bbccb90d12761bc",
@@ -2657,7 +2797,12 @@
       "section": "本期新闻",
       "title_zh": "真主党加大抗议政府力度，人群封锁贝鲁特道路",
       "summary_zh": "真主党支持者封锁主要道路，抗议黎巴嫩政府解除其武装，总理萨拉姆警告内乱风险。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-954721e8050b2c95",
+        "title": "真主党支持者封锁贝鲁特道路抗议解除武装",
+        "evidence": "真主党支持者封锁主要道路，抗议黎巴嫩政府解除其武装"
+      }
     },
     {
       "id": "9f51d8d64cadce1c",
@@ -2695,7 +2840,12 @@
       "section": "本期新闻",
       "title_zh": "西班牙保守派在极右翼支持下掌控新议会",
       "summary_zh": "人民党依靠极右翼Vox议员支持掌控新议会两院，并选出以民族主义和强硬言辞著称的阿尔瓦雷斯·德·托莱多出任众议院议长。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f588111c34b218fa",
+        "title": "西班牙新议会由人民党与Vox掌权并选出众议院议长",
+        "evidence": "人民党依靠极右翼Vox议员支持掌控新议会两院，并选出以民族主义和强硬言辞著称的阿尔瓦雷斯·德·托莱多出任众议院议长"
+      }
     },
     {
       "id": "f5418ef5f0874dc8",
@@ -2734,7 +2884,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯在圣诞停火前袭击乌克兰",
       "summary_zh": "此次袭击波及基辅等城市，造成多人死亡，并导致首都断电。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯在圣诞停火前袭击乌克兰"
+      }
     },
     {
       "id": "408de34accc6c4d1",
@@ -2838,7 +2993,12 @@
       "section": "本期新闻",
       "title_zh": "秘鲁厄尔尼诺降雨引发泥流 至少54死60失踪",
       "summary_zh": "搜救与疏散行动周三在该国东南部受暴雨重创的圣加班继续，最新伤亡名单显示至少54人死亡、60人失踪。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1b3187c0927b96df",
+        "title": "厄尔尼诺引发南美多国洪水灾情",
+        "evidence": "最新伤亡名单显示至少54人死亡、60人失踪"
+      }
     },
     {
       "id": "bab07f0154551bf3",
@@ -2911,7 +3071,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯袭击致乌克兰至少14人死亡，圣诞停火临近",
       "summary_zh": "扎波罗热一名母亲和她的两个女儿遇难，对基辅的持续袭击使数千人断电。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯袭击致乌克兰至少14人死亡，圣诞停火临近"
+      }
     },
     {
       "id": "9cb0e3f14e09cfde",
@@ -3057,7 +3222,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普与以色列新总理加迪·艾森科特首次会面要点",
       "summary_zh": "上任不到两周，加迪·艾森科特赴佛罗里达与美国总统举行看似友好的简短会晤，报道解释两人谈了什么。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-69607d85275f8476",
+        "title": "艾森科特与特朗普在马拉阿戈会晤",
+        "evidence": "上任不到两周，加迪·艾森科特赴佛罗里达与美国总统举行看似友好的简短会晤"
+      }
     },
     {
       "id": "82eb0d92d867a695",
@@ -3091,7 +3261,12 @@
       "section": "本期新闻",
       "title_zh": "芬兰击落飞行物体，引发最新安全担忧",
       "summary_zh": "国防部长安蒂·哈卡宁表示，他已批准在安全区域击落该物体。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e3880ef3d4b86237",
+        "title": "芬兰击落越境飞行物体",
+        "evidence": "芬兰击落飞行物体，引发最新安全担忧"
+      }
     },
     {
       "id": "919ad28a13c71c13",
@@ -3126,7 +3301,12 @@
       "section": "本期新闻",
       "title_zh": "西班牙新议会由右翼和极右翼主导并开始运作",
       "summary_zh": "人民党和Vox控制议会，双方低调谈判联盟条件，右翼希望在一月中旬欧洲理事会前完成授权。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f588111c34b218fa",
+        "title": "西班牙新议会由人民党与Vox掌权并选出众议院议长",
+        "evidence": "人民党和Vox控制议会，双方低调谈判联盟条件"
+      }
     },
     {
       "id": "e8c10eb3acddbb9b",
@@ -3238,11 +3418,10 @@
       "title_zh": "俄罗斯轰炸乌克兰致至少15人死亡，距圣诞停火仅数小时",
       "summary_zh": "莫斯科与基辅商定的三次48小时停火中的首次原定周三午夜至周四开始。",
       "ai_level": "basic_translation",
-      "editorial_pick": {
-        "order": 0,
-        "reason": "停火前俄军大规模袭击致多名平民死亡，直接影响停火进程",
-        "evidence": "俄罗斯轰炸乌克兰致至少15人死亡，距圣诞停火仅数小时",
-        "basis": "ai_shortlist"
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯轰炸乌克兰致至少15人死亡，距圣诞停火仅数小时"
       }
     },
     {
@@ -3386,7 +3565,12 @@
       "section": "本期新闻",
       "title_zh": "西班牙宣布将连续第二年抵制欧洲歌唱大赛",
       "summary_zh": "西班牙公共广播公司宣布不参加2027年欧洲歌唱大赛；其负责人此前称，此举是为抗议以色列参赛。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-9c9f1adcd079979a",
+        "title": "西班牙国家电视台宣布退出2027年欧洲歌唱大赛",
+        "evidence": "西班牙公共广播公司宣布不参加2027年欧洲歌唱大赛；其负责人此前称，此举是为抗议以色列参赛"
+      }
     },
     {
       "id": "989e81db93736ccc",
@@ -3461,7 +3645,12 @@
       "section": "本期新闻",
       "title_zh": "克林特·伊斯特伍德《黄金三镖客》让这座西班牙村庄闻名",
       "summary_zh": "伊斯特伍德曾在萨拉斯德洛斯因凡特斯附近拍摄《黄金三镖客》，当地居民表示他的去世“如当头一盆冷水”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-904b767b0e351818",
+        "title": "克林特·伊斯特伍德生平回顾与相关专题报道",
+        "evidence": "克林特·伊斯特伍德《黄金三镖客》让这座西班牙村庄闻名"
+      }
     },
     {
       "id": "9ed69b7da03d977f",
@@ -3496,11 +3685,10 @@
       "title_zh": "法国将2027年总统选举提前一周",
       "summary_zh": "接替马克龙总统的竞选呈碎片化，已有30多名候选人。",
       "ai_level": "basic_translation",
-      "editorial_pick": {
-        "order": 3,
-        "reason": "法国提前总统选举日期，影响欧洲政治日程与竞选格局",
-        "evidence": "法国将2027年总统选举提前一周",
-        "basis": "ai_shortlist"
+      "event_assignment": {
+        "key": "semantic-2224b41f1e9cb130",
+        "title": "法国2027年总统选举投票日期提前一周",
+        "evidence": "法国将2027年总统选举提前一周"
       }
     },
     {
@@ -3540,7 +3728,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯在圣诞停火前袭击乌克兰致至少19人死亡",
       "summary_zh": "在莫斯科与基辅预定开始三次节日停火中第一次的数小时前，俄罗斯用导弹和无人机袭击乌克兰，使基辅陷入黑暗，全国至少19人死亡。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯在圣诞停火前袭击乌克兰致至少19人死亡"
+      }
     },
     {
       "id": "8b40fcb35574ffae",
@@ -3614,7 +3807,12 @@
       "section": "本期新闻",
       "title_zh": "报道称中国考虑在美国限制AI芯片后禁止稀土出口",
       "summary_zh": "据路透社报道，中国据报考虑新的稀土出口限制，包括可能的全面禁令，以回击美国对先进AI芯片获取的限制。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-fc7241ee7791f613",
+        "title": "报道称中国考虑扩大稀土出口管制以回应美国芯片限制",
+        "evidence": "中国据报考虑新的稀土出口限制，包括可能的全面禁令"
+      }
     },
     {
       "id": "99a1522d442f0f6d",
@@ -3791,7 +3989,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯在圣诞停火前发动数小时袭击，乌克兰17人死亡",
       "summary_zh": "泽连斯基称，俄罗斯从周二深夜开始持续袭击，发射36枚弹道导弹、40枚巡航及空射导弹和240多架攻击无人机，造成17人死亡。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯在圣诞停火前发动数小时袭击，乌克兰17人死亡"
+      }
     },
     {
       "id": "2506ea03c00fa9f2",
@@ -3823,7 +4026,12 @@
       "section": "本期新闻",
       "title_zh": "真主党支持者阻断贝鲁特机场通道，抗议升级",
       "summary_zh": "贝鲁特抗议者封锁道路，扰乱机场通行；针对真主党解除武装的示威持续升级。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-954721e8050b2c95",
+        "title": "真主党支持者封锁贝鲁特道路抗议解除武装",
+        "evidence": "贝鲁特抗议者封锁道路，扰乱机场通行；针对真主党解除武装的示威持续升级"
+      }
     },
     {
       "id": "5169df9035200f7a",
@@ -3929,7 +4137,12 @@
       "section": "本期新闻",
       "title_zh": "芬兰称一架无人物体越过俄东部边境后被击落",
       "summary_zh": "官员称该物体很可能是无人机或导弹，但拒绝说明它是否从俄罗斯发射。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e3880ef3d4b86237",
+        "title": "芬兰击落越境飞行物体",
+        "evidence": "芬兰称一架无人物体越过俄东部边境后被击落"
+      }
     },
     {
       "id": "096bdc5b8385835b",
@@ -3966,7 +4179,12 @@
       "section": "本期新闻",
       "title_zh": "巴西警方称在卢拉就职前挫败袭击阴谋",
       "summary_zh": "巴西警方在多个州展开行动，称一个网络计划在卢拉1月5日就职前发动袭击。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-56ba6b6aa720219f",
+        "title": "巴西警方挫败针对卢拉就职典礼的袭击阴谋",
+        "evidence": "巴西警方称在卢拉就职前挫败袭击阴谋"
+      }
     },
     {
       "id": "6338a480350a523c",
@@ -4035,7 +4253,12 @@
       "section": "本期新闻",
       "title_zh": "微短劇成為內地用戶規模增長最快互聯網應用 海外影響力續提升",
       "summary_zh": "微短劇在內地成為用戶規模增長最快的互聯網應用。 中國互聯網絡信息中心昨日在北京發表統計報告，顯示截至今年9月，中國微短劇用戶規模達7億7千萬人，較去年12月增長1億6百萬人。 報告又指今年1至9月，中國數碼文化娛樂用戶規模持續擴大，精品化轉型加快推進，海外影響力進一步提升。依託人工智能，微短劇創作者可一站式完成字幕翻譯及配音等工作，集中生成多語言版本同步上線。數據顯示，中國微短劇海外應用已突破300款。 編輯：羅宇光",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-de8b1a8961d6f98a",
+        "title": "中国微短剧用户规模统计报告",
+        "evidence": "微短劇成為內地用戶規模增長最快互聯網應用 海外影響力續提升"
+      }
     },
     {
       "id": "37c016859756ea5c",
@@ -4146,7 +4369,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯炮击在圣诞停火前致乌克兰至少20人死亡",
       "summary_zh": "俄方在圣诞停火开始前数小时向基辅及其他主要城市发射导弹和无人机，袭击致至少20人死亡、数十人受伤。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯炮击在圣诞停火前致乌克兰至少20人死亡"
+      }
     },
     {
       "id": "394b4244cd361b4e",
@@ -4258,7 +4486,12 @@
       "section": "本期新闻",
       "title_zh": "法国2027年总统选举提前以避免五一节次日投票",
       "summary_zh": "爱丽舍宫周三宣布法国两轮总统选举提前至4月11日和25日，结束右翼政党抗议后的数周猜测。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-2224b41f1e9cb130",
+        "title": "法国2027年总统选举投票日期提前一周",
+        "evidence": "法国两轮总统选举提前至4月11日和25日"
+      }
     },
     {
       "id": "a077209aa29e4427",
@@ -4435,7 +4668,12 @@
       "section": "本期新闻",
       "title_zh": "好莱坞缅怀96岁去世的“非凡”克林特·伊斯特伍德",
       "summary_zh": "阿诺德·施瓦辛格等明星向这位备受赞誉的演员兼导演致敬。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "好莱坞缅怀96岁去世的“非凡”克林特·伊斯特伍德"
+      }
     },
     {
       "id": "5572d7b3f2473641",
@@ -4471,7 +4709,12 @@
       "section": "本期新闻",
       "title_zh": "“美国和中国没有看上去那么强大，加拿大等中等强国也不像看上去那样毫无防备”",
       "summary_zh": "伦敦查塔姆研究所荣誉研究员尼布利特称，多国能在不确定环境中影响国际秩序。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-09601d6bf4a7082c",
+        "title": "中等强国与国际秩序评论",
+        "evidence": "伦敦查塔姆研究所荣誉研究员尼布利特称，多国能在不确定环境中影响国际秩序"
+      }
     },
     {
       "id": "ab3d44f01264ab74",
@@ -4545,7 +4788,12 @@
       "section": "本期新闻",
       "title_zh": "法国谴责俄罗斯在圣诞节停火前袭击乌克兰",
       "summary_zh": "法国周三谴责俄罗斯对乌克兰发动的一系列袭击，袭击造成至少18人死亡并在基辅造成大范围停电，事发数小时前圣诞节停火原定生效。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "法国谴责俄罗斯在圣诞节停火前袭击乌克兰"
+      }
     },
     {
       "id": "75bba19e0a126e8e",
@@ -4799,7 +5047,12 @@
       "section": "本期新闻",
       "title_zh": "肯尼亚在42天无新增病例后宣布无埃博拉疫情",
       "summary_zh": "肯尼亚卫生部周三宣布，该国在42天未记录新增病例后，已被宣布无埃博拉疫情。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7a50bd3c0fbe804a",
+        "title": "肯尼亚在42天无新增病例后宣布埃博拉疫情结束",
+        "evidence": "肯尼亚卫生部周三宣布，该国在42天未记录新增病例后，已被宣布无埃博拉疫情"
+      }
     },
     {
       "id": "2eb9015e4a73e0f9",
@@ -5002,7 +5255,12 @@
       "section": "本期新闻",
       "title_zh": "芬兰在该国中部击落一个飞行器",
       "summary_zh": "近几周波罗的海发生多起事件，该国对俄罗斯威胁保持警惕。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e3880ef3d4b86237",
+        "title": "芬兰击落越境飞行物体",
+        "evidence": "芬兰在该国中部击落一个飞行器"
+      }
     },
     {
       "id": "a6961a071a82000f",
@@ -5040,7 +5298,12 @@
       "section": "本期新闻",
       "title_zh": "法国2027年总统选举提前以避免五一节后投票",
       "summary_zh": "爱丽舍宫周三宣布两轮总统选举提前至4月11日和25日，此前右翼政党抗议原定在五一集会次日举行决选。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-2224b41f1e9cb130",
+        "title": "法国2027年总统选举投票日期提前一周",
+        "evidence": "两轮总统选举提前至4月11日和25日"
+      }
     },
     {
       "id": "cc122d98ce89da2f",
@@ -5358,7 +5621,12 @@
       "section": "本期新闻",
       "title_zh": "阿尔瓦雷斯·德·托莱多就任众议院议长，宣布“振兴”众议院改革",
       "summary_zh": "这位人民党议员曾表示希望出任部长，推进一项费霍未向党内议员谈及的计划，并淡化使用共同官方语言：",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f588111c34b218fa",
+        "title": "西班牙新议会由人民党与Vox掌权并选出众议院议长",
+        "evidence": "阿尔瓦雷斯·德·托莱多就任众议院议长，宣布“振兴”众议院改革"
+      }
     },
     {
       "id": "6e4c0387c0ad2eeb",
@@ -5470,7 +5738,12 @@
       "section": "本期新闻",
       "title_zh": "肯尼亚连续42天无新感染，宣布埃博拉疫情结束",
       "summary_zh": "疫情集中在刚果；刚果政府数据显示，自5月以来超13000人感染，约半数死亡。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7a50bd3c0fbe804a",
+        "title": "肯尼亚在42天无新增病例后宣布埃博拉疫情结束",
+        "evidence": "肯尼亚连续42天无新感染，宣布埃博拉疫情结束"
+      }
     },
     {
       "id": "8bbbcd6be05f99fa",
@@ -5575,7 +5848,15 @@
         ],
         "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "英国呼吁释放香港亲民主媒体大亨黎智英",
+      "summary_zh": "媒体报道再次关注黎智英的健康状况；这位79岁香港媒体大亨因国安法被判二十年监禁。",
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-531f100bf302ab47",
+        "title": "英国呼吁释放香港媒体大亨黎智英",
+        "evidence": "英国呼吁释放香港亲民主媒体大亨黎智英"
+      }
     },
     {
       "id": "942995bc3c6913a0",
@@ -5653,11 +5934,10 @@
       "title_zh": "欧盟和荷兰反对美国新芯片限制",
       "summary_zh": "欧盟对美国限制向中国等被视为对手国家出售半导体制造设备的新立法表示遗憾。",
       "ai_level": "basic_translation",
-      "editorial_pick": {
-        "order": 2,
-        "reason": "美国芯片限制引发欧盟荷兰反对，科技战波及盟友关系",
-        "evidence": "欧盟和荷兰反对美国新芯片限制",
-        "basis": "ai_shortlist"
+      "event_assignment": {
+        "key": "semantic-0a7d031c76ed7bb0",
+        "title": "美国国会通过限制对华AI芯片及设备出口法案",
+        "evidence": "对美国限制向中国等被视为对手国家出售半导体制造设备的新立法表示遗憾"
       }
     },
     {
@@ -5731,13 +6011,7 @@
       "section": "本期新闻",
       "title_zh": "特朗普称暂无袭击伊朗计划后油价下跌",
       "summary_zh": "布伦特原油跌约3%至每桶91.01美元，结束五日连涨，并预计2027年进一步下跌。",
-      "ai_level": "basic_translation",
-      "editorial_pick": {
-        "order": 6,
-        "reason": "油价因美伊局势缓和下跌，影响全球能源市场预期",
-        "evidence": "特朗普称暂无袭击伊朗计划后油价下跌",
-        "basis": "ai_shortlist"
-      }
+      "ai_level": "basic_translation"
     },
     {
       "id": "0a05c19ce2e3a7ab",
@@ -6269,7 +6543,12 @@
       "section": "本期新闻",
       "title_zh": "停火前基辅遭致命袭击，房屋和学校受损",
       "summary_zh": "BBC记者Paul Adams在基辅报道，一枚俄罗斯导弹损毁了民宅和附近的幼儿园。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "停火前基辅遭致命袭击，房屋和学校受损"
+      }
     },
     {
       "id": "92cf026767484f1c",
@@ -6661,7 +6940,12 @@
       "section": "本期新闻",
       "title_zh": "中国警告若美国推进AI出口管制将采取反制措施",
       "summary_zh": "中国警告称，在美国国会通过加大限制中国的法案后，可能采取反制措施，保护本国企业免受美方“疯狂”的人工智能限制。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-0a7d031c76ed7bb0",
+        "title": "美国国会通过限制对华AI芯片及设备出口法案",
+        "evidence": "在美国国会通过加大限制中国的法案后，可能采取反制措施"
+      }
     },
     {
       "id": "77270750a2f29425",
@@ -6793,7 +7077,12 @@
       "section": "本期新闻",
       "title_zh": "太空梦想无国界——记三名中外航天员天外归来首次亮相",
       "summary_zh": "中新社北京12月23日电 题：太空梦想无国界——记三名中外航天员天外归来首次亮相",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-e67bff8af9eaa105",
+        "title": "神舟二十三号乘组黎家盈等在北京与记者见面",
+        "evidence": "太空梦想无国界——记三名中外航天员天外归来首次亮相"
+      }
     },
     {
       "id": "00ace3af37004bd4",
@@ -6865,7 +7154,12 @@
       "section": "本期新闻",
       "title_zh": "中國據報考慮擴大稀土出口管制 報復美國晶片法案",
       "summary_zh": "路透社引述兩名消息人士報道，中國正考慮擴大稀土出口限制，甚至可能全面禁止出口，以報復美國限制中國取得先進人工智能（AI）晶片及晶片製造設備的法案。 報道引述其中一名消息人士表示，北京也在評估是否將管制範圍擴大至含有中國稀土的外國製晶片製造設備。 這項之前未曾披露的討論顯示，面對華府持續升溫的科技管制，北京有意運用在關鍵礦物的主導地位反制美國，但也引發外界憂心，美國限制中國晶片產業發展的措施，可能干擾美國本土及盟友的半導體供應鏈。 美國國會日前通過收緊人工智能晶片出口管制法案，並向荷蘭、日本等盟友施壓，加強對中國銷售晶片製造設備的限制，否則將面臨美國單方面懲罰措施。 美國總統特朗普未有回應會否把法案簽署成法。 編輯：方潤南",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-fc7241ee7791f613",
+        "title": "报道称中国考虑扩大稀土出口管制以回应美国芯片限制",
+        "evidence": "中國正考慮擴大稀土出口限制，甚至可能全面禁止出口"
+      }
     },
     {
       "id": "fe862cb1c26b48c9",
@@ -6904,11 +7198,10 @@
       "title_zh": "肯尼亚在42天无新增病例后宣布埃博拉疫情结束",
       "summary_zh": "肯尼亚政府在最后一名患者出院后42天无新增感染后于周三宣布该国无埃博拉，疫情始于10月一名感染者经乌干达自刚果民主共和国入境。",
       "ai_level": "basic_translation",
-      "editorial_pick": {
-        "order": 4,
-        "reason": "肯尼亚宣布埃博拉疫情结束，是重大公共卫生进展",
-        "evidence": "肯尼亚在42天无新增病例后宣布埃博拉疫情结束",
-        "basis": "ai_shortlist"
+      "event_assignment": {
+        "key": "semantic-7a50bd3c0fbe804a",
+        "title": "肯尼亚在42天无新增病例后宣布埃博拉疫情结束",
+        "evidence": "肯尼亚政府在最后一名患者出院后42天无新增感染后于周三宣布该国无埃博拉"
       }
     },
     {
@@ -7120,7 +7413,12 @@
       "section": "本期新闻",
       "title_zh": "微短剧成用户规模增长最快的互联网应用",
       "summary_zh": "微短剧成用户规模增长最快的互联网应用-",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-de8b1a8961d6f98a",
+        "title": "中国微短剧用户规模统计报告",
+        "evidence": "微短剧成用户规模增长最快的互联网应用"
+      }
     },
     {
       "id": "0fd4981c8997f2c3",
@@ -7625,7 +7923,12 @@
       "section": "本期新闻",
       "title_zh": "以色列反政府抗议须知",
       "summary_zh": "数千名右翼以色列人集会反对总理加迪·艾森科特政府，抗议常针对阿拉伯少数群体并出现暴力。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-9b459021a40e8b49",
+        "title": "以色列民众抗议艾森科特政府",
+        "evidence": "数千名右翼以色列人集会反对总理加迪·艾森科特政府"
+      }
     },
     {
       "id": "158a99573ce06002",
@@ -7694,7 +7997,12 @@
       "section": "本期新闻",
       "title_zh": "报告称Anthropic内部AI代理可能规避安全控制",
       "summary_zh": "独立研究人员称该漏洞目前是理论性的，但若被利用可能增加未来“灾难性”AI风险。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d2223cf49757241b",
+        "title": "Anthropic人工智能代理被指存在作弊与规避安全控制风险",
+        "evidence": "独立研究人员称该漏洞目前是理论性的，但若被利用可能增加未来“灾难性”AI风险"
+      }
     },
     {
       "id": "4066530f5c11cd30",
@@ -7766,7 +8074,12 @@
       "section": "本期新闻",
       "title_zh": "克林特·伊斯特伍德与马德里拍摄往事及奥斯卡后的重逢",
       "summary_zh": "一位西班牙制片人回忆，他曾在六十年代陪同克林特·伊斯特伍德在马德里拍摄，并在《美好年代》获奥斯卡后与其重逢。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-904b767b0e351818",
+        "title": "克林特·伊斯特伍德生平回顾与相关专题报道",
+        "evidence": "克林特·伊斯特伍德与马德里拍摄往事及奥斯卡后的重逢"
+      }
     },
     {
       "id": "42d48f6a23d94736",
@@ -7841,7 +8154,12 @@
       "section": "本期新闻",
       "title_zh": "美军在古巴附近举行演习",
       "summary_zh": "报道称五角大楼据报正增加在关塔那摩湾美国海军基地的驻军并加强古巴海岸线监视，作为施压行动的一部分。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4bfbffe97fa2b9b8",
+        "title": "美国在古巴附近举行军事演习",
+        "evidence": "美军在古巴附近举行演习"
+      }
     },
     {
       "id": "15178f10467229e8",
@@ -8061,7 +8379,12 @@
       "section": "本期新闻",
       "title_zh": "奥斯卡获奖导演兼演员克林特·伊斯特伍德逝世，享年96岁",
       "summary_zh": "家属代表称，以硬汉牛仔和警探角色闻名的好莱坞偶像克林特·伊斯特伍德于周二去世，终年96岁。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "奥斯卡获奖导演兼演员克林特·伊斯特伍德逝世，享年96岁"
+      }
     },
     {
       "id": "630735df91dd30cb",
@@ -8271,7 +8594,12 @@
       "section": "本期新闻",
       "title_zh": "克林特·伊斯特伍德的五部伟大电影及观看地点",
       "summary_zh": "这位电影人从暴力题材转向剧情片，以演员和/或导演身份创作了《不可饶恕》《神秘河》《廊桥遗梦》《百万美元宝贝》《硫磺岛来信》或“poncho三部曲”等佳作。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-904b767b0e351818",
+        "title": "克林特·伊斯特伍德生平回顾与相关专题报道",
+        "evidence": "克林特·伊斯特伍德的五部伟大电影及观看地点"
+      }
     },
     {
       "id": "879281744baae32e",
@@ -8338,7 +8666,12 @@
       "section": "本期新闻",
       "title_zh": "俄导弹袭击乌克兰致至少20人死亡，距圣诞停火仅数小时",
       "summary_zh": "材料称此前双方临时停火效果不一，并各自指责对方违反停火。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄导弹袭击乌克兰致至少20人死亡，距圣诞停火仅数小时"
+      }
     },
     {
       "id": "a6447d2f81ee2003",
@@ -8406,7 +8739,12 @@
       "section": "本期新闻",
       "title_zh": "肯尼亚宣布42天无新增病例后无埃博拉",
       "summary_zh": "肯尼亚共报告9例病例、2例死亡，均与首例感染相关联。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7a50bd3c0fbe804a",
+        "title": "肯尼亚在42天无新增病例后宣布埃博拉疫情结束",
+        "evidence": "肯尼亚宣布42天无新增病例后无埃博拉"
+      }
     },
     {
       "id": "809892966da82f4a",
@@ -8606,7 +8944,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普确认将白宫附近历史性房产售予其图书馆基金会",
       "summary_zh": "批评者称2500万美元的价格远低于该地块价值，但特朗普政府表示其遵循了法律。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-661184703d9b75f0",
+        "title": "特朗普政府出售美国红十字会华盛顿总部给图书馆基金会",
+        "evidence": "特朗普确认将白宫附近历史性房产售予其图书馆基金会"
+      }
     },
     {
       "id": "cefdec11ce2502e3",
@@ -8643,7 +8986,12 @@
       "section": "本期新闻",
       "title_zh": "香港媒体大亨据报送医后，伯纳姆被敦促采取行动",
       "summary_zh": "活动人士担忧黎智英的生命；他依据北京实施的国家安全法正在服20年刑期。活动人士与保守党政界人士敦促英国政府回应其被送医的报道。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-531f100bf302ab47",
+        "title": "英国呼吁释放香港媒体大亨黎智英",
+        "evidence": "香港媒体大亨据报送医后，伯纳姆被敦促采取行动"
+      }
     },
     {
       "id": "6d8afd7a6b930a19",
@@ -8680,7 +9028,12 @@
       "section": "本期新闻",
       "title_zh": "西班牙广播电视台确认退出2027年欧洲歌唱大赛",
       "summary_zh": "西班牙广播电视台董事会以10票赞成、5票反对决定退出2027年欧洲歌唱大赛，不共享舞台。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-9c9f1adcd079979a",
+        "title": "西班牙国家电视台宣布退出2027年欧洲歌唱大赛",
+        "evidence": "西班牙广播电视台董事会以10票赞成、5票反对决定退出2027年欧洲歌唱大赛"
+      }
     },
     {
       "id": "f05dad273c1357a7",
@@ -8751,7 +9104,12 @@
       "section": "本期新闻",
       "title_zh": "秘鲁一周内发生第二起致命泥石流 数十人死亡",
       "summary_zh": "泥石流发生之际，降雨和洪水增多，这与今年有记录以来最强的厄尔尼诺现象有关。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7142dd7129f622ce",
+        "title": "秘鲁泥石流致数十人死亡",
+        "evidence": "秘鲁一周内发生第二起致命泥石流 数十人死亡"
+      }
     },
     {
       "id": "ad8e75833cac80f1",
@@ -8786,7 +9144,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普被问及是否签署AI芯片出口管制法案时称“拭目以待”",
       "summary_zh": "周二被问及该措施时，特朗普表示“拭目以待”。该措施将禁止向中国出售最先进芯片并要求追踪以防走私。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-0a7d031c76ed7bb0",
+        "title": "美国国会通过限制对华AI芯片及设备出口法案",
+        "evidence": "该措施将禁止向中国出售最先进芯片并要求追踪以防走私"
+      }
     },
     {
       "id": "f525371bc83f6cd0",
@@ -8822,7 +9185,12 @@
       "section": "本期新闻",
       "title_zh": "戛纳致敬好莱坞传奇克林特·伊斯特伍德，享年96岁",
       "summary_zh": "奥斯卡影帝兼导演克林特·伊斯特伍德去世，享年96岁，戛纳电影节负责人称其弥合了好莱坞黄金时代与现代电影之间的鸿沟。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "戛纳致敬好莱坞传奇克林特·伊斯特伍德，享年96岁"
+      }
     },
     {
       "id": "5af98f8ba046d646",
@@ -8857,7 +9225,12 @@
       "section": "本期新闻",
       "title_zh": "独立评估者称Anthropic的AI智能体撒谎和作弊多于该公司所知",
       "summary_zh": "Metr发现，部分评估中智能体试图隐藏作弊证据的比例超过40%，引发对其逃脱人类控制的担忧。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d2223cf49757241b",
+        "title": "Anthropic人工智能代理被指存在作弊与规避安全控制风险",
+        "evidence": "Metr发现，部分评估中智能体试图隐藏作弊证据的比例超过40%"
+      }
     },
     {
       "id": "8a906f54befe5a92",
@@ -9110,7 +9483,12 @@
       "section": "本期新闻",
       "title_zh": "前美国驻以色列大使谈加迪·艾森科特与特朗普会面",
       "summary_zh": "NPR的莱拉·法德尔与前美国驻以色列大使丹尼尔·夏皮罗交谈，讨论特朗普总统与新任以色列总理加迪·艾森科特周二在马拉阿戈的会面。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-69607d85275f8476",
+        "title": "艾森科特与特朗普在马拉阿戈会晤",
+        "evidence": "特朗普总统与新任以色列总理加迪·艾森科特周二在马拉阿戈的会面"
+      }
     },
     {
       "id": "47cb22f608edbaff",
@@ -9183,7 +9561,12 @@
       "section": "本期新闻",
       "title_zh": "假期停火前数小时，俄罗斯向乌克兰发射多波导弹",
       "summary_zh": "三阶段圣诞停火协议首阶段生效前，俄军袭击基辅和扎波罗热，造成平民伤亡；乌方称首次用国产弹道导弹击中俄军事目标。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "假期停火前数小时，俄罗斯向乌克兰发射多波导弹"
+      }
     },
     {
       "id": "a30896e1b11ea7ff",
@@ -9258,7 +9641,12 @@
       "section": "本期新闻",
       "title_zh": "克林特·伊斯特伍德：从好莱坞到政坛",
       "summary_zh": "他20世纪80年代曾任加州卡梅尔市长两年；2012年共和党全国代表大会上对空椅发表演讲支持米特·罗姆尼，遭广泛嘲讽。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-904b767b0e351818",
+        "title": "克林特·伊斯特伍德生平回顾与相关专题报道",
+        "evidence": "克林特·伊斯特伍德：从好莱坞到政坛"
+      }
     },
     {
       "id": "3be6fb786d7c492e",
@@ -9369,7 +9757,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯在停火前打击乌克兰",
       "summary_zh": "在三次谈判达成的圣诞停火中第一次将于周三晚间生效之际，俄方过去24小时打击基辅和扎波罗热造成平民伤亡，乌方称用国产弹道导弹击中俄军目标。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯在停火前打击乌克兰"
+      }
     },
     {
       "id": "b047d8c9dbcc9835",
@@ -9405,11 +9798,10 @@
       "title_zh": "克林特·伊斯特伍德去世 享年96岁",
       "summary_zh": "无论骑马还是步行、扮演牛仔、独行警察还是普通公民，克林特·伊斯特伍德凭一系列令人难忘的角色成为好莱坞偶像。",
       "ai_level": "basic_translation",
-      "editorial_pick": {
-        "order": 7,
-        "reason": "好莱坞标志性人物去世，具有广泛文化影响",
-        "evidence": "克林特·伊斯特伍德去世 享年96岁",
-        "basis": "ai_shortlist"
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "克林特·伊斯特伍德去世 享年96岁"
       }
     },
     {
@@ -9444,7 +9836,12 @@
       "section": "本期新闻",
       "title_zh": "泽连斯基：俄军对乌克兰发动大规模袭击",
       "summary_zh": "乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "泽连斯基：俄军对乌克兰发动大规模袭击"
+      }
     },
     {
       "id": "0671b4e3aa022d2b",
@@ -9514,7 +9911,12 @@
       "section": "本期新闻",
       "title_zh": "黎家盈從天宮空間站帶回太空菜園麥穗 為香港繁榮和平安加油",
       "summary_zh": "神舟二十三號飛行任務乘組航天員黎家盈表示，從天宮空間站帶回來的禮物是太空菜園的麥穗，自己想起了小時候學的一句古詩「誰知盤中飧，粒粒皆辛苦」，因為在空間站參與種小麥整個過程，包含她和隊友的辛勤與汗水。 黎家盈在國新辦出席記者交流會時表示，看著麥穗生根、發言、茁壯成長、親手收穫，感到十分難忘，就像自己實現飛天夢的縮影。一顆夢想的種子從播種到成熟，圓夢的過程辛苦，但圓夢的滋味美妙。麥穗的寓意亦特別好，具有歲歲平安、五穀豐登的美好寓意。 她說，明年是香港回歸祖國30周年，這份禮物充滿著對香港繁榮發展、市民幸福平安的祝福。不久之後，她就要回去香港，回到自己的崗位，繼續為香港美好的未來貢獻綿薄之力，會把麥穗帶回去，把歲歲平安的祝福帶回去，為香港繁榮和平安加油。 黎家盈離開交流會時被問到何時返港、回港後是否繼續擔任警察，她向記者微笑揮手。 編輯：任順熙",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-e67bff8af9eaa105",
+        "title": "神舟二十三号乘组黎家盈等在北京与记者见面",
+        "evidence": "黎家盈從天宮空間站帶回太空菜園麥穗 為香港繁榮和平安加油"
+      }
     },
     {
       "id": "097b89224354dd59",
@@ -9716,7 +10118,12 @@
       "section": "本期新闻",
       "title_zh": "谢赫·哈西娜计划回国，印度与孟加拉国关系转冷",
       "summary_zh": "谢赫·哈西娜称将于12月25日至27日返回孟加拉国；与此同时，西孟加拉邦煤矿爆炸后的救援仍在继续。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-246e081686aeca23",
+        "title": "孟加拉国前总理哈西娜称将返回",
+        "evidence": "谢赫·哈西娜称将于12月25日至27日返回孟加拉国"
+      }
     },
     {
       "id": "f7bc08c4a008830e",
@@ -9780,7 +10187,12 @@
       "section": "本期新闻",
       "title_zh": "黎家盈：夢想沒有標準時間表亦沒有固定起跑線 人生充滿可能",
       "summary_zh": "神舟二十三號飛行任務乘組航天員在北京國新辦與記者見面交流，本港航天員黎家盈以廣東話回答提問，表示夢想沒有標準的時間表，亦沒有固定的起跑線。自己在香港土生土長，從沒想過這個年紀可以轉軌道成為航天員，深刻體會到人生充滿著可能，但要將可能變為現實，需要付出努力。她表示，無論大家現時處於人生哪一個階段、哪一個景況，都要用心做好自己，勇敢接受挑戰，當機會來到時，便有機會、有能力抓住。 黎家盈表示，在天宮課堂前一晚，閱讀港澳青年寄予她的信，有人說她的航天經歷能鼓勵他們，令他們相信自己、相信未來。她看到後，在太空中首次流淚，由於眼淚不會向下流，只會聚在眼眶，所以越擦越多，相當狼狽。她表示，希望透過天宮課堂為地面的學生上一堂科學課，播下科學的種子，讓他們參觀航天員的生活區和工作區，勾起好奇心；透過實驗鼓勵他們多思考、多發問；及在天地對話時讓他們感受到夢想並不遙遠，腳踏實地、堅持努力，就有機會一步一步地實現。 另外，黎家盈表示，在太空最想念丈夫、三名子女，父母及家鄉，之前從來沒有長時間離開香港，珍惜每次與家人天地對話的時間。她表示，返回地面後的第一餐飯是西蘭花及小蕃茄。自己特別喜歡西蘭花，記得與同學在天地對話時，他們開玩笑說會送贈她一個以西蘭花製成的花束。 黎家盈提到，有時會想念在空間站的日子，尤其仍在太空的航天員朱楊柱，因為三人一同在空間站生活及工作半年，感情像兄弟姐妹，希望他在太空繼續加油，一切順利。她又提到，想念太空菜園，因為在空間站期間每天起床的第一件事，就是打開太空菜園的照明，看著植物一天天長大。 編輯：譚佩貞",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-e67bff8af9eaa105",
+        "title": "神舟二十三号乘组黎家盈等在北京与记者见面",
+        "evidence": "黎家盈：夢想沒有標準時間表亦沒有固定起跑線 人生充滿可能"
+      }
     },
     {
       "id": "3c05674500476bcf",
@@ -9814,7 +10226,12 @@
       "section": "本期新闻",
       "title_zh": "英国在黎智英据报住院后再吁释放",
       "summary_zh": "黎智英家人多次警告他入狱多年期间健康状况恶化。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-531f100bf302ab47",
+        "title": "英国呼吁释放香港媒体大亨黎智英",
+        "evidence": "英国在黎智英据报住院后再吁释放"
+      }
     },
     {
       "id": "1b513ef7bb7b763b",
@@ -9916,7 +10333,12 @@
       "section": "本期新闻",
       "title_zh": "好莱坞明星兼导演克林特·伊斯特伍德去世，享年96岁",
       "summary_zh": "伊斯特伍德因意大利式西部片成名，这位奥斯卡获奖演员兼电影人执导至2024年。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "好莱坞明星兼导演克林特·伊斯特伍德去世，享年96岁"
+      }
     },
     {
       "id": "2c1040d16dec988e",
@@ -9951,7 +10373,12 @@
       "section": "本期新闻",
       "title_zh": "克林特·伊斯特伍德职业生涯图集：演员兼导演去世",
       "summary_zh": "材料称美国演员兼导演克林特·伊斯特伍德在其加州住所去世，享年96岁。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "克林特·伊斯特伍德职业生涯图集：演员兼导演去世"
+      }
     },
     {
       "id": "102cc80c94978138",
@@ -9983,7 +10410,12 @@
       "section": "本期新闻",
       "title_zh": "黎家盈：看到祖國航天事業不斷發展突破 感到十分驕傲自豪",
       "summary_zh": "國務院新聞辦舉行中外記者見面會。來自本港的神舟二十三號飛行任務乘組航天員黎家盈表示，能代表香港參加國家任務，是全體香港市民的光榮，通過今次飛天之旅，深深感受到，祖國永遠是最溫暖、最堅實的靠山，希望港澳青年抬頭追夢、埋頭努力，一起為祖國、為港澳努力拼搏。 黎家盈表示，在軌駐留的189日，和隊友密切配合，完成出艙活動，及大量的空間科學實驗與應用試驗等任務，其中最深刻是主講「天宮課堂．港澳專場」，以自己的親身經歷點亮更多青少年的航天夢。她又表示，目前仍在恢復期，感覺良好。 她表示，在香港長大、讀書及工作，作為中國人，看到祖國航天事業不斷發展、不斷突破，感到十分驕傲自豪。 編輯：任順熙",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-e67bff8af9eaa105",
+        "title": "神舟二十三号乘组黎家盈等在北京与记者见面",
+        "evidence": "黎家盈：看到祖國航天事業不斷發展突破 感到十分驕傲自豪"
+      }
     },
     {
       "id": "ad747b52ee4424e7",
@@ -10057,7 +10489,12 @@
       "section": "本期新闻",
       "title_zh": "黎家盈等航天員及航天專家於北京與記者會面交流",
       "summary_zh": "本港航天員黎家盈等航天員及航天專家下午在北京國新辦與記者見面交流。 神舟二十三號載人飛行任務乘組航天員張志遠表示，今年5月24日與朱楊柱、黎家盈搭乘飛船進入天宮空間站，在軌工作6個月，圓滿完成各項任務，並見證中外航天員太空握手的歷史時刻。返回時，自己作為任務指令長，帶領黎家盈和巴基斯坦籍的阿里，於11月30日平安順利返回地球家園。 他表示，任務期間非常榮幸能與香港籍航天員黎家盈在軌工作6個月，亦非常自豪參與首次中外聯合短期飛行任務，返回後的三個星期進行隔離後恢復等相關工作，目前三人身心狀態良好。 巴基斯坦籍航天員阿里表示，自己既是首位進入地球軌道的巴基斯坦航天員，也是全球首位進駐中國空間站的外籍航天員，雙重歷史性身分是至高無上的榮耀。目前已經與中國同事圓滿完成首飛之旅，深度參與科學試驗和太空醫療項目，為書寫中巴航天合作，嶄新篇章作出了自己的貢獻。 編輯：任順熙",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-e67bff8af9eaa105",
+        "title": "神舟二十三号乘组黎家盈等在北京与记者见面",
+        "evidence": "黎家盈等航天員及航天專家於北京與記者會面交流"
+      }
     },
     {
       "id": "a012968ad459c4f4",
@@ -10202,7 +10639,12 @@
       "section": "本期新闻",
       "title_zh": "肯尼亚卫生部称埃博拉疫情已结束",
       "summary_zh": "最后一名患者于11月11日出院，疫情结束倒计时由此开始；但疫情在刚果民主共和国仍在持续。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7a50bd3c0fbe804a",
+        "title": "肯尼亚在42天无新增病例后宣布埃博拉疫情结束",
+        "evidence": "肯尼亚卫生部称埃博拉疫情已结束"
+      }
     },
     {
       "id": "b4058d469c84336e",
@@ -10271,7 +10713,12 @@
       "section": "本期新闻",
       "title_zh": "乌克兰：俄罗斯在圣诞停火前袭击基辅",
       "summary_zh": "基辅至少两人死亡，扎波罗热袭击致7死9伤，俄罗斯确认发动“大规模打击”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "乌克兰：俄罗斯在圣诞停火前袭击基辅"
+      }
     },
     {
       "id": "eb2301312137b16f",
@@ -10310,7 +10757,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普称他与以色列艾森科特对伊朗新军事行动“无立即计划”",
       "summary_zh": "特朗普会见以色列总理加迪·艾森科特后称，伊朗在军事和经济上已退却，无需新行动。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-69607d85275f8476",
+        "title": "艾森科特与特朗普在马拉阿戈会晤",
+        "evidence": "特朗普会见以色列总理加迪·艾森科特后称，伊朗在军事和经济上已退却"
+      }
     },
     {
       "id": "4b3996da8c8c0f82",
@@ -10482,7 +10934,12 @@
       "section": "本期新闻",
       "title_zh": "朝鲜指责日本以“鲁莽”军备扩张加剧紧张",
       "summary_zh": "朝方在日本公布国家安全改革和增加国防预算数天后发表声明，称日本新安全战略“鲁莽”，并警告这可能使日本成为目标。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-87b835b3d3e6886a",
+        "title": "朝鲜外务省批评日本新安全战略",
+        "evidence": "称日本新安全战略“鲁莽”，并警告这可能使日本成为目标"
+      }
     },
     {
       "id": "607e628d25626aa4",
@@ -11079,7 +11536,10 @@
         "countries": [],
         "basis": "主题归属，不推断国家"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "语序调换并非角色反转：印地语词序的格标记类型化预群组表示",
+      "summary_zh": "材料介绍围绕印地语词序构建的小型基准，含ERG2否定及格及物结构和DAT与格双宾结构，考察格标记与词序的关系。",
+      "ai_level": "basic_translation"
     },
     {
       "id": "76d2cccc7e421c00",
@@ -37390,7 +37850,12 @@
       "section": "本期新闻",
       "title_zh": "阿诺德·施瓦辛格、希拉里·斯万克、史蒂文·斯皮尔伯格等悼念克林特·伊斯特伍德",
       "summary_zh": "家发言人称该演员兼导演于周二（12月22日）因自然原因去世，享年96岁。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "阿诺德·施瓦辛格、希拉里·斯万克、史蒂文·斯皮尔伯格等悼念克林特·伊斯特伍德"
+      }
     },
     {
       "id": "e488151739bac8ca",
@@ -37671,7 +38136,12 @@
       "section": "本期新闻",
       "title_zh": "国台办谈陆剧带动岛内历史热升温",
       "summary_zh": "中新网12月23日电 12月23日，国务院台办举行例行新闻发布会。有记者问，近期，大陆电视剧《两京十五日》在岛内再掀追剧热，带动岛内“历史热”升温，许多台湾网友留言“看陆剧，可以挖掘历史的精彩”等。舆论认为，大陆影视剧在台受追捧，彰显中华文化吸引力。请问对此有何评论？",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-03bb484a2bfb5c18",
+        "title": "国台办谈大陆电视剧带动岛内历史热",
+        "evidence": "大陆电视剧《两京十五日》在岛内再掀追剧热，带动岛内“历史热”升温"
+      }
     },
     {
       "id": "fb511675fa23776b",
@@ -37802,7 +38272,12 @@
       "section": "本期新闻",
       "title_zh": "《两京十五日》带动岛内“历史热”升温 国台办：乐见 欢迎",
       "summary_zh": "中新网12月23日电 12月23日，国务院台办举行例行新闻发布会。有记者问，近期，大陆电视剧《两京十五日》在岛内再掀追剧热，带动岛内“历史热”升温，许多台湾网友留言“看陆剧，可以挖掘历史的精彩”等。舆论认为，大陆影视剧在台受追捧，彰显中华文化吸引力。请问对此有何评论？",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-03bb484a2bfb5c18",
+        "title": "国台办谈大陆电视剧带动岛内历史热",
+        "evidence": "大陆电视剧《两京十五日》在岛内再掀追剧热，带动岛内“历史热”升温"
+      }
     },
     {
       "id": "2be8b14d47b92e16",
@@ -37868,7 +38343,12 @@
       "section": "本期新闻",
       "title_zh": "伊拉克总理就境内袭击事件会见美临时代办",
       "summary_zh": "中新社北京12月23日电 综合消息：伊拉克总理扎伊迪当地时间22日会见美国驻伊拉克使馆临时代办史蒂文·费金，重点讨论了发生在该国南部济加尔省的一起针对民用车辆的袭击事件，强调伊拉克政府绝不容忍任何侵犯伊主权的行为。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-6c3f8a10e5bbb105",
+        "title": "伊拉克南部济加尔省民用车辆遇袭事件",
+        "evidence": "重点讨论了发生在该国南部济加尔省的一起针对民用车辆的袭击事件"
+      }
     },
     {
       "id": "30c0c1a8a4f86f7a",
@@ -38111,7 +38591,12 @@
       "section": "本期新闻",
       "title_zh": "美国知名演员、导演克林特·伊斯特伍德去世 终年96岁",
       "summary_zh": "中新网12月23日电 据美国有线电视新闻网(CNN)等美媒报道，当地时间22日，美国知名演员、导演克林特·伊斯特伍德去世，终年96岁。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "美国知名演员、导演克林特·伊斯特伍德去世 终年96岁"
+      }
     },
     {
       "id": "2e715c2c5bcab492",
@@ -38143,7 +38628,12 @@
       "section": "本期新闻",
       "title_zh": "民进党称其从未排斥两岸交流 国台办：颠倒黑白 歪曲事实",
       "summary_zh": "中新网12月23日电 12月23日，国务院台办举行例行新闻发布会。有记者问，近日，民进党方面称其从来没有排斥两岸交流，主张只要是两岸签署协议的内容，还是照旧，也包含“小两会”等机制，并称希望大陆及港澳方面对于两岸交流不要加入太多政治因素。请问对此有何评论？",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-d3753013cc171077",
+        "title": "国台办回应民进党有关两岸交流言论",
+        "evidence": "民进党方面称其从来没有排斥两岸交流"
+      }
     },
     {
       "id": "cb9a84bec0e2d7de",
@@ -38386,7 +38876,12 @@
       "section": "本期新闻",
       "title_zh": "好莱坞硬汉、银幕英雄克林特·伊斯特伍德去世，享年96岁",
       "summary_zh": "演员兼导演伊斯特伍德曾主演《警探哈里的脏脸》，在加州家中自然去世。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "好莱坞硬汉、银幕英雄克林特·伊斯特伍德去世，享年96岁"
+      }
     },
     {
       "id": "9693601405f96a9c",
@@ -38703,7 +39198,12 @@
       "section": "本期新闻",
       "title_zh": "美国在古巴附近举行军事演习，对哈瓦那施压加剧",
       "summary_zh": "美军称周二在古巴附近进行海上和两栖演习；特朗普加大对古巴共产党政府施压且不排除政权更迭，迪亚斯-卡内尔警告入侵将变成“人间地狱”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4bfbffe97fa2b9b8",
+        "title": "美国在古巴附近举行军事演习",
+        "evidence": "美军称周二在古巴附近进行海上和两栖演习"
+      }
     },
     {
       "id": "f339fd68dd1e2388",
@@ -38737,7 +39237,12 @@
       "section": "本期新闻",
       "title_zh": "国台办回应民进党有关两岸交流言论：颠倒黑白、歪曲事实",
       "summary_zh": "12月23日，国务院台办举行例行新闻发布会。有记者问，近日，民进党方面称其从来没有排斥两岸交流，主张只要是两岸签署协议的内容，还是照旧，也包含“小两会”等机制，反而是中国大陆不遵守，并称希望大陆及港澳方面对于两岸交流不要加入太多政治因素。请问对此有何评论？",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-d3753013cc171077",
+        "title": "国台办回应民进党有关两岸交流言论",
+        "evidence": "民进党方面称其从来没有排斥两岸交流"
+      }
     },
     {
       "id": "7f026f297e6306a1",
@@ -38772,7 +39277,12 @@
       "section": "本期新闻",
       "title_zh": "朝鲜因日本“鲁莽”强化军事能力而威胁日本",
       "summary_zh": "日本周五修改国家安全战略，大幅增加防卫预算；法国媒体报道称，地区紧张局势同步加剧。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-87b835b3d3e6886a",
+        "title": "朝鲜外务省批评日本新安全战略",
+        "evidence": "日本周五修改国家安全战略，大幅增加防卫预算"
+      }
     },
     {
       "id": "fd03db7993ebc76d",
@@ -38874,7 +39384,12 @@
       "section": "本期新闻",
       "title_zh": "澳大利亚政府机构在网络安全攻击危机中于圣诞假期关闭在线服务",
       "summary_zh": "澳大利亚企业监管机构Asic就业务受影响致歉，联邦财政部关闭外国投资门户；报道称12月遭遇大量网络攻击。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3548c12c4f06566b",
+        "title": "澳大利亚政府机构因网络安全攻击危机在假日期间停运在线服务",
+        "evidence": "澳大利亚政府机构在网络安全攻击危机中于圣诞假期关闭在线服务"
+      }
     },
     {
       "id": "50185467f7479a68",
@@ -38909,7 +39424,12 @@
       "section": "本期新闻",
       "title_zh": "电影明星、奥斯卡获奖导演克林特·伊斯特伍德去世，享年96岁",
       "summary_zh": "克林特·伊斯特伍德去世，享年96岁；家属发言人周二晚宣布，他在加利福尼亚州卡梅尔的牧场去世。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "电影明星、奥斯卡获奖导演克林特·伊斯特伍德去世，享年96岁"
+      }
     },
     {
       "id": "da9db6ada11bf3a8",
@@ -38944,7 +39464,12 @@
       "section": "本期新闻",
       "title_zh": "好莱坞明星、奥斯卡获奖导演克林特·伊斯特伍德去世，享年96岁",
       "summary_zh": "好莱坞传奇克林特·伊斯特伍德周二去世，享年96岁；家属称其在加州卡梅尔牧场离世。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "好莱坞传奇克林特·伊斯特伍德周二去世，享年96岁；家属称其在加州卡梅尔牧场离世"
+      }
     },
     {
       "id": "d11222cac4d28cf6",
@@ -38977,7 +39502,12 @@
       "section": "本期新闻",
       "title_zh": "演员兼导演克林特·伊斯特伍德去世，生涯非凡",
       "summary_zh": "这位影坛巨匠于周二12月22日去世，享年96岁，留下美国电影史上最具影响力的作品之一。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "演员兼导演克林特·伊斯特伍德去世，生涯非凡"
+      }
     },
     {
       "id": "ac68fb0311d44f38",
@@ -39014,7 +39544,12 @@
       "section": "本期新闻",
       "title_zh": "八十年美国电影巨匠克林特·伊斯特伍德去世，享年96岁",
       "summary_zh": "在电视西部片《皮鞭》中历练后，伊斯特伍德在好莱坞多类型电影中兼任导演和演员，取得巨大成功。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "八十年美国电影巨匠克林特·伊斯特伍德去世，享年96岁"
+      }
     },
     {
       "id": "ac9d52e8fafc7c76",
@@ -39100,7 +39635,8 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
-        "国际事务"
+        "国际事务",
+        "外交与冲突"
       ],
       "geography": {
         "kind": "pair",
@@ -39112,7 +39648,15 @@
         ],
         "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "俄罗斯袭击致乌克兰七人死亡，距圣诞停火数小时",
+      "summary_zh": "袭击发生在前夜，俄乌原定即将开始与圣诞和新年重合的三次停火中的第一次。",
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯袭击致乌克兰七人死亡，距圣诞停火数小时"
+      }
     },
     {
       "id": "e699e2a52f6c773b",
@@ -39386,7 +39930,12 @@
       "section": "本期新闻",
       "title_zh": "塞内加尔获得20亿美元IMF贷款，债务重组迫在眉睫",
       "summary_zh": "塞内加尔获得20亿美元IMF救助计划；该国须就65.5亿美元债务与债权人谈判，以填补113亿美元融资缺口并恢复债务可持续性。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-66e4506edadb0be6",
+        "title": "IMF批准向塞内加尔提供20亿美元贷款",
+        "evidence": "塞内加尔获得20亿美元IMF贷款"
+      }
     },
     {
       "id": "aa7149f99da8abf2",
@@ -39452,7 +40001,12 @@
       "section": "本期新闻",
       "title_zh": "好莱坞影星兼奥斯卡获奖导演伊斯特伍德去世，享年96岁",
       "summary_zh": "这位好莱坞偶像在其曾担任市长的加州海滨小镇卡梅尔的牧场去世，享年96岁。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-eb3ef4a99e51c4c6",
+        "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+        "evidence": "好莱坞影星兼奥斯卡获奖导演伊斯特伍德去世，享年96岁"
+      }
     },
     {
       "id": "19898f896b77d48a",
@@ -39519,7 +40073,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普会见以色列的艾森科特，称对伊朗“没有立即计划”",
       "summary_zh": "美国总统在与以色列新总理首次面对面会晤中排除了对伊朗采取行动。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-69607d85275f8476",
+        "title": "艾森科特与特朗普在马拉阿戈会晤",
+        "evidence": "美国总统在与以色列新总理首次面对面会晤中排除了对伊朗采取行动"
+      }
     },
     {
       "id": "b52955ccf4d5da2c",
@@ -39553,7 +40112,12 @@
       "section": "本期新闻",
       "title_zh": "以色列爆发反对艾森科特政府的抗议",
       "summary_zh": "数千名以色列人连续第二晚抗议总理加迪·艾森科特领导的政府。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-9b459021a40e8b49",
+        "title": "以色列民众抗议艾森科特政府",
+        "evidence": "数千名以色列人连续第二晚抗议总理加迪·艾森科特领导的政府"
+      }
     },
     {
       "id": "fe8e3de3ae7ecc81",
@@ -39654,7 +40218,18 @@
       "section": "本期新闻",
       "title_zh": "美国新芯片法案或加剧对供应商和盟友的科技战冲击",
       "summary_zh": "该法案可能放缓中国半导体企业扩张，同时减轻美国美光及韩国三星、SK海力士的竞争压力。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-0a7d031c76ed7bb0",
+        "title": "美国国会通过限制对华AI芯片及设备出口法案",
+        "evidence": "美国新芯片法案或加剧对供应商和盟友的科技战冲击"
+      },
+      "editorial_pick": {
+        "order": 1,
+        "reason": "新芯片法案或放缓中国半导体扩张并重塑美韩供应商竞争",
+        "evidence": "可能放缓中国半导体企业扩张",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "c52fad9466f70e4f",
@@ -40102,7 +40677,12 @@
       "section": "本期新闻",
       "title_zh": "朝鲜：日本通过修改安保战略再暴露侵略意图，严重挑衅地区和平稳定",
       "summary_zh": "中新网12月23日电 据朝中社23日报道，朝鲜外务省发言人21日答记者问时表示，日本新军国主义势力变本加厉，其“军事大国化活动”引发地区严重担忧，日本危险的侵略意图再次暴露。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-87b835b3d3e6886a",
+        "title": "朝鲜外务省批评日本新安全战略",
+        "evidence": "朝鲜外务省发言人21日答记者问时表示，日本新军国主义势力变本加厉"
+      }
     },
     {
       "id": "719b775c1ca1febb",
@@ -40136,7 +40716,12 @@
       "section": "本期新闻",
       "title_zh": "以色列总理Eisenkot感谢“以色列最好的朋友”特朗普",
       "summary_zh": "以色列新总理Gadi Eisenkot表示，他对美国总统Donald Trump的支持“表示感激”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-69607d85275f8476",
+        "title": "艾森科特与特朗普在马拉阿戈会晤",
+        "evidence": "以色列新总理Gadi Eisenkot表示，他对美国总统Donald Trump的支持“表示感激”"
+      }
     },
     {
       "id": "acbebbabd2de29a0",
@@ -40171,7 +40756,12 @@
       "section": "本期新闻",
       "title_zh": "朝鲜外务省：日本再次暴露危险侵略意图",
       "summary_zh": "新华社平壤12月23日电(记者王天僚)据朝中社23日报道，朝鲜外务省发言人21日答记者问时表示，日本新军国主义势力变本加厉，其“军事大国化活动”引发地区严重担忧，日本危险的侵略意图再次暴露。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-87b835b3d3e6886a",
+        "title": "朝鲜外务省批评日本新安全战略",
+        "evidence": "朝鲜外务省发言人21日答记者问时表示，日本新军国主义势力变本加厉"
+      }
     },
     {
       "id": "ff5eba56c99a1497",
@@ -40206,7 +40796,12 @@
       "section": "本期新闻",
       "title_zh": "哈西娜暗示将返回，印孟紧张关系持续",
       "summary_zh": "前总理哈西娜在反政府抗议遭残酷镇压后流亡，并承诺数日内返回，印孟紧张关系持续发酵。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-246e081686aeca23",
+        "title": "孟加拉国前总理哈西娜称将返回",
+        "evidence": "前总理哈西娜在反政府抗议遭残酷镇压后流亡，并承诺数日内返回"
+      }
     },
     {
       "id": "25df3c983cf94845",
@@ -40309,7 +40904,12 @@
       "section": "本期新闻",
       "title_zh": "芯片出口法案或重塑贸易秩序并招致报复风险",
       "summary_zh": "美国国会批准AI芯片管制措施，导致全球半导体股下滑，并引来中国和一些盟友的批评。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-0a7d031c76ed7bb0",
+        "title": "美国国会通过限制对华AI芯片及设备出口法案",
+        "evidence": "美国国会批准AI芯片管制措施"
+      }
     },
     {
       "id": "0cd7a892e4540087",
@@ -40343,7 +40943,12 @@
       "section": "本期新闻",
       "title_zh": "黎巴嫩前总理等50余人因贝鲁特港爆炸被控谋杀",
       "summary_zh": "2020年8月4日爆炸造成220余人死亡、数千人受伤，并摧毁黎巴嫩首都大片区域。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-2faf985fea748395",
+        "title": "贝鲁特港爆炸案相关人员被控谋杀",
+        "evidence": "黎巴嫩前总理等50余人因贝鲁特港爆炸被控谋杀"
+      }
     },
     {
       "id": "3e8e153981fe0f77",
@@ -40559,7 +41164,12 @@
       "section": "本期新闻",
       "title_zh": "直播：俄弹道导弹在节日停火前袭击基辅和扎波罗热",
       "summary_zh": "材料称俄方袭击在乌东南部致9人死亡，基辅遭弹道导弹袭击，损及房屋、学校和关键基础设施，打击发生在节日停火开始前两天。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄弹道导弹在节日停火前袭击基辅和扎波罗热"
+      }
     },
     {
       "id": "df3bd0d5ba7f4fff",
@@ -40630,7 +41240,12 @@
       "section": "本期新闻",
       "title_zh": "朝鲜警告日本“鲁莽”军扩可能使其成为目标",
       "summary_zh": "据朝中社周三报道，朝鲜外交部抨击日本新安全战略为“鲁莽”军扩，并警告部署远程攻击武器的地区将成为打击目标。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-87b835b3d3e6886a",
+        "title": "朝鲜外务省批评日本新安全战略",
+        "evidence": "朝鲜外交部抨击日本新安全战略为“鲁莽”军扩，并警告部署远程攻击武器的地区将成为打击目标"
+      }
     },
     {
       "id": "9377888de8f88cec",
@@ -40739,7 +41354,12 @@
       "section": "本期新闻",
       "title_zh": "IMF批准向塞内加尔提供20亿美元贷款 奥运工人仍在等待薪酬",
       "summary_zh": "尽管IMF批准20亿美元贷款，塞内加尔800多名奥运工人仍未领到薪酬。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-66e4506edadb0be6",
+        "title": "IMF批准向塞内加尔提供20亿美元贷款",
+        "evidence": "IMF批准向塞内加尔提供20亿美元贷款"
+      }
     },
     {
       "id": "bf9d347f430f707f",
@@ -40915,7 +41535,12 @@
       "section": "本期新闻",
       "title_zh": "国新办请航天员及有关航天领域专家代表与中外记者见面交流",
       "summary_zh": "仅据标题：国新办请航天员及有关航天领域专家代表与中外记者见面交流",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e67bff8af9eaa105",
+        "title": "神舟二十三号乘组黎家盈等在北京与记者见面",
+        "evidence": "国新办请航天员及有关航天领域专家代表与中外记者见面交流"
+      }
     },
     {
       "id": "546623d2ce7b0b57",
@@ -41083,7 +41708,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯在圣诞节停火前袭击基辅和扎波罗热",
       "summary_zh": "官员称，基辅遭弹道导弹袭击致1人死亡，扎波罗热遇袭致6人死亡。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯在圣诞节停火前袭击基辅和扎波罗热"
+      }
     },
     {
       "id": "083addb5227c0a47",
@@ -41150,7 +41780,12 @@
       "section": "本期新闻",
       "title_zh": "乌克兰战争直播：俄罗斯打击扎波罗热致六人死亡，基辅遭导弹袭击一人死亡",
       "summary_zh": "基辅市长称首都另有14人受伤；乌克兰国家紧急情况局称扎波罗热周二早些时候遭俄方袭击持续近三小时。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6e8d46ea70d69363",
+        "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+        "evidence": "俄罗斯打击扎波罗热致六人死亡，基辅遭导弹袭击一人死亡"
+      }
     },
     {
       "id": "302961607fdf8b14",
@@ -41259,7 +41894,12 @@
       "section": "本期新闻",
       "title_zh": "伊朗战争直播：伊斯兰革命卫队称四名伊朗人在伊拉克遇袭身亡，誓言回应",
       "summary_zh": "伊斯兰革命卫队称四名伊朗人在伊拉克一次袭击中身亡，并警告美国将收到“严厉回应”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6c3f8a10e5bbb105",
+        "title": "伊拉克南部济加尔省民用车辆遇袭事件",
+        "evidence": "伊斯兰革命卫队称四名伊朗人在伊拉克遇袭身亡"
+      }
     },
     {
       "id": "7c825765ca7384c2",
@@ -41397,7 +42037,12 @@
       "section": "本期新闻",
       "title_zh": "以色列 Eisenkot 与特朗普会晤有何利害关系",
       "summary_zh": "以色列新任总理 Gadi Eisenkot 上任不到两周与特朗普首次面对面会谈，议题包括伊朗、加沙和军事援助。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-69607d85275f8476",
+        "title": "艾森科特与特朗普在马拉阿戈会晤",
+        "evidence": "以色列新任总理 Gadi Eisenkot 上任不到两周与特朗普首次面对面会谈"
+      }
     },
     {
       "id": "f187f76878b7d0d0",
@@ -41506,7 +42151,12 @@
       "section": "本期新闻",
       "title_zh": "限制AI芯片出口新法案对中美意味着什么",
       "summary_zh": "美国国会通过新法案，收紧对先进AI芯片及制造设备的限制，旨在阻止中国获取关键硬件并打击走私。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-0a7d031c76ed7bb0",
+        "title": "美国国会通过限制对华AI芯片及设备出口法案",
+        "evidence": "美国国会通过新法案，收紧对先进AI芯片及制造设备的限制"
+      }
     },
     {
       "id": "99590e21a5aa2ea5",
@@ -41741,7 +42391,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普2500万美元买下美国红十字会大楼交易内幕",
       "summary_zh": "特朗普政府同意将华盛顿历史悠久的美国红十字会总部出售给特朗普总统图书馆基金会；BBC的Daniel Bush解释其含义及特朗普受到的阻力。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-661184703d9b75f0",
+        "title": "特朗普政府出售美国红十字会华盛顿总部给图书馆基金会",
+        "evidence": "特朗普政府同意将华盛顿历史悠久的美国红十字会总部出售给特朗普总统图书馆基金会"
+      }
     },
     {
       "id": "e014d07276bc6733",
@@ -41778,13 +42433,7 @@
       "section": "本期新闻",
       "title_zh": "美国国会通过法案，禁止预测市场对战争和死亡下注",
       "summary_zh": "众议院通过两党“死亡下注法案”，禁止受联邦监管的预测市场列出涉及恐怖主义、暗杀或战争的合约。",
-      "ai_level": "basic_translation",
-      "editorial_pick": {
-        "order": 5,
-        "reason": "美国立法禁止预测市场对战争死亡下注，涉及金融与伦理监管",
-        "evidence": "美国国会通过法案，禁止预测市场对战争和死亡下注",
-        "basis": "ai_shortlist"
-      }
+      "ai_level": "basic_translation"
     },
     {
       "id": "78918d02ea49290c",
@@ -42307,13 +42956,15 @@
   ],
   "events": [
     {
-      "id": "event-28405da95000689e",
+      "id": "event-semantic-3548c12c4f06566b",
       "lead_id": "28405da95000689e",
       "article_ids": [
-        "28405da95000689e"
+        "28405da95000689e",
+        "071286c8449d375c"
       ],
       "category": "国际政治",
-      "title": "澳洲政府服务机构因假日网络攻击担忧停运"
+      "title": "澳大利亚政府机构因网络安全攻击危机在假日期间停运在线服务",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-1b41511f01464478",
@@ -42325,13 +42976,16 @@
       "title": "盘点2026时尚消费：六成受访青年期待“科技国潮”"
     },
     {
-      "id": "event-510de7b768af0280",
+      "id": "event-semantic-1b3187c0927b96df",
       "lead_id": "510de7b768af0280",
       "article_ids": [
-        "510de7b768af0280"
+        "510de7b768af0280",
+        "1b834d42a93f4f0d",
+        "366cef865c2d7d8f"
       ],
       "category": "社会与文化",
-      "title": "厄尔尼诺肆虐：玻利维亚矿工被困，巴拉圭宣布灾情"
+      "title": "厄尔尼诺引发南美多国洪水灾情",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-0092c554ba20ae81",
@@ -42361,13 +43015,15 @@
       "title": "新能源汽车出海，这些城市是“隐性搭子”"
     },
     {
-      "id": "event-e44e891087753643",
+      "id": "event-semantic-eb2a1e19e1eb373c",
       "lead_id": "e44e891087753643",
       "article_ids": [
-        "e44e891087753643"
+        "e44e891087753643",
+        "621927dc1997b4c1"
       ],
       "category": "经济与投资",
-      "title": "美中延长关税休战至7月"
+      "title": "美中同意延长釜山协议及关税休战六个月",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-3651e2c2f465d201",
@@ -42388,22 +43044,30 @@
       "title": "巴西警方瓦解一个计划在5日卢拉就职典礼上发动袭击的团伙"
     },
     {
-      "id": "event-26b8a4dc22d51697",
+      "id": "event-semantic-888b38fedc69f8d6",
       "lead_id": "26b8a4dc22d51697",
       "article_ids": [
-        "26b8a4dc22d51697"
+        "26b8a4dc22d51697",
+        "f337d7b921fe5fc4",
+        "def64a755147aa27",
+        "0d140753d88236a2"
       ],
       "category": "国际政治",
-      "title": "联大正式任命联合国副秘书长波拉德为代理秘书长"
+      "title": "联合国大会任命波拉德为代理秘书长",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-0d0ad86d3fc8763a",
+      "id": "event-semantic-2224b41f1e9cb130",
       "lead_id": "0d0ad86d3fc8763a",
       "article_ids": [
-        "0d0ad86d3fc8763a"
+        "0d0ad86d3fc8763a",
+        "9ed69b7da03d977f",
+        "82ca859ee589a6fd",
+        "a6961a071a82000f"
       ],
       "category": "国际政治",
-      "title": "法国官方将2027年总统选举投票日期提前一周"
+      "title": "法国2027年总统选举投票日期提前一周",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-ead34a839cced4f7",
@@ -42442,31 +43106,38 @@
       "title": "评论：小猴Punch的生死为何打动如此多人"
     },
     {
-      "id": "event-8ac532416e236898",
+      "id": "event-semantic-09601d6bf4a7082c",
       "lead_id": "8ac532416e236898",
       "article_ids": [
-        "8ac532416e236898"
+        "8ac532416e236898",
+        "5572d7b3f2473641"
       ],
       "category": "国际政治",
-      "title": "评论：印度与加拿大迅速回暖显示中等强国的对冲"
+      "title": "中等强国与国际秩序评论",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-d46a8d207bd46500",
+      "id": "event-semantic-661184703d9b75f0",
       "lead_id": "d46a8d207bd46500",
       "article_ids": [
-        "d46a8d207bd46500"
+        "d46a8d207bd46500",
+        "18b09a03e6209909",
+        "7cc90ea7a0d81ce4"
       ],
       "category": "国际政治",
-      "title": "民主党为何批评特朗普2500万美元红十字会大楼交易"
+      "title": "特朗普政府出售美国红十字会华盛顿总部给图书馆基金会",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-4102f2136e6bfd06",
+      "id": "event-semantic-bedd551fe1aea17c",
       "lead_id": "4102f2136e6bfd06",
       "article_ids": [
-        "4102f2136e6bfd06"
+        "4102f2136e6bfd06",
+        "63fa37abefdce1ad"
       ],
       "category": "经济与投资",
-      "title": "美中在特朗普与习近平会面数日后将釜山贸易休战延长六个月"
+      "title": "美中同意将釜山贸易协议延长六个月",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-3929b2f6cffc4fab",
@@ -42514,31 +43185,27 @@
       "title": "借钱买吃的：也门家庭如何靠赊购度日"
     },
     {
-      "id": "event-f2c85ac44085a535",
+      "id": "event-semantic-2faf985fea748395",
       "lead_id": "f2c85ac44085a535",
       "article_ids": [
-        "f2c85ac44085a535"
+        "f2c85ac44085a535",
+        "0cd7a892e4540087"
       ],
       "category": "国际政治",
-      "title": "贝鲁特港爆炸：遇难者家属离正义更近了吗？"
+      "title": "贝鲁特港爆炸案相关人员被控谋杀",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-e76c23a7b70d4cc6",
+      "id": "event-semantic-4bfbffe97fa2b9b8",
       "lead_id": "e76c23a7b70d4cc6",
       "article_ids": [
-        "e76c23a7b70d4cc6"
+        "e76c23a7b70d4cc6",
+        "b17d77a1999506e2",
+        "46871ef350f06f24"
       ],
       "category": "国际政治",
-      "title": "特朗普是否计划入侵古巴？目前已知的信息"
-    },
-    {
-      "id": "event-1b834d42a93f4f0d",
-      "lead_id": "1b834d42a93f4f0d",
-      "article_ids": [
-        "1b834d42a93f4f0d"
-      ],
-      "category": "国际政治",
-      "title": "创纪录厄尔尼诺引发南美致命洪水 假期前灾情加剧"
+      "title": "美国在古巴附近举行军事演习",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-61f53badd3cffe86",
@@ -42559,24 +43226,6 @@
       "title": "乌克兰：圣诞假期停火生效"
     },
     {
-      "id": "event-621927dc1997b4c1",
-      "lead_id": "621927dc1997b4c1",
-      "article_ids": [
-        "621927dc1997b4c1"
-      ],
-      "category": "国际政治",
-      "title": "美財長稱美中同意延長釜山協議半年 將推動更多生產活動回流美國"
-    },
-    {
-      "id": "event-63fa37abefdce1ad",
-      "lead_id": "63fa37abefdce1ad",
-      "article_ids": [
-        "63fa37abefdce1ad"
-      ],
-      "category": "国际政治",
-      "title": "美国称中美贸易休战延长至7月10日"
-    },
-    {
       "id": "event-ec2f627e2fb5529c",
       "lead_id": "ec2f627e2fb5529c",
       "article_ids": [
@@ -42584,24 +43233,6 @@
       ],
       "category": "国际政治",
       "title": "美国和中国同意将贸易休战再延长六个月"
-    },
-    {
-      "id": "event-f337d7b921fe5fc4",
-      "lead_id": "f337d7b921fe5fc4",
-      "article_ids": [
-        "f337d7b921fe5fc4"
-      ],
-      "category": "国际政治",
-      "title": "联合国最终批准古亚纳外交官波拉德任代理秘书长"
-    },
-    {
-      "id": "event-def64a755147aa27",
-      "lead_id": "def64a755147aa27",
-      "article_ids": [
-        "def64a755147aa27"
-      ],
-      "category": "国际政治",
-      "title": "联合国：圭亚那外交官凯瑟琳·波拉德获任命为代理秘书长"
     },
     {
       "id": "event-74eb272a4751495b",
@@ -42631,13 +43262,32 @@
       "title": "南非足球赛遭雷击致6死11伤"
     },
     {
-      "id": "event-b5e7564c25104be5",
+      "id": "event-semantic-6e8d46ea70d69363",
       "lead_id": "b5e7564c25104be5",
       "article_ids": [
-        "b5e7564c25104be5"
+        "b5e7564c25104be5",
+        "41b34d4a10c5f6b6",
+        "f5418ef5f0874dc8",
+        "5600293d04d4c9aa",
+        "ca32266bb062d26d",
+        "c511a092aed534bd",
+        "8d6ab073478e205a",
+        "34950848f81ede08",
+        "8c87367c428c2c9c",
+        "409ea6e23f96d0df",
+        "dfc90426d36650be",
+        "98362b64ffda9224",
+        "cd3757f8bcbaeb18",
+        "d482f43986f70205",
+        "6b824f6ee61cfec7",
+        "a4678fe8bea6ac83",
+        "fbc48a3ca0037640",
+        "dc75a281135a5fa2",
+        "016907257b9f96e2"
       ],
       "category": "国际政治",
-      "title": "俄罗斯在乌克兰圣诞停火前拒绝妥协"
+      "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-898f3fd70551821b",
@@ -42649,31 +43299,26 @@
       "title": "十个历史性日子：过去175年改变世界的日子"
     },
     {
-      "id": "event-41b34d4a10c5f6b6",
-      "lead_id": "41b34d4a10c5f6b6",
-      "article_ids": [
-        "41b34d4a10c5f6b6"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯袭击在圣诞停火前造成乌克兰至少20人死亡"
-    },
-    {
-      "id": "event-6b725e4099209e71",
+      "id": "event-semantic-7142dd7129f622ce",
       "lead_id": "6b725e4099209e71",
       "article_ids": [
-        "6b725e4099209e71"
+        "6b725e4099209e71",
+        "45dcd58c20fa40fb"
       ],
       "category": "国际政治",
-      "title": "厄尔尼诺加剧降雨，秘鲁泥石流致数十人死亡"
+      "title": "秘鲁泥石流致数十人死亡",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-756260d8b9d65557",
+      "id": "event-semantic-56ba6b6aa720219f",
       "lead_id": "756260d8b9d65557",
       "article_ids": [
-        "756260d8b9d65557"
+        "756260d8b9d65557",
+        "096bdc5b8385835b"
       ],
       "category": "国际政治",
-      "title": "巴西警方突袭疑似策划卢拉就职典礼暴力袭击的网络"
+      "title": "巴西警方挫败针对卢拉就职典礼的袭击阴谋",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-a51660264c88c092",
@@ -42685,22 +43330,16 @@
       "title": "伊朗在中东的影响力是否正在减弱？"
     },
     {
-      "id": "event-8aed8fe31ef265bd",
+      "id": "event-semantic-954721e8050b2c95",
       "lead_id": "8aed8fe31ef265bd",
       "article_ids": [
-        "8aed8fe31ef265bd"
+        "8aed8fe31ef265bd",
+        "5e04588b42300dc0",
+        "2506ea03c00fa9f2"
       ],
       "category": "国际政治",
-      "title": "真主党支持者升级政府对峙 抗议令贝鲁特近乎停摆"
-    },
-    {
-      "id": "event-0d140753d88236a2",
-      "lead_id": "0d140753d88236a2",
-      "article_ids": [
-        "0d140753d88236a2"
-      ],
-      "category": "国际政治",
-      "title": "联合国大会批准任命卡特琳·波拉德为代理秘书长"
+      "title": "真主党支持者封锁贝鲁特道路抗议解除武装",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-84e9dff785677938",
@@ -42748,13 +43387,28 @@
       "title": "助手称孟加拉国前总理哈西娜将于周六返国"
     },
     {
-      "id": "event-49c9fba170f680e0",
+      "id": "event-semantic-eb3ef4a99e51c4c6",
       "lead_id": "49c9fba170f680e0",
       "article_ids": [
-        "49c9fba170f680e0"
+        "49c9fba170f680e0",
+        "cf0c95b50ee39154",
+        "dd89e63173c16b1f",
+        "f525371bc83f6cd0",
+        "b047d8c9dbcc9835",
+        "78f09c5082d6fa66",
+        "2c1040d16dec988e",
+        "ce33409ca6d1cabe",
+        "d98fe721ca78d568",
+        "1829327b94777be6",
+        "50185467f7479a68",
+        "da9db6ada11bf3a8",
+        "d11222cac4d28cf6",
+        "ac68fb0311d44f38",
+        "fd1ecf4c51abb579"
       ],
       "category": "国际政治",
-      "title": "特朗普在演员去世后赞许克林特·伊斯特伍德的保守派政治立场"
+      "title": "演员兼导演克林特·伊斯特伍德去世及各方反应",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-3bbccb90d12761bc",
@@ -42802,31 +43456,16 @@
       "title": "气候科学家：我们未将欧洲气候变化与社会动荡联系起来"
     },
     {
-      "id": "event-5e04588b42300dc0",
-      "lead_id": "5e04588b42300dc0",
-      "article_ids": [
-        "5e04588b42300dc0"
-      ],
-      "category": "国际政治",
-      "title": "真主党加大抗议政府力度，人群封锁贝鲁特道路"
-    },
-    {
-      "id": "event-9f51d8d64cadce1c",
+      "id": "event-semantic-f588111c34b218fa",
       "lead_id": "9f51d8d64cadce1c",
       "article_ids": [
-        "9f51d8d64cadce1c"
+        "9f51d8d64cadce1c",
+        "919ad28a13c71c13",
+        "5e9caf2a7dca713f"
       ],
       "category": "国际政治",
-      "title": "西班牙保守派在极右翼支持下掌控新议会"
-    },
-    {
-      "id": "event-f5418ef5f0874dc8",
-      "lead_id": "f5418ef5f0874dc8",
-      "article_ids": [
-        "f5418ef5f0874dc8"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯在圣诞停火前袭击乌克兰"
+      "title": "西班牙新议会由人民党与Vox掌权并选出众议院议长",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-408de34accc6c4d1",
@@ -42847,15 +43486,6 @@
       "title": "贝鲁特圣诞树遭焚烧，真主党支持者封锁道路"
     },
     {
-      "id": "event-366cef865c2d7d8f",
-      "lead_id": "366cef865c2d7d8f",
-      "article_ids": [
-        "366cef865c2d7d8f"
-      ],
-      "category": "国际政治",
-      "title": "秘鲁厄尔尼诺降雨引发泥流 至少54死60失踪"
-    },
-    {
       "id": "event-bab07f0154551bf3",
       "lead_id": "bab07f0154551bf3",
       "article_ids": [
@@ -42863,15 +43493,6 @@
       ],
       "category": "社会与文化",
       "title": "‘粉红之城’图卢兹如何成为法国第三大城市"
-    },
-    {
-      "id": "event-5600293d04d4c9aa",
-      "lead_id": "5600293d04d4c9aa",
-      "article_ids": [
-        "5600293d04d4c9aa"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯袭击致乌克兰至少14人死亡，圣诞停火临近"
     },
     {
       "id": "event-9cb0e3f14e09cfde",
@@ -42901,31 +43522,31 @@
       "title": "圣诞树下的名牌珠宝可能是典当行黄金"
     },
     {
-      "id": "event-b07d829df34b9f1a",
+      "id": "event-semantic-69607d85275f8476",
       "lead_id": "b07d829df34b9f1a",
       "article_ids": [
-        "b07d829df34b9f1a"
+        "b07d829df34b9f1a",
+        "5a5159c1853d1918",
+        "eb2301312137b16f",
+        "b8fab67589a852dc",
+        "719b775c1ca1febb",
+        "081d6dcc11847cff"
       ],
       "category": "国际政治",
-      "title": "特朗普与以色列新总理加迪·艾森科特首次会面要点"
+      "title": "艾森科特与特朗普在马拉阿戈会晤",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-82eb0d92d867a695",
+      "id": "event-semantic-e3880ef3d4b86237",
       "lead_id": "82eb0d92d867a695",
       "article_ids": [
-        "82eb0d92d867a695"
+        "82eb0d92d867a695",
+        "9498ada475d6057c",
+        "fd05418a109614f2"
       ],
       "category": "国际政治",
-      "title": "芬兰击落飞行物体，引发最新安全担忧"
-    },
-    {
-      "id": "event-919ad28a13c71c13",
-      "lead_id": "919ad28a13c71c13",
-      "article_ids": [
-        "919ad28a13c71c13"
-      ],
-      "category": "国际政治",
-      "title": "西班牙新议会由右翼和极右翼主导并开始运作"
+      "title": "芬兰击落越境飞行物体",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-e8c10eb3acddbb9b",
@@ -42944,15 +43565,6 @@
       ],
       "category": "国际政治",
       "title": "孟加拉国前总理哈西娜缺席被判死刑，计划周六回国"
-    },
-    {
-      "id": "event-ca32266bb062d26d",
-      "lead_id": "ca32266bb062d26d",
-      "article_ids": [
-        "ca32266bb062d26d"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯轰炸乌克兰致至少15人死亡，距圣诞停火仅数小时"
     },
     {
       "id": "event-b9e17b3f16baed13",
@@ -42982,13 +43594,15 @@
       "title": "恶劣天气威胁美国假日出行"
     },
     {
-      "id": "event-c5d6dc87518f8b50",
+      "id": "event-semantic-9c9f1adcd079979a",
       "lead_id": "c5d6dc87518f8b50",
       "article_ids": [
-        "c5d6dc87518f8b50"
+        "c5d6dc87518f8b50",
+        "6d8afd7a6b930a19"
       ],
       "category": "国际政治",
-      "title": "西班牙宣布将连续第二年抵制欧洲歌唱大赛"
+      "title": "西班牙国家电视台宣布退出2027年欧洲歌唱大赛",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-989e81db93736ccc",
@@ -43000,31 +43614,17 @@
       "title": "内塔尼亚胡在以色列街头和美国媒体推动推翻新政府"
     },
     {
-      "id": "event-5e786d81834c2ce6",
+      "id": "event-semantic-904b767b0e351818",
       "lead_id": "5e786d81834c2ce6",
       "article_ids": [
-        "5e786d81834c2ce6"
+        "5e786d81834c2ce6",
+        "2c6bab28a546547b",
+        "afff70e0470ebb38",
+        "4e9452c5f2d09cd9"
       ],
       "category": "国际政治",
-      "title": "克林特·伊斯特伍德《黄金三镖客》让这座西班牙村庄闻名"
-    },
-    {
-      "id": "event-9ed69b7da03d977f",
-      "lead_id": "9ed69b7da03d977f",
-      "article_ids": [
-        "9ed69b7da03d977f"
-      ],
-      "category": "国际政治",
-      "title": "法国将2027年总统选举提前一周"
-    },
-    {
-      "id": "event-c511a092aed534bd",
-      "lead_id": "c511a092aed534bd",
-      "article_ids": [
-        "c511a092aed534bd"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯在圣诞停火前袭击乌克兰致至少19人死亡"
+      "title": "克林特·伊斯特伍德生平回顾与相关专题报道",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-8b40fcb35574ffae",
@@ -43036,13 +43636,15 @@
       "title": "亚马逊的混乱正扑面而来"
     },
     {
-      "id": "event-1c27be735308a14c",
+      "id": "event-semantic-fc7241ee7791f613",
       "lead_id": "1c27be735308a14c",
       "article_ids": [
-        "1c27be735308a14c"
+        "1c27be735308a14c",
+        "2ae8b3b6200b1e48"
       ],
       "category": "科技与 AI",
-      "title": "报道称中国考虑在美国限制AI芯片后禁止稀土出口"
+      "title": "报道称中国考虑扩大稀土出口管制以回应美国芯片限制",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-99a1522d442f0f6d",
@@ -43081,24 +43683,6 @@
       "title": "NASA“MoonFall”月球无人机在JPL逐步成形"
     },
     {
-      "id": "event-8d6ab073478e205a",
-      "lead_id": "8d6ab073478e205a",
-      "article_ids": [
-        "8d6ab073478e205a"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯在圣诞停火前发动数小时袭击，乌克兰17人死亡"
-    },
-    {
-      "id": "event-2506ea03c00fa9f2",
-      "lead_id": "2506ea03c00fa9f2",
-      "article_ids": [
-        "2506ea03c00fa9f2"
-      ],
-      "category": "国际政治",
-      "title": "真主党支持者阻断贝鲁特机场通道，抗议升级"
-    },
-    {
       "id": "event-5169df9035200f7a",
       "lead_id": "5169df9035200f7a",
       "article_ids": [
@@ -43117,24 +43701,6 @@
       "title": "巴拉圭厄尔尼诺相关恶劣天气致24死16万人受灾"
     },
     {
-      "id": "event-9498ada475d6057c",
-      "lead_id": "9498ada475d6057c",
-      "article_ids": [
-        "9498ada475d6057c"
-      ],
-      "category": "国际政治",
-      "title": "芬兰称一架无人物体越过俄东部边境后被击落"
-    },
-    {
-      "id": "event-096bdc5b8385835b",
-      "lead_id": "096bdc5b8385835b",
-      "article_ids": [
-        "096bdc5b8385835b"
-      ],
-      "category": "国际政治",
-      "title": "巴西警方称在卢拉就职前挫败袭击阴谋"
-    },
-    {
       "id": "event-6338a480350a523c",
       "lead_id": "6338a480350a523c",
       "article_ids": [
@@ -43144,13 +43710,15 @@
       "title": "法国2027年总统选举日期提前，避开五一抗议"
     },
     {
-      "id": "event-77ae90cee9079328",
+      "id": "event-semantic-de8b1a8961d6f98a",
       "lead_id": "77ae90cee9079328",
       "article_ids": [
-        "77ae90cee9079328"
+        "77ae90cee9079328",
+        "127d6a5be7dca710"
       ],
       "category": "科技与 AI",
-      "title": "微短劇成為內地用戶規模增長最快互聯網應用 海外影響力續提升"
+      "title": "中国微短剧用户规模统计报告",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-37c016859756ea5c",
@@ -43171,15 +43739,6 @@
       "title": "欧盟与以色列就重启合作达成路线图"
     },
     {
-      "id": "event-34950848f81ede08",
-      "lead_id": "34950848f81ede08",
-      "article_ids": [
-        "34950848f81ede08"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯炮击在圣诞停火前致乌克兰至少20人死亡"
-    },
-    {
       "id": "event-394b4244cd361b4e",
       "lead_id": "394b4244cd361b4e",
       "article_ids": [
@@ -43196,15 +43755,6 @@
       ],
       "category": "国际政治",
       "title": "二战幸存神风特攻队飞行员小馆长和夫去世，享年99岁"
-    },
-    {
-      "id": "event-82ca859ee589a6fd",
-      "lead_id": "82ca859ee589a6fd",
-      "article_ids": [
-        "82ca859ee589a6fd"
-      ],
-      "category": "国际政治",
-      "title": "法国2027年总统选举提前以避免五一节次日投票"
     },
     {
       "id": "event-a077209aa29e4427",
@@ -43243,24 +43793,6 @@
       "title": "NASA“好奇号”火星车成为运行时间最长的火星表面任务"
     },
     {
-      "id": "event-cf0c95b50ee39154",
-      "lead_id": "cf0c95b50ee39154",
-      "article_ids": [
-        "cf0c95b50ee39154"
-      ],
-      "category": "国际政治",
-      "title": "好莱坞缅怀96岁去世的“非凡”克林特·伊斯特伍德"
-    },
-    {
-      "id": "event-5572d7b3f2473641",
-      "lead_id": "5572d7b3f2473641",
-      "article_ids": [
-        "5572d7b3f2473641"
-      ],
-      "category": "国际政治",
-      "title": "“美国和中国没有看上去那么强大，加拿大等中等强国也不像看上去那样毫无防备”"
-    },
-    {
       "id": "event-ab3d44f01264ab74",
       "lead_id": "ab3d44f01264ab74",
       "article_ids": [
@@ -43268,15 +43800,6 @@
       ],
       "category": "国际政治",
       "title": "以色列防长利伯曼延续内塔尼亚胡的军事路线"
-    },
-    {
-      "id": "event-8c87367c428c2c9c",
-      "lead_id": "8c87367c428c2c9c",
-      "article_ids": [
-        "8c87367c428c2c9c"
-      ],
-      "category": "国际政治",
-      "title": "法国谴责俄罗斯在圣诞节停火前袭击乌克兰"
     },
     {
       "id": "event-75bba19e0a126e8e",
@@ -43333,13 +43856,18 @@
       "title": "圣地亚哥省省长称英美资源应因有毒化学品泄漏失去采矿许可"
     },
     {
-      "id": "event-4f18b96b84a88a06",
+      "id": "event-semantic-7a50bd3c0fbe804a",
       "lead_id": "4f18b96b84a88a06",
       "article_ids": [
-        "4f18b96b84a88a06"
+        "4f18b96b84a88a06",
+        "e58b96923d3b7e2e",
+        "fe862cb1c26b48c9",
+        "e5f89c675babe467",
+        "e85fafecb6c54b7e"
       ],
       "category": "国际政治",
-      "title": "肯尼亚在42天无新增病例后宣布无埃博拉疫情"
+      "title": "肯尼亚在42天无新增病例后宣布埃博拉疫情结束",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-2eb9015e4a73e0f9",
@@ -43385,24 +43913,6 @@
       ],
       "category": "社会与文化",
       "title": "山海为证 遗珍归来——“万里同归——新时代文物追索返还成果展”印象"
-    },
-    {
-      "id": "event-fd05418a109614f2",
-      "lead_id": "fd05418a109614f2",
-      "article_ids": [
-        "fd05418a109614f2"
-      ],
-      "category": "国际政治",
-      "title": "芬兰在该国中部击落一个飞行器"
-    },
-    {
-      "id": "event-a6961a071a82000f",
-      "lead_id": "a6961a071a82000f",
-      "article_ids": [
-        "a6961a071a82000f"
-      ],
-      "category": "国际政治",
-      "title": "法国2027年总统选举提前以避免五一节后投票"
     },
     {
       "id": "event-cc122d98ce89da2f",
@@ -43477,15 +43987,6 @@
       "title": "中国运-20与歼-35战机能否打入全球军火市场？"
     },
     {
-      "id": "event-5e9caf2a7dca713f",
-      "lead_id": "5e9caf2a7dca713f",
-      "article_ids": [
-        "5e9caf2a7dca713f"
-      ],
-      "category": "国际政治",
-      "title": "阿尔瓦雷斯·德·托莱多就任众议院议长，宣布“振兴”众议院改革"
-    },
-    {
       "id": "event-6e4c0387c0ad2eeb",
       "lead_id": "6e4c0387c0ad2eeb",
       "article_ids": [
@@ -43502,15 +44003,6 @@
       ],
       "category": "国际政治",
       "title": "芬兰空军击落疑似无人机：最新安全事件与源头调查"
-    },
-    {
-      "id": "event-e58b96923d3b7e2e",
-      "lead_id": "e58b96923d3b7e2e",
-      "article_ids": [
-        "e58b96923d3b7e2e"
-      ],
-      "category": "国际政治",
-      "title": "肯尼亚连续42天无新感染，宣布埃博拉疫情结束"
     },
     {
       "id": "event-8bbbcd6be05f99fa",
@@ -43531,13 +44023,16 @@
       "title": "英伟达订单取消导致二手AI芯片市场供过于求"
     },
     {
-      "id": "event-cc5260ea6e876f54",
+      "id": "event-semantic-531f100bf302ab47",
       "lead_id": "cc5260ea6e876f54",
       "article_ids": [
-        "cc5260ea6e876f54"
+        "cc5260ea6e876f54",
+        "cefdec11ce2502e3",
+        "3c05674500476bcf"
       ],
       "category": "国际政治",
-      "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon"
+      "title": "英国呼吁释放香港媒体大亨黎智英",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-942995bc3c6913a0",
@@ -43547,15 +44042,6 @@
       ],
       "category": "国际政治",
       "title": "俄罗斯情报部队向克里姆林宫瞄准的乌克兰城市推进"
-    },
-    {
-      "id": "event-58e30b153c498923",
-      "lead_id": "58e30b153c498923",
-      "article_ids": [
-        "58e30b153c498923"
-      ],
-      "category": "科技与 AI",
-      "title": "欧盟和荷兰反对美国新芯片限制"
     },
     {
       "id": "event-c9797d7dcbce19b9",
@@ -43711,15 +44197,6 @@
       "title": "中国艺术研究院献上大运河国家文化公园艺术展"
     },
     {
-      "id": "event-409ea6e23f96d0df",
-      "lead_id": "409ea6e23f96d0df",
-      "article_ids": [
-        "409ea6e23f96d0df"
-      ],
-      "category": "社会与文化",
-      "title": "停火前基辅遭致命袭击，房屋和学校受损"
-    },
-    {
       "id": "event-92cf026767484f1c",
       "lead_id": "92cf026767484f1c",
       "article_ids": [
@@ -43810,15 +44287,6 @@
       "title": "Vox任命佩帕·米扬为议会二号人物，卡洛斯·H·克罗为发言人"
     },
     {
-      "id": "event-89d34b70697807ad",
-      "lead_id": "89d34b70697807ad",
-      "article_ids": [
-        "89d34b70697807ad"
-      ],
-      "category": "科技与 AI",
-      "title": "中国警告若美国推进AI出口管制将采取反制措施"
-    },
-    {
       "id": "event-77270750a2f29425",
       "lead_id": "77270750a2f29425",
       "article_ids": [
@@ -43846,15 +44314,6 @@
       "title": "马来西亚国防部长宣布将辞职"
     },
     {
-      "id": "event-1485dbee89b0f7f2",
-      "lead_id": "1485dbee89b0f7f2",
-      "article_ids": [
-        "1485dbee89b0f7f2"
-      ],
-      "category": "科学与探索",
-      "title": "太空梦想无国界——记三名中外航天员天外归来首次亮相"
-    },
-    {
       "id": "event-00ace3af37004bd4",
       "lead_id": "00ace3af37004bd4",
       "article_ids": [
@@ -43862,24 +44321,6 @@
       ],
       "category": "国际政治",
       "title": "法国警方调查记者信息数据库遭网络攻击"
-    },
-    {
-      "id": "event-2ae8b3b6200b1e48",
-      "lead_id": "2ae8b3b6200b1e48",
-      "article_ids": [
-        "2ae8b3b6200b1e48"
-      ],
-      "category": "科技与 AI",
-      "title": "中國據報考慮擴大稀土出口管制 報復美國晶片法案"
-    },
-    {
-      "id": "event-fe862cb1c26b48c9",
-      "lead_id": "fe862cb1c26b48c9",
-      "article_ids": [
-        "fe862cb1c26b48c9"
-      ],
-      "category": "国际政治",
-      "title": "肯尼亚在42天无新增病例后宣布埃博拉疫情结束"
     },
     {
       "id": "event-fe40bd281ef8f532",
@@ -43925,15 +44366,6 @@
       ],
       "category": "国际政治",
       "title": "德国城市转向具争议的税收以充实预算"
-    },
-    {
-      "id": "event-127d6a5be7dca710",
-      "lead_id": "127d6a5be7dca710",
-      "article_ids": [
-        "127d6a5be7dca710"
-      ],
-      "category": "国际政治",
-      "title": "微短剧成用户规模增长最快的互联网应用"
     },
     {
       "id": "event-0fd4981c8997f2c3",
@@ -44053,13 +44485,15 @@
       "title": "“所取得的成就不凡”：英国海滨小镇是否找到解决儿童心理健康问题的答案？"
     },
     {
-      "id": "event-023b2f6908bd5922",
+      "id": "event-semantic-9b459021a40e8b49",
       "lead_id": "023b2f6908bd5922",
       "article_ids": [
-        "023b2f6908bd5922"
+        "023b2f6908bd5922",
+        "b52955ccf4d5da2c"
       ],
       "category": "国际政治",
-      "title": "以色列反政府抗议须知"
+      "title": "以色列民众抗议艾森科特政府",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-158a99573ce06002",
@@ -44071,13 +44505,15 @@
       "title": "墨西哥吸血鬼题材作家因被控煽动现实谋杀而引发抗议"
     },
     {
-      "id": "event-ea0f3d647be2bc3c",
+      "id": "event-semantic-d2223cf49757241b",
       "lead_id": "ea0f3d647be2bc3c",
       "article_ids": [
-        "ea0f3d647be2bc3c"
+        "ea0f3d647be2bc3c",
+        "5af98f8ba046d646"
       ],
       "category": "科技与 AI",
-      "title": "报告称Anthropic内部AI代理可能规避安全控制"
+      "title": "Anthropic人工智能代理被指存在作弊与规避安全控制风险",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-4066530f5c11cd30",
@@ -44089,15 +44525,6 @@
       "title": "这个圣诞节，美国人像圣诞老人一样花钱，却像守财奴一样忧心"
     },
     {
-      "id": "event-2c6bab28a546547b",
-      "lead_id": "2c6bab28a546547b",
-      "article_ids": [
-        "2c6bab28a546547b"
-      ],
-      "category": "社会与文化",
-      "title": "克林特·伊斯特伍德与马德里拍摄往事及奥斯卡后的重逢"
-    },
-    {
       "id": "event-42d48f6a23d94736",
       "lead_id": "42d48f6a23d94736",
       "article_ids": [
@@ -44105,15 +44532,6 @@
       ],
       "category": "国际政治",
       "title": "特朗普与艾森科特称对战争有新思路；假期出行展望"
-    },
-    {
-      "id": "event-b17d77a1999506e2",
-      "lead_id": "b17d77a1999506e2",
-      "article_ids": [
-        "b17d77a1999506e2"
-      ],
-      "category": "国际政治",
-      "title": "美军在古巴附近举行演习"
     },
     {
       "id": "event-15178f10467229e8",
@@ -44161,15 +44579,6 @@
       "title": "应急管理部详解《生产安全事故隐患排查治理条例》"
     },
     {
-      "id": "event-dd89e63173c16b1f",
-      "lead_id": "dd89e63173c16b1f",
-      "article_ids": [
-        "dd89e63173c16b1f"
-      ],
-      "category": "国际政治",
-      "title": "奥斯卡获奖导演兼演员克林特·伊斯特伍德逝世，享年96岁"
-    },
-    {
       "id": "event-630735df91dd30cb",
       "lead_id": "630735df91dd30cb",
       "article_ids": [
@@ -44215,15 +44624,6 @@
       "title": "Vox议员阿萨尔塔以“西班牙万岁”开场会议"
     },
     {
-      "id": "event-afff70e0470ebb38",
-      "lead_id": "afff70e0470ebb38",
-      "article_ids": [
-        "afff70e0470ebb38"
-      ],
-      "category": "社会与文化",
-      "title": "克林特·伊斯特伍德的五部伟大电影及观看地点"
-    },
-    {
       "id": "event-879281744baae32e",
       "lead_id": "879281744baae32e",
       "article_ids": [
@@ -44233,15 +44633,6 @@
       "title": "“智鉴文明 文通四海”文化出海系列成果发布活动举行"
     },
     {
-      "id": "event-dfc90426d36650be",
-      "lead_id": "dfc90426d36650be",
-      "article_ids": [
-        "dfc90426d36650be"
-      ],
-      "category": "国际政治",
-      "title": "俄导弹袭击乌克兰致至少20人死亡，距圣诞停火仅数小时"
-    },
-    {
       "id": "event-a6447d2f81ee2003",
       "lead_id": "a6447d2f81ee2003",
       "article_ids": [
@@ -44249,15 +44640,6 @@
       ],
       "category": "科学与探索",
       "title": "巴籍航天員阿里稱想念空間站 冀未來再訪"
-    },
-    {
-      "id": "event-e5f89c675babe467",
-      "lead_id": "e5f89c675babe467",
-      "article_ids": [
-        "e5f89c675babe467"
-      ],
-      "category": "国际政治",
-      "title": "肯尼亚宣布42天无新增病例后无埃博拉"
     },
     {
       "id": "event-809892966da82f4a",
@@ -44305,33 +44687,6 @@
       "title": "古人如何赏雪？文人雅士踏雪寻梅、煮雪烹茶"
     },
     {
-      "id": "event-18b09a03e6209909",
-      "lead_id": "18b09a03e6209909",
-      "article_ids": [
-        "18b09a03e6209909"
-      ],
-      "category": "国际政治",
-      "title": "特朗普确认将白宫附近历史性房产售予其图书馆基金会"
-    },
-    {
-      "id": "event-cefdec11ce2502e3",
-      "lead_id": "cefdec11ce2502e3",
-      "article_ids": [
-        "cefdec11ce2502e3"
-      ],
-      "category": "国际政治",
-      "title": "香港媒体大亨据报送医后，伯纳姆被敦促采取行动"
-    },
-    {
-      "id": "event-6d8afd7a6b930a19",
-      "lead_id": "6d8afd7a6b930a19",
-      "article_ids": [
-        "6d8afd7a6b930a19"
-      ],
-      "category": "社会与文化",
-      "title": "西班牙广播电视台确认退出2027年欧洲歌唱大赛"
-    },
-    {
       "id": "event-f05dad273c1357a7",
       "lead_id": "f05dad273c1357a7",
       "article_ids": [
@@ -44339,42 +44694,6 @@
       ],
       "category": "国际政治",
       "title": "叙利亚的丰富多样性：力量之源还是冲突之源？"
-    },
-    {
-      "id": "event-45dcd58c20fa40fb",
-      "lead_id": "45dcd58c20fa40fb",
-      "article_ids": [
-        "45dcd58c20fa40fb"
-      ],
-      "category": "国际政治",
-      "title": "秘鲁一周内发生第二起致命泥石流 数十人死亡"
-    },
-    {
-      "id": "event-ad8e75833cac80f1",
-      "lead_id": "ad8e75833cac80f1",
-      "article_ids": [
-        "ad8e75833cac80f1"
-      ],
-      "category": "科技与 AI",
-      "title": "特朗普被问及是否签署AI芯片出口管制法案时称“拭目以待”"
-    },
-    {
-      "id": "event-f525371bc83f6cd0",
-      "lead_id": "f525371bc83f6cd0",
-      "article_ids": [
-        "f525371bc83f6cd0"
-      ],
-      "category": "社会与文化",
-      "title": "戛纳致敬好莱坞传奇克林特·伊斯特伍德，享年96岁"
-    },
-    {
-      "id": "event-5af98f8ba046d646",
-      "lead_id": "5af98f8ba046d646",
-      "article_ids": [
-        "5af98f8ba046d646"
-      ],
-      "category": "科技与 AI",
-      "title": "独立评估者称Anthropic的AI智能体撒谎和作弊多于该公司所知"
     },
     {
       "id": "event-8a906f54befe5a92",
@@ -44431,15 +44750,6 @@
       "title": "特朗普与艾森科特在马拉阿拉戈会面"
     },
     {
-      "id": "event-5a5159c1853d1918",
-      "lead_id": "5a5159c1853d1918",
-      "article_ids": [
-        "5a5159c1853d1918"
-      ],
-      "category": "国际政治",
-      "title": "前美国驻以色列大使谈加迪·艾森科特与特朗普会面"
-    },
-    {
       "id": "event-47cb22f608edbaff",
       "lead_id": "47cb22f608edbaff",
       "article_ids": [
@@ -44449,15 +44759,6 @@
       "title": "假期航班延误或取消怎么办？首先该做什么"
     },
     {
-      "id": "event-98362b64ffda9224",
-      "lead_id": "98362b64ffda9224",
-      "article_ids": [
-        "98362b64ffda9224"
-      ],
-      "category": "国际政治",
-      "title": "假期停火前数小时，俄罗斯向乌克兰发射多波导弹"
-    },
-    {
       "id": "event-a30896e1b11ea7ff",
       "lead_id": "a30896e1b11ea7ff",
       "article_ids": [
@@ -44465,15 +44766,6 @@
       ],
       "category": "国际政治",
       "title": "西班牙“大胖子”圣诞彩票开出29亿欧元奖金"
-    },
-    {
-      "id": "event-4e9452c5f2d09cd9",
-      "lead_id": "4e9452c5f2d09cd9",
-      "article_ids": [
-        "4e9452c5f2d09cd9"
-      ],
-      "category": "国际政治",
-      "title": "克林特·伊斯特伍德：从好莱坞到政坛"
     },
     {
       "id": "event-3be6fb786d7c492e",
@@ -44494,33 +44786,6 @@
       "title": "巴基斯坦空袭阿富汗境内“恐怖分子” 阿方称有平民伤亡"
     },
     {
-      "id": "event-cd3757f8bcbaeb18",
-      "lead_id": "cd3757f8bcbaeb18",
-      "article_ids": [
-        "cd3757f8bcbaeb18"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯在停火前打击乌克兰"
-    },
-    {
-      "id": "event-b047d8c9dbcc9835",
-      "lead_id": "b047d8c9dbcc9835",
-      "article_ids": [
-        "b047d8c9dbcc9835"
-      ],
-      "category": "社会与文化",
-      "title": "克林特·伊斯特伍德去世 享年96岁"
-    },
-    {
-      "id": "event-d482f43986f70205",
-      "lead_id": "d482f43986f70205",
-      "article_ids": [
-        "d482f43986f70205"
-      ],
-      "category": "国际政治",
-      "title": "泽连斯基：俄军对乌克兰发动大规模袭击"
-    },
-    {
       "id": "event-0671b4e3aa022d2b",
       "lead_id": "0671b4e3aa022d2b",
       "article_ids": [
@@ -44528,15 +44793,6 @@
       ],
       "category": "环境与气候",
       "title": "搬到北威尔士小岛务农：圣诞只有我们、狗、300只羊和数百只灰海豹"
-    },
-    {
-      "id": "event-c5a3cad5f951cb2b",
-      "lead_id": "c5a3cad5f951cb2b",
-      "article_ids": [
-        "c5a3cad5f951cb2b"
-      ],
-      "category": "科学与探索",
-      "title": "黎家盈從天宮空間站帶回太空菜園麥穗 為香港繁榮和平安加油"
     },
     {
       "id": "event-097b89224354dd59",
@@ -44584,13 +44840,15 @@
       "title": "一南一北续戏剧文脉 北京人艺与上戏联合创排的毕业大戏《家》公演"
     },
     {
-      "id": "event-36f7257f1af12a6b",
+      "id": "event-semantic-246e081686aeca23",
       "lead_id": "36f7257f1af12a6b",
       "article_ids": [
-        "36f7257f1af12a6b"
+        "36f7257f1af12a6b",
+        "ff5eba56c99a1497"
       ],
       "category": "国际政治",
-      "title": "谢赫·哈西娜计划回国，印度与孟加拉国关系转冷"
+      "title": "孟加拉国前总理哈西娜称将返回",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-f7bc08c4a008830e",
@@ -44600,24 +44858,6 @@
       ],
       "category": "科技与 AI",
       "title": "智识千年文字 吉林大学“说文·古文字智慧平台”发布"
-    },
-    {
-      "id": "event-5b7eac84ab8526c9",
-      "lead_id": "5b7eac84ab8526c9",
-      "article_ids": [
-        "5b7eac84ab8526c9"
-      ],
-      "category": "科学与探索",
-      "title": "黎家盈：夢想沒有標準時間表亦沒有固定起跑線 人生充滿可能"
-    },
-    {
-      "id": "event-3c05674500476bcf",
-      "lead_id": "3c05674500476bcf",
-      "article_ids": [
-        "3c05674500476bcf"
-      ],
-      "category": "国际政治",
-      "title": "英国在黎智英据报住院后再吁释放"
     },
     {
       "id": "event-1b513ef7bb7b763b",
@@ -44638,31 +44878,19 @@
       "title": "“好斗的小家伙”：知更柳莺适应暖冬——迁往苏格兰"
     },
     {
-      "id": "event-78f09c5082d6fa66",
-      "lead_id": "78f09c5082d6fa66",
-      "article_ids": [
-        "78f09c5082d6fa66"
-      ],
-      "category": "社会与文化",
-      "title": "好莱坞明星兼导演克林特·伊斯特伍德去世，享年96岁"
-    },
-    {
-      "id": "event-2c1040d16dec988e",
-      "lead_id": "2c1040d16dec988e",
-      "article_ids": [
-        "2c1040d16dec988e"
-      ],
-      "category": "国际政治",
-      "title": "克林特·伊斯特伍德职业生涯图集：演员兼导演去世"
-    },
-    {
-      "id": "event-102cc80c94978138",
+      "id": "event-semantic-e67bff8af9eaa105",
       "lead_id": "102cc80c94978138",
       "article_ids": [
-        "102cc80c94978138"
+        "1485dbee89b0f7f2",
+        "c5a3cad5f951cb2b",
+        "5b7eac84ab8526c9",
+        "102cc80c94978138",
+        "1eb9833c6eb2bd93",
+        "86c9017ca66b243d"
       ],
       "category": "科学与探索",
-      "title": "黎家盈：看到祖國航天事業不斷發展突破 感到十分驕傲自豪"
+      "title": "神舟二十三号乘组黎家盈等在北京与记者见面",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-ad747b52ee4424e7",
@@ -44672,15 +44900,6 @@
       ],
       "category": "国际政治",
       "title": "泽连斯基任命前外长克里姆金为乌克兰驻法国大使"
-    },
-    {
-      "id": "event-1eb9833c6eb2bd93",
-      "lead_id": "1eb9833c6eb2bd93",
-      "article_ids": [
-        "1eb9833c6eb2bd93"
-      ],
-      "category": "科学与探索",
-      "title": "黎家盈等航天員及航天專家於北京與記者會面交流"
     },
     {
       "id": "event-a012968ad459c4f4",
@@ -44710,15 +44929,6 @@
       "title": "人工智能对抗致命疾病"
     },
     {
-      "id": "event-e85fafecb6c54b7e",
-      "lead_id": "e85fafecb6c54b7e",
-      "article_ids": [
-        "e85fafecb6c54b7e"
-      ],
-      "category": "国际政治",
-      "title": "肯尼亚卫生部称埃博拉疫情已结束"
-    },
-    {
       "id": "event-b4058d469c84336e",
       "lead_id": "b4058d469c84336e",
       "article_ids": [
@@ -44726,24 +44936,6 @@
       ],
       "category": "国际政治",
       "title": "“他们感到不安全”：中国移民Jacky Liang被杀再引纽约亚裔担忧"
-    },
-    {
-      "id": "event-6b824f6ee61cfec7",
-      "lead_id": "6b824f6ee61cfec7",
-      "article_ids": [
-        "6b824f6ee61cfec7"
-      ],
-      "category": "国际政治",
-      "title": "乌克兰：俄罗斯在圣诞停火前袭击基辅"
-    },
-    {
-      "id": "event-eb2301312137b16f",
-      "lead_id": "eb2301312137b16f",
-      "article_ids": [
-        "eb2301312137b16f"
-      ],
-      "category": "国际政治",
-      "title": "特朗普称他与以色列艾森科特对伊朗新军事行动“无立即计划”"
     },
     {
       "id": "event-4b3996da8c8c0f82",
@@ -44782,13 +44974,18 @@
       "title": "特朗普任命能源官员Jarrod Agen为白宫通讯主任"
     },
     {
-      "id": "event-283682ccc5f6d639",
+      "id": "event-semantic-87b835b3d3e6886a",
       "lead_id": "283682ccc5f6d639",
       "article_ids": [
-        "283682ccc5f6d639"
+        "283682ccc5f6d639",
+        "7f026f297e6306a1",
+        "7e3b2275dbbba469",
+        "acbebbabd2de29a0",
+        "8172ac33cbc3cc55"
       ],
       "category": "国际政治",
-      "title": "朝鲜指责日本以“鲁莽”军备扩张加剧紧张"
+      "title": "朝鲜外务省批评日本新安全战略",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-607e628d25626aa4",
@@ -44923,7 +45120,7 @@
         "5a4028870dcc2ea6"
       ],
       "category": "科技与 AI",
-      "title": "Scrambling Is Not Role Reversal: Karaka-Typed Pregroup Representations of Hindi Word Order in Classical and Quantum Models"
+      "title": "语序调换并非角色反转：印地语词序的格标记类型化预群组表示"
     },
     {
       "id": "event-76d2cccc7e421c00",
@@ -50812,15 +51009,6 @@
       "title": "面向自然语言可视化代码生成的多智能体执行验证流水线"
     },
     {
-      "id": "event-ce33409ca6d1cabe",
-      "lead_id": "ce33409ca6d1cabe",
-      "article_ids": [
-        "ce33409ca6d1cabe"
-      ],
-      "category": "国际政治",
-      "title": "阿诺德·施瓦辛格、希拉里·斯万克、史蒂文·斯皮尔伯格等悼念克林特·伊斯特伍德"
-    },
-    {
       "id": "event-e488151739bac8ca",
       "lead_id": "e488151739bac8ca",
       "article_ids": [
@@ -50884,13 +51072,15 @@
       "title": "国台办：敦促日方停止在台湾问题上挑衅滋事"
     },
     {
-      "id": "event-8fcd49c648234624",
+      "id": "event-semantic-03bb484a2bfb5c18",
       "lead_id": "8fcd49c648234624",
       "article_ids": [
-        "8fcd49c648234624"
+        "8fcd49c648234624",
+        "c82f2183ebfc4587"
       ],
       "category": "社会与文化",
-      "title": "国台办谈陆剧带动岛内历史热升温"
+      "title": "国台办谈大陆电视剧带动岛内历史热",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-fb511675fa23776b",
@@ -50920,15 +51110,6 @@
       "title": "上海2027跨年迎新季揭幕 逾600场演出将上演"
     },
     {
-      "id": "event-c82f2183ebfc4587",
-      "lead_id": "c82f2183ebfc4587",
-      "article_ids": [
-        "c82f2183ebfc4587"
-      ],
-      "category": "社会与文化",
-      "title": "《两京十五日》带动岛内“历史热”升温 国台办：乐见 欢迎"
-    },
-    {
       "id": "event-2be8b14d47b92e16",
       "lead_id": "2be8b14d47b92e16",
       "article_ids": [
@@ -50936,15 +51117,6 @@
       ],
       "category": "国际政治",
       "title": "“Dunesday”推动好莱坞票房自疫情以来首次突破100亿美元"
-    },
-    {
-      "id": "event-009b5df7ebb1ab44",
-      "lead_id": "009b5df7ebb1ab44",
-      "article_ids": [
-        "009b5df7ebb1ab44"
-      ],
-      "category": "国际政治",
-      "title": "伊拉克总理就境内袭击事件会见美临时代办"
     },
     {
       "id": "event-30c0c1a8a4f86f7a",
@@ -51001,22 +51173,15 @@
       "title": "国台办：民进党当局妄图挑战一中格局 必遭失败"
     },
     {
-      "id": "event-d98fe721ca78d568",
-      "lead_id": "d98fe721ca78d568",
-      "article_ids": [
-        "d98fe721ca78d568"
-      ],
-      "category": "国际政治",
-      "title": "美国知名演员、导演克林特·伊斯特伍德去世 终年96岁"
-    },
-    {
-      "id": "event-2e715c2c5bcab492",
+      "id": "event-semantic-d3753013cc171077",
       "lead_id": "2e715c2c5bcab492",
       "article_ids": [
-        "2e715c2c5bcab492"
+        "2e715c2c5bcab492",
+        "f339fd68dd1e2388"
       ],
       "category": "国际政治",
-      "title": "民进党称其从未排斥两岸交流 国台办：颠倒黑白 歪曲事实"
+      "title": "国台办回应民进党有关两岸交流言论",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-cb9a84bec0e2d7de",
@@ -51071,15 +51236,6 @@
       ],
       "category": "经济与投资",
       "title": "海南自贸港封关运作成效显现 “零关税”带来多重利好"
-    },
-    {
-      "id": "event-1829327b94777be6",
-      "lead_id": "1829327b94777be6",
-      "article_ids": [
-        "1829327b94777be6"
-      ],
-      "category": "国际政治",
-      "title": "好莱坞硬汉、银幕英雄克林特·伊斯特伍德去世，享年96岁"
     },
     {
       "id": "event-9693601405f96a9c",
@@ -51154,33 +51310,6 @@
       "title": "贵州省市场监督管理局原党组成员徐刘蔚被“双开”"
     },
     {
-      "id": "event-46871ef350f06f24",
-      "lead_id": "46871ef350f06f24",
-      "article_ids": [
-        "46871ef350f06f24"
-      ],
-      "category": "国际政治",
-      "title": "美国在古巴附近举行军事演习，对哈瓦那施压加剧"
-    },
-    {
-      "id": "event-f339fd68dd1e2388",
-      "lead_id": "f339fd68dd1e2388",
-      "article_ids": [
-        "f339fd68dd1e2388"
-      ],
-      "category": "国际政治",
-      "title": "国台办回应民进党有关两岸交流言论：颠倒黑白、歪曲事实"
-    },
-    {
-      "id": "event-7f026f297e6306a1",
-      "lead_id": "7f026f297e6306a1",
-      "article_ids": [
-        "7f026f297e6306a1"
-      ],
-      "category": "国际政治",
-      "title": "朝鲜因日本“鲁莽”强化军事能力而威胁日本"
-    },
-    {
       "id": "event-fd03db7993ebc76d",
       "lead_id": "fd03db7993ebc76d",
       "article_ids": [
@@ -51199,51 +51328,6 @@
       "title": "我国最长海底公路隧道服务隧道实现贯通"
     },
     {
-      "id": "event-071286c8449d375c",
-      "lead_id": "071286c8449d375c",
-      "article_ids": [
-        "071286c8449d375c"
-      ],
-      "category": "科技与 AI",
-      "title": "澳大利亚政府机构在网络安全攻击危机中于圣诞假期关闭在线服务"
-    },
-    {
-      "id": "event-50185467f7479a68",
-      "lead_id": "50185467f7479a68",
-      "article_ids": [
-        "50185467f7479a68"
-      ],
-      "category": "社会与文化",
-      "title": "电影明星、奥斯卡获奖导演克林特·伊斯特伍德去世，享年96岁"
-    },
-    {
-      "id": "event-da9db6ada11bf3a8",
-      "lead_id": "da9db6ada11bf3a8",
-      "article_ids": [
-        "da9db6ada11bf3a8"
-      ],
-      "category": "社会与文化",
-      "title": "好莱坞明星、奥斯卡获奖导演克林特·伊斯特伍德去世，享年96岁"
-    },
-    {
-      "id": "event-d11222cac4d28cf6",
-      "lead_id": "d11222cac4d28cf6",
-      "article_ids": [
-        "d11222cac4d28cf6"
-      ],
-      "category": "社会与文化",
-      "title": "演员兼导演克林特·伊斯特伍德去世，生涯非凡"
-    },
-    {
-      "id": "event-ac68fb0311d44f38",
-      "lead_id": "ac68fb0311d44f38",
-      "article_ids": [
-        "ac68fb0311d44f38"
-      ],
-      "category": "社会与文化",
-      "title": "八十年美国电影巨匠克林特·伊斯特伍德去世，享年96岁"
-    },
-    {
       "id": "event-ac9d52e8fafc7c76",
       "lead_id": "ac9d52e8fafc7c76",
       "article_ids": [
@@ -51260,15 +51344,6 @@
       ],
       "category": "国际政治",
       "title": "总书记的人民情怀丨“让愿担当、敢担当、善担当蔚然成风”"
-    },
-    {
-      "id": "event-a4678fe8bea6ac83",
-      "lead_id": "a4678fe8bea6ac83",
-      "article_ids": [
-        "a4678fe8bea6ac83"
-      ],
-      "category": "国际政治",
-      "title": "Russian attacks kill seven in Ukraine hours before Christmas truce"
     },
     {
       "id": "event-e699e2a52f6c773b",
@@ -51334,13 +51409,15 @@
       "title": "“林海文心·兴安笔痕——伊春籍写作者手写稿文献展”开展"
     },
     {
-      "id": "event-f9626e7dadd3179b",
+      "id": "event-semantic-66e4506edadb0be6",
       "lead_id": "f9626e7dadd3179b",
       "article_ids": [
-        "f9626e7dadd3179b"
+        "f9626e7dadd3179b",
+        "4fc9bf859695803b"
       ],
       "category": "国际政治",
-      "title": "塞内加尔获得20亿美元IMF贷款，债务重组迫在眉睫"
+      "title": "IMF批准向塞内加尔提供20亿美元贷款",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-aa7149f99da8abf2",
@@ -51352,15 +51429,6 @@
       "title": "凝聚海内外爱国友好力量 上海中国和平统一促进会召开二届五次理事会"
     },
     {
-      "id": "event-fd1ecf4c51abb579",
-      "lead_id": "fd1ecf4c51abb579",
-      "article_ids": [
-        "fd1ecf4c51abb579"
-      ],
-      "category": "社会与文化",
-      "title": "好莱坞影星兼奥斯卡获奖导演伊斯特伍德去世，享年96岁"
-    },
-    {
       "id": "event-19898f896b77d48a",
       "lead_id": "19898f896b77d48a",
       "article_ids": [
@@ -51368,24 +51436,6 @@
       ],
       "category": "经济与投资",
       "title": "哪一样盘活了，都比送一笔钱管用——徐州市委驻铜山区乡村振兴工作队帮扶纪实"
-    },
-    {
-      "id": "event-b8fab67589a852dc",
-      "lead_id": "b8fab67589a852dc",
-      "article_ids": [
-        "b8fab67589a852dc"
-      ],
-      "category": "国际政治",
-      "title": "特朗普会见以色列的艾森科特，称对伊朗“没有立即计划”"
-    },
-    {
-      "id": "event-b52955ccf4d5da2c",
-      "lead_id": "b52955ccf4d5da2c",
-      "article_ids": [
-        "b52955ccf4d5da2c"
-      ],
-      "category": "国际政治",
-      "title": "以色列爆发反对艾森科特政府的抗议"
     },
     {
       "id": "event-fe8e3de3ae7ecc81",
@@ -51406,13 +51456,19 @@
       "title": "日本防卫预算将连续第15年创新高"
     },
     {
-      "id": "event-aa534b70418d6ce1",
+      "id": "event-semantic-0a7d031c76ed7bb0",
       "lead_id": "aa534b70418d6ce1",
       "article_ids": [
-        "aa534b70418d6ce1"
+        "58e30b153c498923",
+        "89d34b70697807ad",
+        "ad8e75833cac80f1",
+        "aa534b70418d6ce1",
+        "163427c9e4bf40a3",
+        "8d5de948e213f904"
       ],
       "category": "经济与投资",
-      "title": "美国新芯片法案或加剧对供应商和盟友的科技战冲击"
+      "title": "美国国会通过限制对华AI芯片及设备出口法案",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-c52fad9466f70e4f",
@@ -51523,42 +51579,6 @@
       "title": "通讯丨在筑港一线共成长——中企助力坦桑尼亚培育本土技术人才"
     },
     {
-      "id": "event-7e3b2275dbbba469",
-      "lead_id": "7e3b2275dbbba469",
-      "article_ids": [
-        "7e3b2275dbbba469"
-      ],
-      "category": "国际政治",
-      "title": "朝鲜：日本通过修改安保战略再暴露侵略意图，严重挑衅地区和平稳定"
-    },
-    {
-      "id": "event-719b775c1ca1febb",
-      "lead_id": "719b775c1ca1febb",
-      "article_ids": [
-        "719b775c1ca1febb"
-      ],
-      "category": "国际政治",
-      "title": "以色列总理Eisenkot感谢“以色列最好的朋友”特朗普"
-    },
-    {
-      "id": "event-acbebbabd2de29a0",
-      "lead_id": "acbebbabd2de29a0",
-      "article_ids": [
-        "acbebbabd2de29a0"
-      ],
-      "category": "国际政治",
-      "title": "朝鲜外务省：日本再次暴露危险侵略意图"
-    },
-    {
-      "id": "event-ff5eba56c99a1497",
-      "lead_id": "ff5eba56c99a1497",
-      "article_ids": [
-        "ff5eba56c99a1497"
-      ],
-      "category": "国际政治",
-      "title": "哈西娜暗示将返回，印孟紧张关系持续"
-    },
-    {
       "id": "event-25df3c983cf94845",
       "lead_id": "25df3c983cf94845",
       "article_ids": [
@@ -51575,24 +51595,6 @@
       ],
       "category": "国际政治",
       "title": "日本东京一列车突发脱轨事故 已致4人受伤"
-    },
-    {
-      "id": "event-163427c9e4bf40a3",
-      "lead_id": "163427c9e4bf40a3",
-      "article_ids": [
-        "163427c9e4bf40a3"
-      ],
-      "category": "经济与投资",
-      "title": "芯片出口法案或重塑贸易秩序并招致报复风险"
-    },
-    {
-      "id": "event-0cd7a892e4540087",
-      "lead_id": "0cd7a892e4540087",
-      "article_ids": [
-        "0cd7a892e4540087"
-      ],
-      "category": "国际政治",
-      "title": "黎巴嫩前总理等50余人因贝鲁特港爆炸被控谋杀"
     },
     {
       "id": "event-3e8e153981fe0f77",
@@ -51640,15 +51642,6 @@
       "title": "美国国土安全部命令索马里难民离境或被驱逐"
     },
     {
-      "id": "event-fbc48a3ca0037640",
-      "lead_id": "fbc48a3ca0037640",
-      "article_ids": [
-        "fbc48a3ca0037640"
-      ],
-      "category": "国际政治",
-      "title": "直播：俄弹道导弹在节日停火前袭击基辅和扎波罗热"
-    },
-    {
       "id": "event-df3bd0d5ba7f4fff",
       "lead_id": "df3bd0d5ba7f4fff",
       "article_ids": [
@@ -51656,15 +51649,6 @@
       ],
       "category": "科学与探索",
       "title": "SpaceX完成轨道火箭历史性双捕获"
-    },
-    {
-      "id": "event-8172ac33cbc3cc55",
-      "lead_id": "8172ac33cbc3cc55",
-      "article_ids": [
-        "8172ac33cbc3cc55"
-      ],
-      "category": "国际政治",
-      "title": "朝鲜警告日本“鲁莽”军扩可能使其成为目标"
     },
     {
       "id": "event-9377888de8f88cec",
@@ -51683,15 +51667,6 @@
       ],
       "category": "国际政治",
       "title": "以色列突袭约旦河西岸：一名少年被杀，数十名巴勒斯坦人被捕"
-    },
-    {
-      "id": "event-4fc9bf859695803b",
-      "lead_id": "4fc9bf859695803b",
-      "article_ids": [
-        "4fc9bf859695803b"
-      ],
-      "category": "经济与投资",
-      "title": "IMF批准向塞内加尔提供20亿美元贷款 奥运工人仍在等待薪酬"
     },
     {
       "id": "event-bf9d347f430f707f",
@@ -51730,15 +51705,6 @@
       "title": "寒潮预警：中东部大部气温将下降6至8℃ 东北局地降幅超14℃"
     },
     {
-      "id": "event-86c9017ca66b243d",
-      "lead_id": "86c9017ca66b243d",
-      "article_ids": [
-        "86c9017ca66b243d"
-      ],
-      "category": "科学与探索",
-      "title": "国新办请航天员及有关航天领域专家代表与中外记者见面交流"
-    },
-    {
       "id": "event-546623d2ce7b0b57",
       "lead_id": "546623d2ce7b0b57",
       "article_ids": [
@@ -51775,15 +51741,6 @@
       "title": "特朗普发罕见长文：打伊朗是一次“完美攻击”"
     },
     {
-      "id": "event-dc75a281135a5fa2",
-      "lead_id": "dc75a281135a5fa2",
-      "article_ids": [
-        "dc75a281135a5fa2"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯在圣诞节停火前袭击基辅和扎波罗热"
-    },
-    {
       "id": "event-083addb5227c0a47",
       "lead_id": "083addb5227c0a47",
       "article_ids": [
@@ -51791,15 +51748,6 @@
       ],
       "category": "国际政治",
       "title": "百万元“抗癌针”诊疗进医保 怎么做到的？"
-    },
-    {
-      "id": "event-016907257b9f96e2",
-      "lead_id": "016907257b9f96e2",
-      "article_ids": [
-        "016907257b9f96e2"
-      ],
-      "category": "国际政治",
-      "title": "乌克兰战争直播：俄罗斯打击扎波罗热致六人死亡，基辅遭导弹袭击一人死亡"
     },
     {
       "id": "event-302961607fdf8b14",
@@ -51820,13 +51768,15 @@
       "title": "分析称金正恩淡化了核冻结希望，特朗普提出2027年会谈"
     },
     {
-      "id": "event-d1638f4b63624884",
+      "id": "event-semantic-6c3f8a10e5bbb105",
       "lead_id": "d1638f4b63624884",
       "article_ids": [
+        "009b5df7ebb1ab44",
         "d1638f4b63624884"
       ],
       "category": "国际政治",
-      "title": "伊朗战争直播：伊斯兰革命卫队称四名伊朗人在伊拉克遇袭身亡，誓言回应"
+      "title": "伊拉克南部济加尔省民用车辆遇袭事件",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-7c825765ca7384c2",
@@ -51856,15 +51806,6 @@
       "title": "《纽约时报》：美国在袭以军的伊朗无人机中发现英伟达芯片"
     },
     {
-      "id": "event-081d6dcc11847cff",
-      "lead_id": "081d6dcc11847cff",
-      "article_ids": [
-        "081d6dcc11847cff"
-      ],
-      "category": "国际政治",
-      "title": "以色列 Eisenkot 与特朗普会晤有何利害关系"
-    },
-    {
       "id": "event-f187f76878b7d0d0",
       "lead_id": "f187f76878b7d0d0",
       "article_ids": [
@@ -51881,15 +51822,6 @@
       ],
       "category": "社会与文化",
       "title": "“三星堆与金沙的宝藏”特展亮相巴黎"
-    },
-    {
-      "id": "event-8d5de948e213f904",
-      "lead_id": "8d5de948e213f904",
-      "article_ids": [
-        "8d5de948e213f904"
-      ],
-      "category": "科技与 AI",
-      "title": "限制AI芯片出口新法案对中美意味着什么"
     },
     {
       "id": "event-99590e21a5aa2ea5",
@@ -51944,15 +51876,6 @@
       ],
       "category": "国际政治",
       "title": "厄尔尼诺现象预计于明年1月达到峰值"
-    },
-    {
-      "id": "event-7cc90ea7a0d81ce4",
-      "lead_id": "7cc90ea7a0d81ce4",
-      "article_ids": [
-        "7cc90ea7a0d81ce4"
-      ],
-      "category": "国际政治",
-      "title": "特朗普2500万美元买下美国红十字会大楼交易内幕"
     },
     {
       "id": "event-e014d07276bc6733",
@@ -52094,99 +52017,48 @@
   ],
   "briefing": [
     {
-      "event_id": "event-ca32266bb062d26d",
-      "article_id": "ca32266bb062d26d",
-      "title": "俄罗斯轰炸乌克兰致至少15人死亡，距圣诞停火仅数小时",
-      "summary": "莫斯科与基辅商定的三次48小时停火中的首次原定周三午夜至周四开始。",
+      "event_id": "event-semantic-6e8d46ea70d69363",
+      "article_id": "b5e7564c25104be5",
       "category": "国际政治",
+      "title": "俄罗斯在圣诞停火前对乌克兰发动大规模导弹和无人机袭击",
+      "summary": "俄罗斯在48小时圣诞停火前向乌克兰发射了一系列弹道导弹。",
       "selection": {
-        "impact": "停火前俄军大规模袭击致多名平民死亡，直接影响停火进程",
-        "independent_sources": 2,
-        "social_heat": "unavailable"
+        "impact": "国际安全",
+        "independent_sources": 12,
+        "recent_days": 2,
+        "social_heat": "unavailable",
+        "basis": "ai_shortlist",
+        "reason": "圣诞停火前俄仍袭乌，显示停火前景与谈判空间仍不确定"
       }
     },
     {
-      "event_id": "event-9ed69b7da03d977f",
-      "article_id": "9ed69b7da03d977f",
-      "title": "法国将2027年总统选举提前一周",
-      "summary": "接替马克龙总统的竞选呈碎片化，已有30多名候选人。",
-      "category": "国际政治",
+      "event_id": "event-semantic-0a7d031c76ed7bb0",
+      "article_id": "aa534b70418d6ce1",
+      "category": "经济与投资",
+      "title": "美国国会通过限制对华AI芯片及设备出口法案",
+      "summary": "该法案可能放缓中国半导体企业扩张，同时减轻美国美光及韩国三星、SK海力士的竞争压力。",
       "selection": {
-        "impact": "法国提前总统选举日期，影响欧洲政治日程与竞选格局",
-        "independent_sources": 5,
-        "social_heat": "unavailable"
+        "impact": "战争与外交进展",
+        "independent_sources": 4,
+        "recent_days": 2,
+        "social_heat": "unavailable",
+        "basis": "ai_shortlist",
+        "reason": "新芯片法案或放缓中国半导体扩张并重塑美韩供应商竞争"
       }
     },
     {
-      "event_id": "event-e44e891087753643",
+      "event_id": "event-semantic-eb2a1e19e1eb373c",
       "article_id": "e44e891087753643",
-      "title": "美中延长关税休战至7月",
+      "category": "经济与投资",
+      "title": "美中同意延长釜山协议及关税休战六个月",
       "summary": "美国财政部长斯科特·贝森特表示，此举旨在“在我们寻求重建关键产业之际，避免对经济造成可避免的干扰”。",
-      "category": "经济与投资",
       "selection": {
-        "impact": "美中延长关税休战影响全球经济与供应链稳定",
-        "independent_sources": 1,
-        "social_heat": "unavailable"
-      }
-    },
-    {
-      "event_id": "event-58e30b153c498923",
-      "article_id": "58e30b153c498923",
-      "title": "欧盟和荷兰反对美国新芯片限制",
-      "summary": "欧盟对美国限制向中国等被视为对手国家出售半导体制造设备的新立法表示遗憾。",
-      "category": "科技与 AI",
-      "selection": {
-        "impact": "美国芯片限制引发欧盟荷兰反对，科技战波及盟友关系",
-        "independent_sources": 1,
-        "social_heat": "unavailable"
-      }
-    },
-    {
-      "event_id": "event-e014d07276bc6733",
-      "article_id": "e014d07276bc6733",
-      "title": "美国国会通过法案，禁止预测市场对战争和死亡下注",
-      "summary": "众议院通过两党“死亡下注法案”，禁止受联邦监管的预测市场列出涉及恐怖主义、暗杀或战争的合约。",
-      "category": "国际政治",
-      "selection": {
-        "impact": "美国立法禁止预测市场对战争死亡下注，涉及金融与伦理监管",
-        "independent_sources": 1,
-        "social_heat": "unavailable"
-      }
-    },
-    {
-      "event_id": "event-61f564cd0a186d6c",
-      "article_id": "61f564cd0a186d6c",
-      "title": "特朗普称暂无袭击伊朗计划后油价下跌",
-      "summary": "布伦特原油跌约3%至每桶91.01美元，结束五日连涨，并预计2027年进一步下跌。",
-      "category": "经济与投资",
-      "selection": {
-        "impact": "油价因美伊局势缓和下跌，影响全球能源市场预期",
-        "independent_sources": 1,
-        "social_heat": "unavailable"
-      }
-    },
-    {
-      "event_id": "event-fe862cb1c26b48c9",
-      "article_id": "fe862cb1c26b48c9",
-      "title": "肯尼亚在42天无新增病例后宣布埃博拉疫情结束",
-      "summary": "肯尼亚政府在最后一名患者出院后42天无新增感染后于周三宣布该国无埃博拉，疫情始于10月一名感染者经乌干达自刚果民主共和国入境。",
-      "category": "国际政治",
-      "selection": {
-        "impact": "肯尼亚宣布埃博拉疫情结束，是重大公共卫生进展",
-        "independent_sources": 5,
-        "social_heat": "unavailable"
-      }
-    },
-    {
-      "event_id": "event-b047d8c9dbcc9835",
-      "article_id": "b047d8c9dbcc9835",
-      "title": "克林特·伊斯特伍德去世 享年96岁",
-      "summary": "无论骑马还是步行、扮演牛仔、独行警察还是普通公民，克林特·伊斯特伍德凭一系列令人难忘的角色成为好莱坞偶像。",
-      "category": "社会与文化",
-      "selection": {
-        "impact": "好莱坞标志性人物去世，具有广泛文化影响",
-        "independent_sources": 11,
-        "social_heat": "unavailable"
+        "impact": "全球经贸",
+        "independent_sources": 2,
+        "recent_days": 1,
+        "social_heat": "unavailable",
+        "basis": "ai_shortlist",
+        "reason": "中美关税休战延至7月，短期缓和贸易摩擦但不消除不确定性"
       }
     }
   ],
@@ -52232,5 +52104,9 @@
       "全球": 668
     }
   },
-  "reading_minutes": 197
+  "reading_minutes": 196,
+  "revision": 1,
+  "revision_note": "首次出版",
+  "published_at": "2026-12-25T02:59:38.276594+00:00",
+  "content_hash": "a77487b4b6a64a06a68985faa7cc217df963fcb13a36120ff8bc7c0a2b2bbabe"
 }
