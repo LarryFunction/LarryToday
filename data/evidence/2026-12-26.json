@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-26",
+  "checked_at": "2026-12-26T02:59:00.882322+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "芬兰领空疑似俄罗斯导弹被击落及召见俄大使",
+      "article_ids": [
+        "ec23cea6c004c10b",
+        "965f57984a53baab",
+        "82cf204de5a624f8",
+        "459a03555a8cf8af",
+        "445b69355221e0a5",
+        "4054ed467357b657",
+        "a697d524f6da7ed0",
+        "0e064c109070dd5f",
+        "1d8b3f52f7026ad3"
+      ],
+      "priority_score": 41,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Nato bolster defences suspected Russian missile shot down over Finland official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "教宗利奥十四世发表圣诞节讲话与祝福",
+      "article_ids": [
+        "53118a92b0c3f900",
+        "66319d769b4e2c59",
+        "133392b9d0b4e85b",
+        "ccd31c0b7c0b8ceb",
+        "dd88f4d6545e2b68",
+        "22ed20b63dc563a3",
+        "2ac0cbac9f9d434b",
+        "b7109aef09426246"
+      ],
+      "priority_score": 32,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Pope prays Gaza Sudan Ukraine Christmas blessing official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "特朗普称将在未来几周决定是否对古巴采取军事行动",
+      "article_ids": [
+        "78417bc3cc1d2d74",
+        "2648066d6b880567",
+        "a1e84bc9104f0fde",
+        "57dd160ec91bb2b9",
+        "6157c7a89c2cb98a"
+      ],
+      "priority_score": 28,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Trump refuses rule out military action against Cuba official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 11,
+  "attempts": 1
+}
