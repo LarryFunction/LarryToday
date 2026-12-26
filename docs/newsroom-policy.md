@@ -20,6 +20,8 @@
 
 ## GitHub 上的 X 采集
 
+首次配置、费用控制、状态排查和停用步骤见 [X 采集启用指南](x-collection-guide.md)。
+
 1. 在 [X 开发者控制台](https://console.x.com/) 创建应用，获取只读公开信息所需的 Bearer Token。先确认[计费与支出上限](https://docs.x.com/x-api/getting-started/pricing)。每期只查询截稿前 24 小时，每个账号每次最多三页，每页最多 100 条。
 2. 检查 `config/social.json`。只有 `official_site_linked` 或 `manually_verified` 的账号会进入采集。请先核实账号身份并记录依据。单个账号可设 `enabled` 为 `false`。GitHub 采集在内存中匹配新闻与原创帖子，只给报道保存相关账号数，不公开帖子正文。对相似标题及之前两天的相关报道取账号数最大值，避免重复相加。作者通讯继续单独展示。
 3. 进入仓库 Settings → Secrets and variables → Actions。在 Secrets 创建仓库密钥 `X_BEARER_TOKEN`，只填令牌原文。在 Variables 创建仓库变量 `X_COLLECTION_ENABLED` 并填 `true`。令牌不能放入普通变量、源码或日志。将变量改为 `false` 即可停用后续采集。
