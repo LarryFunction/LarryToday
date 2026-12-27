@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-27",
+  "checked_at": "2026-12-27T02:27:26.362676+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "圣诞停火结束后基辅遭导弹袭击",
+      "article_ids": [
+        "7784cd4d137bd583",
+        "87a85563c61d8931",
+        "52f64a74a5ba878e",
+        "d1e143f3cc9cdcb9",
+        "f9b623171fa8e37a",
+        "de2a15641b8a827d",
+        "c5acf91ee62786d3",
+        "562ca3a03a8d7918",
+        "81d9a1839cca778f",
+        "0b264f9911c2656f",
+        "37f86d80ef462b36",
+        "a6720ac0617e96a7",
+        "17f3f36e944695eb"
+      ],
+      "priority_score": 44,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Russian strikes Kyiv kill wound Christmas ceasefire ends official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "以色列称在黎巴嫩打击真主党高级官员",
+      "article_ids": [
+        "c0064713c6af3c9c",
+        "ae5733f0cc6198e1",
+        "9d98beadc77d4d9a",
+        "06e391760a9fc8b3",
+        "91492ed3c6b59174",
+        "5a112841b473735b"
+      ],
+      "priority_score": 32,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Israel killed Hezbollah chief staff Lebanon official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "巴西圣卡塔琳娜州养老院圣诞夜火灾致至少14人死亡",
+      "article_ids": [
+        "286b91cddd371725",
+        "7e6e61d111f50fcd",
+        "35053f66e614e4f4",
+        "46fd93d8e7105cd8",
+        "c4a45fa2f59c6843",
+        "7a41aeb86a3b0b7f",
+        "43d93bc783d6e7b0"
+      ],
+      "priority_score": 28,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Brazil retirement home fire kills least Christmas Day official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 10,
+  "attempts": 1
+}
