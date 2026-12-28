@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-28",
+  "checked_at": "2026-12-28T02:47:58.546574+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "塞尔维亚举行总统选举，学生运动候选人宣布胜选",
+      "article_ids": [
+        "439c1eebe0865966",
+        "b33b5d6d167b9ad1",
+        "0c3380657a6970db",
+        "05ad5f7d18113cce",
+        "3f73da3aab01ebd2",
+        "92ddef62bfe9ce56",
+        "d0c2c0989a822fbf",
+        "2de33ea65397a686",
+        "7e5dc415986556de",
+        "c5ea8dde176eb87b",
+        "451b01a7be82b7aa",
+        "cc0d50d071aa8a1b",
+        "4dee2b79b8c6a7e6",
+        "470ead3d9014b0cc",
+        "5386d78c455a5856"
+      ],
+      "priority_score": 44,
+      "materials": [],
+      "searches": [
+        {
+          "query": "El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 7
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "以色列击杀真主党指挥官比拉勒·阿布·伊萨",
+      "article_ids": [
+        "8ba70e1b70613117",
+        "c6caf96f59b1a341",
+        "46216ceac0217e37",
+        "7cacabe01b6cc062",
+        "c1b19ba6455e5cb5",
+        "aef19c280c0c6ddd",
+        "ca909dad8445b52b"
+      ],
+      "priority_score": 36,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Hezbol entierra en medio de una demostraci n de fuerza su jefe militar asesinado por Israel official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 7
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "特拉维夫反政府抗议冲突",
+      "article_ids": [
+        "2cf5927b6a4f2af0",
+        "aa9aabce3dcc3b47",
+        "363658ed5872c724",
+        "01264d19d88a5936",
+        "e986c20bd5d1efc5",
+        "8e1b2934f3589539",
+        "e591ec408815bb45",
+        "9d172b49c1aac7ab",
+        "0d4c43c985cde976",
+        "1f601130de8e6507",
+        "568db386d12ddebd"
+      ],
+      "priority_score": 35,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Israel's Eisenkot vows firm hand' violent protests other Middle East news official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 10,
+  "attempts": 1
+}
