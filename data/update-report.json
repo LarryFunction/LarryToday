@@ -5,9 +5,9 @@
   "failed_sources": 3,
   "ai_stages": {
     "edit": {
-      "calls": 39,
-      "prompt_tokens": 27766,
-      "completion_tokens": 14580
+      "calls": 2,
+      "prompt_tokens": 449,
+      "completion_tokens": 290
     }
   },
   "budget_exhausted": false,
@@ -23,17 +23,17 @@
   "ai_country_decisions": 0,
   "cached": 0,
   "enriched": 0,
-  "basic_translated": 216,
-  "basic_cached": 10,
+  "basic_translated": 0,
+  "basic_cached": 324,
   "failed": 0,
   "remaining": 3,
-  "accounted_tokens": 42346,
+  "accounted_tokens": 51086,
   "token_budget": 500000,
-  "planned_tokens": 140000,
+  "planned_tokens": 60000,
   "morning_selected": null,
-  "prompt_tokens": 27766,
-  "completion_tokens": 14580,
+  "prompt_tokens": 449,
+  "completion_tokens": 290,
   "missing_usage": 0,
   "reasoning_tokens": 0,
-  "finished_at": "2026-12-29T04:38:44.958292+00:00"
+  "finished_at": "2026-12-29T07:52:34.603739+00:00"
 }
