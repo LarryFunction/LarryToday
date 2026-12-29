@@ -1,5 +1,47 @@
 [
   {
+    "id": "c7fb6465f32a2a2c",
+    "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-28T16:01:03+00:00",
+    "feed_excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Lenny Rachitsky"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
+    "id": "6a2229e6afe471d7",
+    "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+    "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-28T13:02:52+00:00",
+    "feed_excerpt": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Claire Vo"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
     "id": "585842aaab0ab4da",
     "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
     "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
@@ -369,48 +411,6 @@
     "date_precision": "timestamp",
     "authors": [
       "Yue Zhao"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
-    "id": "f9ea762ec3f129bf",
-    "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-30T16:02:00+00:00",
-    "feed_excerpt": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Lenny Rachitsky"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
-    "id": "84fdaa7ff5403b19",
-    "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-    "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-11-30T13:04:13+00:00",
-    "feed_excerpt": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Claire Vo"
     ],
     "source_name": "Lenny's Newsletter",
     "publisher_family": "lenny",

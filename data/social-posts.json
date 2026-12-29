@@ -21,27 +21,6 @@
     "section": "业界声音"
   },
   {
-    "id": "eb351e2a25903df0",
-    "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-    "source_id": "lenny-newsletter",
-    "category": "科技与 AI",
-    "published_at": "2026-12-14T16:01:57+00:00",
-    "feed_excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-    "summary": "",
-    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
-    "date_precision": "timestamp",
-    "authors": [
-      "Lenny Rachitsky"
-    ],
-    "source_name": "Lenny's Newsletter",
-    "publisher_family": "lenny",
-    "source_region": "美国",
-    "source_kind": "opinion",
-    "content_type": "观点",
-    "section": "业界声音"
-  },
-  {
     "id": "1d39c9ee4e4d834d",
     "title": "I want your feedback",
     "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
@@ -154,6 +133,48 @@
     "category": "科技与 AI",
     "published_at": "2026-12-23T13:02:43+00:00",
     "feed_excerpt": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Claire Vo"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
+    "id": "c7fb6465f32a2a2c",
+    "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-28T16:01:03+00:00",
+    "feed_excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+    "summary": "",
+    "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
+    "date_precision": "timestamp",
+    "authors": [
+      "Lenny Rachitsky"
+    ],
+    "source_name": "Lenny's Newsletter",
+    "publisher_family": "lenny",
+    "source_region": "美国",
+    "source_kind": "opinion",
+    "content_type": "观点",
+    "section": "业界声音"
+  },
+  {
+    "id": "6a2229e6afe471d7",
+    "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+    "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+    "source_id": "lenny-newsletter",
+    "category": "科技与 AI",
+    "published_at": "2026-12-28T13:02:52+00:00",
+    "feed_excerpt": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
     "summary": "",
     "verification": "作者博客/通讯 · 个人观点 · 未独立核验",
     "date_precision": "timestamp",
