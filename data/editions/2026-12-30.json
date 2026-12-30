@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T03:31:49.370546+00:00",
+  "updated_at": "2026-12-30T07:21:03.514251+00:00",
   "mode": "live",
   "sources_status": [
     {
@@ -649,40 +649,52 @@
   ],
   "comparisons": [],
   "ai_status": {
-    "state": "partial",
+    "state": "complete",
     "model": "deepseek-flash",
-    "enriched": 0,
+    "enriched": 6,
     "cached": 0,
     "failed": 0,
-    "reviewed": 0,
-    "budget_exhausted": false,
-    "processed_at": "2026-12-30T03:26:00.838349+00:00",
-    "basic_translated": 828,
-    "basic_cached": 10,
-    "planned_tokens": 360000,
+    "reviewed": 6,
+    "budget_exhausted": true,
+    "processed_at": "2026-12-30T07:19:51.482814+00:00",
+    "basic_translated": 3,
+    "basic_cached": 930,
+    "planned_tokens": 60000,
+    "semantic_event_groups": 33,
+    "morning_selected": 3,
     "comparison_candidates": 12,
     "comparison_cached": 0,
     "comparison_state": "partial",
-    "remaining": 3,
-    "detailed_remaining": 943,
+    "remaining": 0,
+    "detailed_remaining": 937,
     "usage": {
-      "calls": 148,
+      "calls": 14,
       "retries": 0,
-      "prompt_tokens": 135194,
-      "completion_tokens": 58451,
+      "prompt_tokens": 36941,
+      "completion_tokens": 14713,
       "missing_usage": 0,
       "reasoning_tokens": 0,
       "stages": {
         "edit": {
-          "calls": 148,
-          "prompt_tokens": 135194,
-          "completion_tokens": 58451
+          "calls": 12,
+          "prompt_tokens": 33081,
+          "completion_tokens": 13705
+        },
+        "morning": {
+          "calls": 1,
+          "prompt_tokens": 1620,
+          "completion_tokens": 145
+        },
+        "review": {
+          "calls": 1,
+          "prompt_tokens": 2240,
+          "completion_tokens": 863
         }
       }
     },
     "token_budget": 500000,
-    "accounted_tokens": 195110,
-    "opening_daily_usage": 1465,
+    "accounted_tokens": 248230,
+    "opening_daily_usage": 196576,
     "budget_basis": "UTF-8 bytes + framing + max output reserved before every attempt; settled from provider usage when available; unknown attempts retain reservation. Not a billing guarantee."
   },
   "social_posts": [],
@@ -759,7 +771,12 @@
       "section": "本期新闻",
       "title_zh": "教宗收到意外礼物：一只小狗",
       "summary_zh": "匿名捐赠者将一只6个月大的松狮犬送给教宗利奥十四世，梵蒂冈称将由整个教宗府饲养。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6c91343813cd3d05",
+        "title": "教宗利奥接收松狮犬幼犬马克斯作为礼物",
+        "evidence": "匿名捐赠者将一只6个月大的松狮犬送给教宗利奥十四世"
+      }
     },
     {
       "id": "e004d450e4d9d6ce",
@@ -797,7 +814,12 @@
       "section": "本期新闻",
       "title_zh": "联合国安理会紧急会议上美国对古巴的打击遭到普遍批评",
       "summary_zh": "仅据标题：联合国安理会紧急会议上美国对古巴的打击遭到普遍批评",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f880656da4dddf13",
+        "title": "美国空袭古巴后联合国安理会召开紧急会议",
+        "evidence": "联合国安理会紧急会议上美国对古巴的打击遭到普遍批评"
+      }
     },
     {
       "id": "bdbc61b3dee5efbe",
@@ -832,7 +854,12 @@
       "section": "本期新闻",
       "title_zh": "中方在安理会强烈谴责美国军事打击古巴",
       "summary_zh": "中新社联合国12月29日电 联合国安理会29日举行古巴局势紧急公开会。中国常驻联合国代表傅聪在会上发言，强烈谴责美国对古巴发动军事打击。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-392ce1346a7914fd",
+        "title": "美国对古巴实施军事打击后多国表态与联合国安理会紧急会议",
+        "evidence": "联合国安理会29日举行古巴局势紧急公开会。中国常驻联合国代表傅聪在会上发言，强烈谴责美国对古巴发动军事打击"
+      }
     },
     {
       "id": "e036508a012fa2fc",
@@ -980,7 +1007,12 @@
       "section": "本期新闻",
       "title_zh": "尼日利亚超载卡车撞车事故造成至少41人死亡",
       "summary_zh": "事故发生在周一早上，一辆载有112名乘客的卡车失控。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-ac3d00b2a83afb9f",
+        "title": "尼日利亚中部超载卡车事故",
+        "evidence": "尼日利亚超载卡车撞车事故造成至少41人死亡"
+      }
     },
     {
       "id": "b47b6dbd95f2633f",
@@ -1297,21 +1329,39 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
-        "国际事务"
+        "古巴",
+        "美国",
+        "全民战争",
+        "哈瓦那"
       ],
       "geography": {
-        "kind": "single",
-        "code": "CU",
-        "label": "古巴",
+        "kind": "pair",
+        "code": "CU / US",
+        "label": "古巴 / 美国",
         "countries": [
-          "CU"
+          "CU",
+          "US"
         ],
-        "basis": "标题或摘要明确提及；不代表国家立场"
+        "basis": "AI 根据标题与摘要识别，附原始材料依据"
       },
       "section": "本期新闻",
-      "title_zh": "哈瓦那是否会援引古巴“全民战争”学说？",
-      "summary_zh": "美国袭击哈瓦那后，这一将每位公民视为保卫者的学说重新成为古巴政策核心。",
-      "ai_level": "basic_translation"
+      "title_zh": "哈瓦那会否援引古巴“全民战争”学说？",
+      "summary_zh": "据该报道，在美国对哈瓦那实施打击后，一项将每名公民视为捍卫者的学说重新回到古巴政策中心。",
+      "ai_level": "basic_translation",
+      "title_en": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "country_mentions": [
+        {
+          "code": "CU",
+          "evidence": "Cuba’s ‘War of the Whole People’ doctrine"
+        },
+        {
+          "code": "US",
+          "evidence": "After US strikes on Havana"
+        }
+      ],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "reviewed"
     },
     {
       "id": "f76914b580038f39",
@@ -1388,7 +1438,12 @@
       "section": "本期新闻",
       "title_zh": "联合国安理会成员谴责袭击古巴，美国遭孤立",
       "summary_zh": "紧急会议上，盟友与其他世界大国谴责对哈瓦那的袭击违反国际法，并要求出示证据。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f880656da4dddf13",
+        "title": "美国空袭古巴后联合国安理会召开紧急会议",
+        "evidence": "联合国安理会成员谴责袭击古巴，美国遭孤立"
+      }
     },
     {
       "id": "615b7e99e93ef8fb",
@@ -1492,7 +1547,12 @@
       "section": "本期新闻",
       "title_zh": "古巴人谈美国打击事件后的焦虑与担忧",
       "summary_zh": "美国对哈瓦那一处造船厂的打击令古巴人对接下来会发生什么感到不确定。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e269998ac99e0456",
+        "title": "美国对哈瓦那造船厂打击后古巴民众反应",
+        "evidence": "美国对哈瓦那一处造船厂的打击令古巴人对接下来会发生什么感到不确定"
+      }
     },
     {
       "id": "a4c63c65b6634a7a",
@@ -1527,7 +1587,12 @@
       "section": "本期新闻",
       "title_zh": "马斯克、奥尔特曼、扎克伯格等将就AI安全赴国会作证",
       "summary_zh": "民主党主导的新一届众议院将首次举行重大听证会，议员们定于2月就AI安全质询科技高管。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-be342ab44688db2e",
+        "title": "马斯克、奥尔特曼等AI负责人将赴美国会就AI安全作证",
+        "evidence": "议员们定于2月就AI安全质询科技高管。"
+      }
     },
     {
       "id": "f24e5c24595ab330",
@@ -1773,7 +1838,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普攻击古巴意欲何为？",
       "summary_zh": "DW分析美国攻击古巴后华盛顿与哈瓦那冲突新阶段中特朗普的目标，并评估谈判解决的可能性。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8b70739884289222",
+        "title": "分析美国攻击古巴的动机与谈判前景",
+        "evidence": "DW分析美国攻击古巴后华盛顿与哈瓦那冲突新阶段中特朗普的目标"
+      }
     },
     {
       "id": "ce64479b15388b2d",
@@ -1811,7 +1881,12 @@
       "section": "本期新闻",
       "title_zh": "宇航员第三次太空行走修复国际空间站冷却系统",
       "summary_zh": "美国宇航员梅农与加拿大宇航员库特里克用时6小时27分钟完成冷却回路修复。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e9ee838aefd23c20",
+        "title": "国际空间站冷却系统太空行走修复",
+        "evidence": "宇航员第三次太空行走修复国际空间站冷却系统"
+      }
     },
     {
       "id": "61263f43d09f7edb",
@@ -1877,7 +1952,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普为何此刻攻击古巴？",
       "summary_zh": "西方盟友称美国此次打击违反国际法。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8b70739884289222",
+        "title": "分析美国攻击古巴的动机与谈判前景",
+        "evidence": "西方盟友称美国此次打击违反国际法"
+      }
     },
     {
       "id": "092791fd777e9bba",
@@ -2025,7 +2105,12 @@
       "section": "本期新闻",
       "title_zh": "法国与英国在联合国就古巴袭击罕见与北约盟友美国决裂",
       "summary_zh": "联合国安理会显露跨大西洋分歧：英法拒绝支持美国袭击古巴，中俄谴责该袭击。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1c84eeb7ebb08cf6",
+        "title": "联合国安理会就美国打击古巴召开紧急会议",
+        "evidence": "联合国安理会显露跨大西洋分歧：英法拒绝支持美国袭击古巴，中俄谴责该袭击。"
+      }
     },
     {
       "id": "ce527113c4a16177",
@@ -2062,7 +2147,12 @@
       "section": "本期新闻",
       "title_zh": "杰弗里斯和新任民主党人准备就古巴空袭向白宫施压",
       "summary_zh": "民主党将于1月3日掌控两院；特朗普政府对哈瓦那港的空袭引发民主党议员大量批评，党内议员态度坚定。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bb1e1d37a0b9630c",
+        "title": "美国空袭古巴后民主党议员质疑行动合法性",
+        "evidence": "特朗普政府对哈瓦那港的空袭引发民主党议员大量批评"
+      }
     },
     {
       "id": "1c2a9b8d98a405b2",
@@ -2330,7 +2420,8 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
-        "国际事务"
+        "俄乌战争",
+        "战俘交换"
       ],
       "geography": {
         "kind": "pair",
@@ -2340,12 +2431,31 @@
           "RU",
           "UA"
         ],
-        "basis": "标题或摘要明确提及；不代表国家立场"
+        "basis": "AI 根据标题与摘要识别，附原始材料依据"
       },
       "section": "本期新闻",
-      "title_zh": "俄乌将于12月30日至31日交换1,400名战俘",
-      "summary_zh": "俄乌将完成近五年战争以来最大规模战俘交换。",
-      "ai_level": "basic_translation"
+      "title_zh": "俄乌将于12月30日至31日交换1400名战俘",
+      "summary_zh": "据该报道，俄罗斯与乌克兰将完成近五年战争以来规模最大的一次战俘交换。",
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f0dcb150804e01a8",
+        "title": "俄乌计划12月30日至31日交换1400名战俘",
+        "evidence": "俄乌将于12月30日至31日交换1,400名战俘"
+      },
+      "title_en": "Russia, Ukraine to exchange 1,400 prisoners of war on Dec 30 to 31",
+      "country_mentions": [
+        {
+          "code": "RU",
+          "evidence": "Russia and Ukraine will complete"
+        },
+        {
+          "code": "UA",
+          "evidence": "Russia and Ukraine will complete"
+        }
+      ],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "reviewed"
     },
     {
       "id": "dfac1255eed6d62b",
@@ -2384,7 +2494,12 @@
       "section": "本期新闻",
       "title_zh": "台湾驳斥特朗普称该岛属于中国的说法",
       "summary_zh": "台湾驳斥美国总统特朗普多次暗示这一自治岛屿属于中国的说法。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-9fac5958a6efa2b3",
+        "title": "特朗普涉台湾地位言论及台湾方面回应",
+        "evidence": "台湾驳斥美国总统特朗普多次暗示这一自治岛屿属于中国的说法"
+      }
     },
     {
       "id": "5deced8867d26bea",
@@ -2456,7 +2571,12 @@
       "section": "本期新闻",
       "title_zh": "普京就导弹飞越芬兰道歉：目前所知情况",
       "summary_zh": "一枚被击落的导弹及普京罕见道歉在欧洲紧张之际令芬兰不安。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7520f72867e188a2",
+        "title": "俄罗斯导弹误入芬兰领空，普京向芬兰致歉",
+        "evidence": "普京就导弹飞越芬兰道歉"
+      }
     },
     {
       "id": "f02ea5bc92c64627",
@@ -2600,7 +2720,12 @@
       "section": "本期新闻",
       "title_zh": "联合国展现特朗普在袭击古巴问题上的国际孤立",
       "summary_zh": "在美国军事行动后紧急召集的安理会会议上，绝大多数与会者批评该行动违反合法性。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f880656da4dddf13",
+        "title": "美国空袭古巴后联合国安理会召开紧急会议",
+        "evidence": "联合国展现特朗普在袭击古巴问题上的国际孤立"
+      }
     },
     {
       "id": "a8defdf51689e3b9",
@@ -2636,7 +2761,12 @@
       "section": "本期新闻",
       "title_zh": "谷歌称攻击者窃取两个Gemini人工智能模型的代码",
       "summary_zh": "这是首次有大型AI开发者确认其专有代码被外部人员窃取。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1bb54e1814695d89",
+        "title": "谷歌称黑客窃取两个Gemini AI模型部分代码",
+        "evidence": "谷歌称攻击者窃取两个Gemini人工智能模型的代码"
+      }
     },
     {
       "id": "d25408793c460267",
@@ -2671,7 +2801,18 @@
       "section": "本期新闻",
       "title_zh": "西班牙议员将于1月12日至13日辩论投票选举新右翼首相",
       "summary_zh": "极右翼Vox掌握阿尔贝托·努涅斯·费霍上台的关键，1月12日至13日投票前组阁谈判仍未解决。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-61e0352aa3bee29a",
+        "title": "西班牙国王费利佩六世请费霍组阁并确定就职投票日期",
+        "evidence": "西班牙议员将于1月12日至13日辩论投票选举新右翼首相"
+      },
+      "editorial_pick": {
+        "order": 1,
+        "reason": "西班牙极右翼或借组阁进入政府，改变欧洲政治版图",
+        "evidence": "极右翼Vox掌握阿尔贝托·努涅斯·费霍上台的关键",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "bd2982694290745b",
@@ -2706,7 +2847,12 @@
       "section": "本期新闻",
       "title_zh": "安理会成员就美国袭击古巴与国际法问题交锋",
       "summary_zh": "中国和俄罗斯等成员警告，美国对古巴的袭击正在破坏国际秩序。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f880656da4dddf13",
+        "title": "美国空袭古巴后联合国安理会召开紧急会议",
+        "evidence": "安理会成员就美国袭击古巴与国际法问题交锋"
+      }
     },
     {
       "id": "b7ee4328a8ff0cce",
@@ -2745,7 +2891,18 @@
       "section": "本期新闻",
       "title_zh": "借对古巴打击，特朗普再度谋求主导西半球",
       "summary_zh": "特朗普2024年竞选承诺不卷入长期海外冲突，但其政府转而通过打击古巴展示对该地区的主导。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "借对古巴打击，特朗普再度谋求主导西半球"
+      },
+      "editorial_pick": {
+        "order": 0,
+        "reason": "美打击古巴或重塑西半球主导格局，影响地区力量平衡",
+        "evidence": "特朗普再度谋求主导西半球",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "490ea4401af7f1f0",
@@ -2800,7 +2957,9 @@
       "original_category": "经济与投资",
       "content_type": "公告",
       "tags": [
-        "经济观察"
+        "《社区再投资法》",
+        "资产规模门槛",
+        "银行业监管"
       ],
       "geography": {
         "kind": "topic",
@@ -2810,9 +2969,14 @@
         "basis": "主题归属，不推断国家"
       },
       "section": "本期新闻",
-      "title_zh": "各机构发布《社区再投资法》法规下的年度资产规模门槛",
-      "summary_zh": "仅据标题：各机构发布《社区再投资法》法规下的年度资产规模门槛",
-      "ai_level": "basic_translation"
+      "title_zh": "机构发布《社区再投资法》规定下的年度资产规模门槛",
+      "summary_zh": "仅据标题：相关机构发布了《社区再投资法》规定下的年度资产规模门槛。",
+      "ai_level": "basic_translation",
+      "title_en": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "country_mentions": [],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "reviewed"
     },
     {
       "id": "b34702655012ac91",
@@ -2850,7 +3014,12 @@
       "section": "本期新闻",
       "title_zh": "伯纳姆称英国“无法支持”特朗普对古巴的打击，部长们敦促缓和局势",
       "summary_zh": "首相未谴责美国袭击，一位前大使称此举或引发“报复性”回应。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "伯纳姆称英国“无法支持”特朗普对古巴的打击"
+      }
     },
     {
       "id": "da32c2d2fccfa507",
@@ -2924,7 +3093,12 @@
       "section": "本期新闻",
       "title_zh": "古巴警告安理会美国打击威胁地区安全",
       "summary_zh": "古巴周二警告联合国安理会，美国对该岛的军事行动威胁地区和国际安全；华盛顿为打击辩护并指责哈瓦那构建进攻性军事威胁。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f880656da4dddf13",
+        "title": "美国空袭古巴后联合国安理会召开紧急会议",
+        "evidence": "古巴周二警告联合国安理会，美国对该岛的军事行动威胁地区和国际安全"
+      }
     },
     {
       "id": "7870cf9d0f8bafae",
@@ -2999,7 +3173,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯与乌克兰本周将再交换700名战俘",
       "summary_zh": "交换计划于周三进行；此前12月中旬在两天内交换了2000多人，为近五年战争中最大规模。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f0dcb150804e01a8",
+        "title": "俄乌计划12月30日至31日交换1400名战俘",
+        "evidence": "俄罗斯与乌克兰本周将再交换700名战俘"
+      }
     },
     {
       "id": "ccabf67dee7e4764",
@@ -3075,7 +3254,12 @@
       "section": "本期新闻",
       "title_zh": "蒙古国为11岁男孩举行即位仪式，引发中国批评",
       "summary_zh": "藏传佛教领袖遴选是争议激烈的政治议题，中国与达赖喇嘛各执一方。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-108c8f935334a2dd",
+        "title": "蒙古举行11岁男孩即位仪式引发中国批评",
+        "evidence": "蒙古国为11岁男孩举行即位仪式，引发中国批评"
+      }
     },
     {
       "id": "8913508032ed76d3",
@@ -3151,7 +3335,12 @@
       "section": "本期新闻",
       "title_zh": "直接威胁还是借口：美国所称古巴无人机武器库说法是否成立",
       "summary_zh": "美国称打击古巴旨在摧毁构成“直接威胁”的无人机武器库，但专家质疑照片中的无人机是否足以威胁美国本土。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "美国称打击古巴旨在摧毁构成“直接威胁”的无人机武器库，但专家质疑照片中的无人机是否足以威胁美国本土。"
+      }
     },
     {
       "id": "3910e8e752376366",
@@ -3187,7 +3376,12 @@
       "section": "本期新闻",
       "title_zh": "黑客窃取谷歌Gemini AI模型相关代码",
       "summary_zh": "谷歌称黑客在圣诞夜和圣诞节入侵托管Gemini模型的测试环境，窃取Gemini 4 Hydrogen与Gemini 4 Carbon两款最新模型的部分代码副本。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1bb54e1814695d89",
+        "title": "谷歌称黑客窃取两个Gemini AI模型部分代码",
+        "evidence": "谷歌称黑客在圣诞夜和圣诞节入侵托管Gemini模型的测试环境，窃取Gemini 4 Hydrogen与Gemini 4 Carbon两款最新模型的部分代码副本"
+      }
     },
     {
       "id": "31a0fa3d3e88bd61",
@@ -3259,7 +3453,12 @@
       "section": "本期新闻",
       "title_zh": "致命无人机还是“车库实验”？专家质疑美方关于古巴武器的说法",
       "summary_zh": "由于缺乏燃料、零部件和维护，古巴空军和海军大部分停摆，无人机战争的多项进展也随之出现。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "专家质疑美方关于古巴武器的说法"
+      }
     },
     {
       "id": "88f15ac9c732ee70",
@@ -3330,7 +3529,12 @@
       "section": "本期新闻",
       "title_zh": "蒙古让11岁男孩成为新精神领袖，引发中国批评",
       "summary_zh": "藏传佛教领袖选定是中方与达赖喇嘛之间紧密争夺的政治议题。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-108c8f935334a2dd",
+        "title": "蒙古举行11岁男孩即位仪式引发中国批评",
+        "evidence": "蒙古让11岁男孩成为新精神领袖，引发中国批评"
+      }
     },
     {
       "id": "382f77da3ae1e47c",
@@ -3433,7 +3637,12 @@
       "section": "本期新闻",
       "title_zh": "中方指美國軍事打擊古巴威脅拉美及加勒比地區以至世界和平與安全",
       "summary_zh": "中方強烈譴責美國軍事打擊古巴。中國常駐聯合國代表傅聰在安理會古巴局勢緊急公開會議發言時說，美國悍然對古巴發動軍事打擊，侵犯古巴主權，嚴重違反國際法及聯合國憲章宗旨與原則，威脅拉美及加勒比地區、乃至世界的和平與安全。 傅聰說，美國不斷加碼對古巴的封鎖制裁，將古巴列入「支持恐怖主義國家」名單，甚至悍然對古巴動武，事實證明封鎖制裁壓不垮別國人民，圍堵打壓化解不了自身困境，任何以強權取代公理、為一己私利損害別國正當權益的做法，都將受到國際社會共同抵制。 傅聰指中方堅定支持古巴維護國家主權安全與尊嚴，堅決反對任何對古巴的外部干涉，敦促美方正視國際社會的強烈呼聲，立即停止對古巴的軍事行動，防止緊張局勢進一步升級，回到對話合作的正確軌道。 他又說中方敦促美方立即停止對古巴的封鎖制裁和脅迫施壓，將古巴從「支持恐怖主義國家」名單中刪除，停止侵犯古巴人民的生存權與發展權。 編輯：羅宇光",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-392ce1346a7914fd",
+        "title": "美国对古巴实施军事打击后多国表态与联合国安理会紧急会议",
+        "evidence": "中方強烈譴責美國軍事打擊古巴。中國常駐聯合國代表傅聰在安理會古巴局勢緊急公開會議發言時說"
+      }
     },
     {
       "id": "e2df6505f771c471",
@@ -3614,7 +3823,12 @@
       "section": "本期新闻",
       "title_zh": "谷歌称黑客在圣诞节窃取其最新AI模型代码",
       "summary_zh": "谷歌表示攻击者获取了11月发布的Gemini 4 Hydrogen和Carbon的材料。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1bb54e1814695d89",
+        "title": "谷歌称黑客窃取两个Gemini AI模型部分代码",
+        "evidence": "谷歌表示攻击者获取了11月发布的Gemini 4 Hydrogen和Carbon的材料"
+      }
     },
     {
       "id": "f523b9569cd2d876",
@@ -3873,7 +4087,12 @@
       "section": "本期新闻",
       "title_zh": "美国打击古巴：现代以来“前所未有”的升级",
       "summary_zh": "美国周一黎明前空袭古巴首都一处海军船坞，称针对导弹与无人机项目；特朗普称该项目对美国本土构成“直接威胁”但未提供证据。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "美国周一黎明前空袭古巴首都一处海军船坞，称针对导弹与无人机项目"
+      }
     },
     {
       "id": "81801566f630ee0d",
@@ -3912,7 +4131,12 @@
       "section": "本期新闻",
       "title_zh": "美国打击古巴的最新进展",
       "summary_zh": "特朗普坚称空袭对挫败威胁是必要的，但他提供的支持其说法的证据很少。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "特朗普坚称空袭对挫败威胁是必要的"
+      }
     },
     {
       "id": "252121be950e0344",
@@ -4058,7 +4282,12 @@
       "section": "本期新闻",
       "title_zh": "古特雷斯再譴責美國軍事打擊古巴 中方促美國停止進一步軍事行動",
       "summary_zh": "聯合國安理會應中國及俄羅斯提請，就古巴局勢召開緊急會議。聯合國秘書長古特雷斯發表講話時再次譴責美國軍事打擊古巴，呼籲相關方不要再採取進一步軍事行動，並保持最大限度克制，避免誤判。 古特雷斯說，古巴人民正面臨嚴重的經濟及人道主義困難，不應再承受軍事對抗擴大的後果，必須確保古巴民眾能獲得食品、藥物、能源及其他基本服務，並盡一切努力避免他們遭受更多苦難。他敦促美古兩國政府保持直接接觸，採取具體措施緩和緊張局勢。 會議開始前，中國常駐聯合國代表傅聰接受央視訪問時說，中方強烈譴責美國對古巴發起的無端攻擊，有關做法嚴重違反國際法，並侵犯古巴主權，中方敦促美國停止任何進一步軍事行動。他又說事件值得全世界及國際社會認真思考，是否放任這種動輒訴諸武力的趨勢繼續下去。 較早時，古巴常駐聯合國代表古斯曼表示，古巴敦促聯合國履行維持國際和平與安全的責任。 編輯：羅宇光",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-392ce1346a7914fd",
+        "title": "美国对古巴实施军事打击后多国表态与联合国安理会紧急会议",
+        "evidence": "聯合國安理會應中國及俄羅斯提請，就古巴局勢召開緊急會議。聯合國秘書長古特雷斯發表講話時再次譴責美國軍事打擊古巴"
+      }
     },
     {
       "id": "8347def0ae45254c",
@@ -4094,7 +4323,12 @@
       "section": "本期新闻",
       "title_zh": "梵蒂冈确认松狮幼犬属于教宗利奥府邸",
       "summary_zh": "梵蒂冈周二确认，白色蓬松的6个月大松狮幼犬Max是送给利奥的礼物，正由教宗府成员照料。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6c91343813cd3d05",
+        "title": "教宗利奥接收松狮犬幼犬马克斯作为礼物",
+        "evidence": "梵蒂冈周二确认，白色蓬松的6个月大松狮幼犬Max是送给利奥的礼物"
+      }
     },
     {
       "id": "aea47d07eab6f3a8",
@@ -4132,7 +4366,12 @@
       "section": "本期新闻",
       "title_zh": "重播：美国空袭古巴后，联合国秘书长呼吁停止军事行动",
       "summary_zh": "联合国秘书长古特雷斯在安理会紧急会议上呼吁各方停止进一步军事行动、保持最大克制，并称法律之力必须战胜武力之法。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-392ce1346a7914fd",
+        "title": "美国对古巴实施军事打击后多国表态与联合国安理会紧急会议",
+        "evidence": "美国空袭古巴后，联合国秘书长呼吁停止军事行动"
+      }
     },
     {
       "id": "f362cc2851decea4",
@@ -4319,7 +4558,12 @@
       "section": "本期新闻",
       "title_zh": "芬兰总统向BBC讲述普京为击落俄罗斯导弹致歉",
       "summary_zh": "亚历山大·斯图布称，普京作出此类道歉“相当罕见”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7520f72867e188a2",
+        "title": "俄罗斯导弹误入芬兰领空，普京向芬兰致歉",
+        "evidence": "芬兰总统向BBC讲述普京为击落俄罗斯导弹致歉"
+      }
     },
     {
       "id": "05b892bc6cfd7085",
@@ -4383,7 +4627,12 @@
       "section": "本期新闻",
       "title_zh": "王毅稱中美只要摒棄成見就可互利共贏 為世界帶來正面預期",
       "summary_zh": "中共中央政治局委員、外長王毅說，今年是中美關係史上具有歷史性、標誌性的年份，從北京到華盛頓，從深圳到邁阿密，兩國元首半年內實現國事互訪，互相出席對方主辦的重要多邊會議，開創中美元首交往新的紀錄。 王毅在國際形勢與中國外交研討會上回顧今年中美關係發展時又說，元首外交是「定盤星」，相互尊重是「穩定錨」，實際行動是「推進器」，只要摒棄成見、正視現實，拿出誠意、排除干擾，就可以在務實合作中互利共贏，在良性競爭中彼此成就，在求同存異中妥處分歧，在累積互信中共築和平，為兩國人民帶來更多福祉、為世界帶來正面預期。 王毅指出，APEC會議期間在國家主席習近平主持下，中俄美元首歷史上首次會晤，是國際關係史上的重大創舉，亦是推動構建新型大國關係的成功實踐。他說應對各種全球挑戰，大國協調合作至關重要，中俄美作為世界主要大國及聯合國安理會常任理事國，對國際和平穩定負有特殊責任。 編輯：羅宇光",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-03e35115ea34a266",
+        "title": "王毅在北京出席2026年国际形势与中国外交研讨会并发表讲话",
+        "evidence": "中共中央政治局委員、外長王毅說，今年是中美關係史上具有歷史性、標誌性的年份"
+      }
     },
     {
       "id": "c9195402cb75163f",
@@ -4422,7 +4671,12 @@
       "section": "本期新闻",
       "title_zh": "美古局势：联合国秘书长警告勿进一步升级",
       "summary_zh": "联合国秘书长古特雷斯在安理会就美国袭击古巴再次谴责军事行动，呼吁双方避免进一步军事行动并充分利用外交渠道。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f880656da4dddf13",
+        "title": "美国空袭古巴后联合国安理会召开紧急会议",
+        "evidence": "联合国秘书长古特雷斯在安理会就美国袭击古巴再次谴责军事行动"
+      }
     },
     {
       "id": "5a1227d34abccc11",
@@ -4525,7 +4779,12 @@
       "section": "本期新闻",
       "title_zh": "王毅稱中國外交七亮點舉世矚目並影響深遠 各領域及方向卓有成效",
       "summary_zh": "中共中央政治局委員、外長王毅在2026年國際形勢與中國外交研討會列出全年外交工作，指出七大亮點舉世矚目，影響深遠。 王毅說七大亮點分別是人類命運共同體建設開拓進取；中美元首四度會晤，確立建設性戰略穩定關係的新定位；APEC深圳會議成果豐碩；中俄美元首會晤史無前例；四大全球倡議落地落實；高水平對外開放惠及世界；「中國之治」贏得世界認可，帶動中國國際影響力實現新躍升。 王毅又說過去一年，中方各領域、各方向的對外工作都卓有成效。他指中方堅持大國正確相處，促進大國良性互動，並堅持睦鄰友好，共同發展、勸和促談、敢鬥善鬥。他強調中方堅定捍衞國家與人民利益，持續反制台獨勢力挑釁，並嚴正捍衞二戰勝利成果，堅決反對日本涉台錯誤言行，與國際社會共同敲響不允許軍國主義陰魂復活的警鐘。 編輯：羅宇光",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-03e35115ea34a266",
+        "title": "王毅在北京出席2026年国际形势与中国外交研讨会并发表讲话",
+        "evidence": "中共中央政治局委員、外長王毅在2026年國際形勢與中國外交研討會列出全年外交工作"
+      }
     },
     {
       "id": "36130514fdf05b14",
@@ -4599,7 +4858,12 @@
       "section": "本期新闻",
       "title_zh": "费霍确定就职投票日期，阿瓦斯卡尔对政府协议留悬念",
       "summary_zh": "人民党领袖费霍将于1月12日和13日接受就职投票，但Vox的阿瓦斯卡尔仅保证投赞成票，暂未承诺其他稳定协议。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-61e0352aa3bee29a",
+        "title": "西班牙国王费利佩六世请费霍组阁并确定就职投票日期",
+        "evidence": "费霍将于1月12日和13日接受就职投票"
+      }
     },
     {
       "id": "916abdb3de92b863",
@@ -4633,7 +4897,12 @@
       "section": "本期新闻",
       "title_zh": "马斯克、奥尔特曼等AI负责人将赴美国会作证",
       "summary_zh": "仅据标题：马斯克、奥尔特曼等AI负责人将赴美国会作证",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-be342ab44688db2e",
+        "title": "马斯克、奥尔特曼等AI负责人将赴美国会就AI安全作证",
+        "evidence": "马斯克、奥尔特曼等AI负责人将赴美国会作证"
+      }
     },
     {
       "id": "53aabcfb0f1a8487",
@@ -4815,7 +5084,12 @@
       "section": "本期新闻",
       "title_zh": "美国与古巴外交官在联合国安理会紧急会议上交锋",
       "summary_zh": "古巴高级外交官拒绝本国对美国本土构成直接威胁的说法，特朗普政府高级官员回应称“我不会接受说教”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f880656da4dddf13",
+        "title": "美国空袭古巴后联合国安理会召开紧急会议",
+        "evidence": "美国与古巴外交官在联合国安理会紧急会议上交锋"
+      }
     },
     {
       "id": "e8c915578ff653c2",
@@ -5000,7 +5274,12 @@
       "section": "本期新闻",
       "title_zh": "真主党借助被推翻的阿萨德政权在叙利亚的武器重建",
       "summary_zh": "《泰晤士报》调查发现，真主党利用阿萨德政权倒台后的遗留物进行重建。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3335f4a81735df2d",
+        "title": "真主党在叙利亚重建武器网络",
+        "evidence": "《泰晤士报》调查发现，真主党利用阿萨德政权倒台后的遗留物进行重建"
+      }
     },
     {
       "id": "bdc3b97165bf918b",
@@ -5068,7 +5347,12 @@
       "section": "本期新闻",
       "title_zh": "普京与古巴国家主席通话",
       "summary_zh": "中新社莫斯科12月29日电 俄罗斯总统普京29日同古巴国家主席迪亚斯-卡内尔通电话，表达了对古巴政府和人民的坚定支持。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-7768b39b35d873fb",
+        "title": "美国对古巴军事打击后古巴国家主席表态及普京通话支持",
+        "evidence": "俄罗斯总统普京29日同古巴国家主席迪亚斯-卡内尔通电话，表达了对古巴政府和人民的坚定支持"
+      }
     },
     {
       "id": "3af30931914fdd3f",
@@ -5246,7 +5530,12 @@
       "section": "本期新闻",
       "title_zh": "孟加拉国：前领导人谢赫·哈西娜“最终寄生”于达卡与德里的双边关系",
       "summary_zh": "南亚专家库格尔曼在《世界报》访谈中分析新德里与达卡紧张关系，并提及前总理未遂返孟事件。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-cbe947280aa9eaa7",
+        "title": "哈西娜返国失败及对印度与孟加拉国关系的影响",
+        "evidence": "前总理未遂返孟事件"
+      }
     },
     {
       "id": "f7fbf22fea969cb0",
@@ -5383,7 +5672,12 @@
       "section": "本期新闻",
       "title_zh": "台湾：特朗普就岛屿地位问题一点一点向中国让步",
       "summary_zh": "文章称，2026年习近平与特朗普多次会面后，特朗普12月数次表示该岛属于中国，与北京所寻求的口径一致。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-9fac5958a6efa2b3",
+        "title": "特朗普涉台湾地位言论及台湾方面回应",
+        "evidence": "特朗普12月数次表示该岛属于中国，与北京所寻求的口径一致"
+      }
     },
     {
       "id": "164e9bc86ead8359",
@@ -5417,7 +5711,12 @@
       "section": "本期新闻",
       "title_zh": "联合国安理会就古巴局势举行紧急会议",
       "summary_zh": "新华社快讯：联合国安理会29日就古巴局势举行紧急会议。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-f880656da4dddf13",
+        "title": "美国空袭古巴后联合国安理会召开紧急会议",
+        "evidence": "联合国安理会29日就古巴局势举行紧急会议。"
+      }
     },
     {
       "id": "c3ee2abfe6855f3c",
@@ -5486,7 +5785,12 @@
       "section": "本期新闻",
       "title_zh": "西班牙国王费利佩六世请保守派领袖费霍组阁",
       "summary_zh": "极右翼Vox党承诺支持后，保守派反对党领袖费霍将出任首相。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-61e0352aa3bee29a",
+        "title": "西班牙国王费利佩六世请费霍组阁并确定就职投票日期",
+        "evidence": "西班牙国王费利佩六世请保守派领袖费霍组阁"
+      }
     },
     {
       "id": "b458c24d69466643",
@@ -5561,7 +5865,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯打击致乌克兰南部受创城市三人死亡",
       "summary_zh": "乌警方称俄方周二袭击扎波罗热致3人死亡、至少8人受伤；此前48小时圣诞停火上周结束，未来两周另有两段停火。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d266000e71147fde",
+        "title": "俄罗斯袭击乌克兰扎波罗热致人员死亡",
+        "evidence": "乌警方称俄方周二袭击扎波罗热致3人死亡、至少8人受伤"
+      }
     },
     {
       "id": "27009ca1352d8ca2",
@@ -5673,7 +5982,18 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯袭击乌克兰扎波罗热致数人死亡，正值第二次节日停火之前",
       "summary_zh": "地区州长 Mykhailo Semikin 周二称，俄无人机和火箭袭击扎波罗热，至少5人死亡，时值三次计划停火中的第二次之前。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d266000e71147fde",
+        "title": "俄罗斯袭击乌克兰扎波罗热致人员死亡",
+        "evidence": "俄罗斯袭击乌克兰扎波罗热致数人死亡，正值第二次节日停火之前"
+      },
+      "editorial_pick": {
+        "order": 2,
+        "reason": "停火间隙的袭击凸显俄乌冲突持续，冲击欧洲安全",
+        "evidence": "俄无人机和火箭袭击扎波罗热，至少5人死亡",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "a057979764da9e2e",
@@ -5814,7 +6134,12 @@
       "section": "本期新闻",
       "title_zh": "西班牙：与极右翼谈判的右翼领袖费霍受命组阁",
       "summary_zh": "费霍的组阁辩论将以极右翼政党Vox的支持为保障（Vox已宣布支持），辩论将于1月12日和13日举行。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-61e0352aa3bee29a",
+        "title": "西班牙国王费利佩六世请费霍组阁并确定就职投票日期",
+        "evidence": "费霍的组阁辩论将以极右翼政党Vox的支持为保障"
+      }
     },
     {
       "id": "93ef6f9b2af8c5dd",
@@ -5847,7 +6172,12 @@
       "section": "本期新闻",
       "title_zh": "谷歌称黑客在数据泄露中窃取两个Gemini AI模型的代码",
       "summary_zh": "仅据标题：谷歌称黑客在数据泄露中窃取两个Gemini AI模型的代码",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1bb54e1814695d89",
+        "title": "谷歌称黑客窃取两个Gemini AI模型部分代码",
+        "evidence": "谷歌称黑客在数据泄露中窃取两个Gemini AI模型的代码"
+      }
     },
     {
       "id": "f26ab47b61913c8a",
@@ -6079,21 +6409,39 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
+        "乌克兰战争",
+        "书信",
+        "节日生活",
         "人工智能"
       ],
       "geography": {
-        "kind": "single",
-        "code": "UA",
-        "label": "乌克兰",
+        "kind": "pair",
+        "code": "UA / FR",
+        "label": "乌克兰 / 法国",
         "countries": [
-          "UA"
+          "UA",
+          "FR"
         ],
-        "basis": "标题或摘要明确提及；不代表国家立场"
+        "basis": "AI 根据标题与摘要识别，附原始材料依据"
       },
       "section": "本期新闻",
-      "title_zh": "通过奥尔加与萨莎的信看乌克兰战争",
-      "summary_zh": "乌克兰姐妹奥尔加与萨莎分居巴黎和基辅，萨莎努力为儿子保留圣诞魔力，奥尔加则请家人讲述节日安排。",
-      "ai_level": "basic_translation"
+      "title_zh": "透过奥尔加与萨莎·库罗夫斯卡的书信看乌克兰战争",
+      "summary_zh": "乌克兰姐妹奥尔加与萨莎·库罗夫斯卡分别居住在巴黎和基辅。萨莎努力为儿子保留圣诞的魔力；奥尔加因无法在乌克兰与家人团聚，请他们讲述自己将如何度过年末节日。",
+      "ai_level": "basic_translation",
+      "title_en": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha",
+      "country_mentions": [
+        {
+          "code": "UA",
+          "evidence": "deux sœurs ukrainiennes"
+        },
+        {
+          "code": "FR",
+          "evidence": "L’une vit à Paris"
+        }
+      ],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "reviewed"
     },
     {
       "id": "f09e42fef5d836c3",
@@ -6164,7 +6512,12 @@
       "section": "本期新闻",
       "title_zh": "真主党有了新的武器走私者，我们与他们见了面",
       "summary_zh": "记者数月间会见紧张的武器交易商和叙利亚被推翻阿萨德政权的愤懑士兵，他们描述了武器藏匿、现金运送和叛乱梦想的地下世界。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3335f4a81735df2d",
+        "title": "真主党在叙利亚重建武器网络",
+        "evidence": "记者数月间会见紧张的武器交易商和叙利亚被推翻阿萨德政权的愤懑士兵"
+      }
     },
     {
       "id": "e5a7922554fce0f0",
@@ -6437,7 +6790,12 @@
       "section": "本期新闻",
       "title_zh": "许多古巴人更担心日常生存而非进一步袭击",
       "summary_zh": "仅据标题：部分人震惊部分人欣喜，但事后哈瓦那民众更关注日常生计。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e269998ac99e0456",
+        "title": "美国对哈瓦那造船厂打击后古巴民众反应",
+        "evidence": "部分人震惊部分人欣喜，但事后哈瓦那民众更关注日常生计"
+      }
     },
     {
       "id": "18e7d5cce09ae32f",
@@ -6576,7 +6934,12 @@
       "section": "本期新闻",
       "title_zh": "高市早苗遭日本政界批评：对美国依附到是非不分的地步",
       "summary_zh": "中新网12月29日电 综合报道，日本首相高市早苗当地时间28日晚在首相官邸接受媒体采访时，回避就美国军事打击古巴一事作出评价，遭到日本日本政界人士批评“对美依附”，“是非不分”。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-981c9d56189df4a0",
+        "title": "日本首相高市早苗回避评价美国打击古巴引发批评",
+        "evidence": "日本首相高市早苗当地时间28日晚在首相官邸接受媒体采访时，回避就美国军事打击古巴一事作出评价，遭到日本日本政界人士批评“对美依附”，“是非不分”。"
+      }
     },
     {
       "id": "1c1cfa6e27125d68",
@@ -6682,7 +7045,12 @@
       "section": "本期新闻",
       "title_zh": "两名宇航员完成第三次太空行走修复国际空间站故障泵",
       "summary_zh": "NASA称，阿尼尔·梅农与约书亚·库特里克周二进行太空行走，第三次尝试修复空间站故障泵。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e9ee838aefd23c20",
+        "title": "国际空间站冷却系统太空行走修复",
+        "evidence": "两名宇航员完成第三次太空行走修复国际空间站故障泵"
+      }
     },
     {
       "id": "635d8d53b279bffd",
@@ -6702,19 +7070,33 @@
       "original_category": "社会与文化",
       "content_type": "新闻",
       "tags": [
-        "社会文化"
+        "春节联欢晚会",
+        "分会场",
+        "中央广播电视总台"
       ],
       "geography": {
-        "kind": "topic",
-        "code": "CULTURE",
-        "label": "社会与文化",
-        "countries": [],
-        "basis": "主题归属，不推断国家"
+        "kind": "single",
+        "code": "CN",
+        "label": "中国",
+        "countries": [
+          "CN"
+        ],
+        "basis": "AI 根据标题与摘要识别，附原始材料依据"
       },
       "section": "本期新闻",
-      "title_zh": "中央广播电视总台《2027年春节联欢晚会》四地分会场发布",
-      "summary_zh": "中新网北京12月29日电 (记者 高凯)12月29日，中央广播电视总台《2027年春节联欢晚会》分会场在京发布。四个分会场分别为：山西太原、江西南昌、广东广州、甘肃敦煌。",
-      "ai_level": "original_chinese"
+      "title_zh": "中央广播电视总台公布2027年春节联欢晚会四地分会场",
+      "summary_zh": "中新网报道，中央广播电视总台在北京发布2027年春节联欢晚会四个分会场：山西太原、江西南昌、广东广州、甘肃敦煌。",
+      "ai_level": "original_chinese",
+      "title_en": "CMG announces four sub-venues for the 2027 Spring Festival Gala",
+      "country_mentions": [
+        {
+          "code": "CN",
+          "evidence": "中新网北京12月29日电"
+        }
+      ],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "reviewed"
     },
     {
       "id": "9936dfc64cd97521",
@@ -6972,7 +7354,12 @@
       "section": "本期新闻",
       "title_zh": "哈西娜返国失败令印度陷入两难",
       "summary_zh": "孟加拉国前总理谢赫·哈西娜试图从印度返国失败，使新德里的盘算受到审视，凸显平衡政治利益与双边关系的挑战。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-cbe947280aa9eaa7",
+        "title": "哈西娜返国失败及对印度与孟加拉国关系的影响",
+        "evidence": "孟加拉国前总理谢赫·哈西娜试图从印度返国失败"
+      }
     },
     {
       "id": "e31469c20abd28fc",
@@ -7006,7 +7393,12 @@
       "section": "本期新闻",
       "title_zh": "尼日利亚一辆超载卡车翻车，41人死亡、71人受伤",
       "summary_zh": "该卡车载有112名乘客，事故于周一发生在该国中部拉帕伊与兰巴塔之间的公路上。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-ac3d00b2a83afb9f",
+        "title": "尼日利亚中部超载卡车事故",
+        "evidence": "尼日利亚一辆超载卡车翻车，41人死亡、71人受伤"
+      }
     },
     {
       "id": "99c615f1b54b997a",
@@ -7044,7 +7436,12 @@
       "section": "本期新闻",
       "title_zh": "美国打击古巴：1960年代以来最重大的军事升级？",
       "summary_zh": "报道称周一美国空袭哈瓦那海军船厂，为1961年猪湾入侵以来最重大的美对古军事行动；佛罗里达大学教授Lilian Guerra受访。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "报道称周一美国空袭哈瓦那海军船厂"
+      }
     },
     {
       "id": "d5445ab2f19c5943",
@@ -7081,7 +7478,12 @@
       "section": "本期新闻",
       "title_zh": "普京罕见近乎致歉，但芬兰领空事件果真是意外吗",
       "summary_zh": "普京致电芬兰总统斯塔布，承认俄巡航导弹进入芬兰领空并对事件表示遗憾，归因于技术故障，报道指另有其他可能解释。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7520f72867e188a2",
+        "title": "俄罗斯导弹误入芬兰领空，普京向芬兰致歉",
+        "evidence": "承认俄巡航导弹进入芬兰领空并对事件表示遗憾"
+      }
     },
     {
       "id": "27e52ef6031f5af4",
@@ -7351,7 +7753,12 @@
       "section": "本期新闻",
       "title_zh": "王毅稱2027年將做大國關係穩定維護者及國家利益捍衛者",
       "summary_zh": "中共中央政治局委員、外交部長王毅在北京出席2026年國際形勢與中國外交研討會開幕式並作主旨發言，表示2026年的中國外交胸懷天下、擔當作為。他盤點全年外交工作，指出中美元首四度會晤，確立建設性戰略穩定關係的新定位；APEC深圳會議成果豐碩，繪就亞太共同體建設的新藍圖；中俄美元首會晤史無前例，塑造大國關係的新範式；四大全球倡議落地落實，開闢引領全球治理的新境界。 他說，中方堅持大國正確相處，促進大國良性互動；堅持睦鄰友好，共建周邊美好家園；堅持共同發展，推動全球南方聯合自強；堅持勸和促談，推動熱點問題政治解決。 王毅強調，2027年他們將以習近平外交思想為指引，以實際行動迎接黨的二十一大勝利召開，將做黨中央外交大政方針的篤行者，全力服務保障元首外交；做大國關係穩定的維護者，積極構築世界總體和平；做全球治理的貢獻者，推動構建更加公正合理的全球治理體系；做開放共贏的引領者，持續促進全球共同增長繁榮；做國家利益的捍衛者，堅定維護國家主權和民族尊嚴；以及做公平正義的守護者，履行好大國應盡責任義務。 編輯：鄭皓璟",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-03e35115ea34a266",
+        "title": "王毅在北京出席2026年国际形势与中国外交研讨会并发表讲话",
+        "evidence": "中共中央政治局委員、外交部長王毅在北京出席2026年國際形勢與中國外交研討會開幕式並作主旨發言"
+      }
     },
     {
       "id": "dc51141fde8b7046",
@@ -7458,7 +7865,12 @@
       "section": "本期新闻",
       "title_zh": "美国在联合国安理会紧急会议上为打击古巴辩护",
       "summary_zh": "美国常驻联合国代表称特朗普行动是为保护美国本土免受日益增长的进攻性军事威胁，但主要盟友亦表怀疑。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1c84eeb7ebb08cf6",
+        "title": "联合国安理会就美国打击古巴召开紧急会议",
+        "evidence": "美国在联合国安理会紧急会议上为打击古巴辩护"
+      }
     },
     {
       "id": "1b86ecdae86d9f08",
@@ -7490,7 +7902,12 @@
       "section": "本期新闻",
       "title_zh": "教宗在梵蒂冈迎接松狮犬幼犬马克斯",
       "summary_zh": "这只六个月大的幼犬是获赠的礼物，据悉曾随利奥教宗出行。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6c91343813cd3d05",
+        "title": "教宗利奥接收松狮犬幼犬马克斯作为礼物",
+        "evidence": "教宗在梵蒂冈迎接松狮犬幼犬马克斯"
+      }
     },
     {
       "id": "ff4d6e36d74eadda",
@@ -8043,7 +8460,12 @@
       "section": "本期新闻",
       "title_zh": "早间新闻简报：特朗普袭击古巴引发后续疑问",
       "summary_zh": "特朗普对古巴发动打击引发后续疑问，古巴总统谴责美国袭击哈瓦那，古巴裔美国人对此作出反应。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "特朗普对古巴发动打击引发后续疑问，古巴总统谴责美国袭击哈瓦那"
+      }
     },
     {
       "id": "0ce6e8db7a6efb18",
@@ -8254,7 +8676,12 @@
       "section": "本期新闻",
       "title_zh": "山林火灾危险让位于强风，维多利亚州旅游热点大范围停电",
       "summary_zh": "维多利亚州南部经历100公里/小时以上破坏性强风，约3.7万户家庭和企业停电，SES 六小时内接到945次求助。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d2232fa83b2e79d4",
+        "title": "澳大利亚维多利亚州强风与丛林火灾风险",
+        "evidence": "维多利亚州南部经历100公里/小时以上破坏性强风，约3.7万户家庭和企业停电"
+      }
     },
     {
       "id": "a4c3dd93325c6d41",
@@ -8390,7 +8817,12 @@
       "section": "本期新闻",
       "title_zh": "分析人士称美国打击古巴意在迫使其政权更迭但华盛顿面临障碍",
       "summary_zh": "专家称，古巴根深蒂固的政治领导层和潜在经济影响可能使美国复制其在委内瑞拉战略的努力复杂化。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "分析人士称美国打击古巴意在迫使其政权更迭"
+      }
     },
     {
       "id": "8db734d2adee19e5",
@@ -8424,7 +8856,12 @@
       "section": "本期新闻",
       "title_zh": "加沙战争死亡人数达7.5万：卫生部",
       "summary_zh": "仅据标题：加沙战争死亡人数达7.5万：卫生部",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e9b8ad4266dd6309",
+        "title": "加沙卫生部称加沙战争死亡人数达7.5万",
+        "evidence": "加沙战争死亡人数达7.5万：卫生部"
+      }
     },
     {
       "id": "664c826d0b4f9844",
@@ -8458,7 +8895,12 @@
       "section": "本期新闻",
       "title_zh": "外交部：美方應立即停止對古巴軍事行動 停止一切形式脅迫施壓",
       "summary_zh": "在北京，外交部回應有關美國軍事打擊古巴的提問時表示，美方應立即停止對古巴的軍事行動，停止一切形式的脅迫施壓，避免將局勢推向更危險的境地，損害拉美和加勒比海的和平區地位。 發言人毛寧在例行記者會上表示，針對美國對古巴發動攻擊，中國昨日已第一時間闡明嚴正立場。外長王毅今日上午出席2026年國際形勢與中國外交研討會開幕式時表示，中方反對美國任意對古巴使用武力，譴責一切公然違反國際法的行徑，支持古巴捍衛國家主權和尊嚴。 編輯：鄭皓璟",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-392ce1346a7914fd",
+        "title": "美国对古巴实施军事打击后多国表态与联合国安理会紧急会议",
+        "evidence": "外交部回應有關美國軍事打擊古巴的提問時表示，美方應立即停止對古巴的軍事行動"
+      }
     },
     {
       "id": "8a54b13fa2149aab",
@@ -8490,7 +8932,12 @@
       "section": "本期新闻",
       "title_zh": "國家移民管理局：元旦假期迎出入境高峰 確保落實疏導及交通配套",
       "summary_zh": "國家移民管理局預測，元旦假期全國口岸將迎來出入境客流高峰，日均出入境旅客將達236萬人次，較去年同期增長7%。預計高峰主要集中在星期四晚上，即除夕夜，以及元旦當日。 當局表示，由於內地與港澳地區元旦假期重合，粵港澳三地將舉辦演唱會、煙花匯演及跨年演出等大型活動，毗鄰港澳的陸路口岸通關流量將明顯增多。其中，羅湖、深圳灣、福田及皇崗口岸，日均出入境旅客預計分別達到15萬至25萬人次；高鐵西九龍站預計達12萬人次；蓮塘口岸預計有11萬人次。至於珠海方面，拱北口岸預計最多，日均達42萬1千人次；港珠澳大橋口岸亦預計有10萬7千人次。 國家移民管理局表示，已要求全國邊檢機關加強出入境流量監測，備足執勤警力，確保中國公民出入境通關排隊不超過30分鐘，並與地方相關部門協同配合，落實好部分重點口岸延長通關時間安排，做好高峰期客流疏導及交通配套保障。 編輯：鍾慧儀",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-441b388d4edd4155",
+        "title": "元旦假期全国口岸日均出入境旅客将达236万人次",
+        "evidence": "日均出入境旅客將達236萬人次"
+      }
     },
     {
       "id": "f7925f2699ab44f9",
@@ -8629,7 +9076,12 @@
       "section": "本期新闻",
       "title_zh": "德国新闻：勒沃库森建筑坍塌后数人仍失踪",
       "summary_zh": "勒沃库森一栋公寓楼坍塌，至少两人死亡，救援人员仍在搜寻数名失踪者；武装部队专员称德国军队仍然太弱。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-72900ea54ab2f8e3",
+        "title": "德国勒沃库森公寓楼坍塌",
+        "evidence": "勒沃库森一栋公寓楼坍塌，至少两人死亡，救援人员仍在搜寻数名失踪者"
+      }
     },
     {
       "id": "735cb3be0625a34d",
@@ -8699,7 +9151,12 @@
       "section": "本期新闻",
       "title_zh": "元旦假期日均出入境旅客将达236万人次",
       "summary_zh": "元旦假期日均出入境旅客将达236万人次-",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-441b388d4edd4155",
+        "title": "元旦假期全国口岸日均出入境旅客将达236万人次",
+        "evidence": "元旦假期日均出入境旅客将达236万人次"
+      }
     },
     {
       "id": "dbfd5a5f54ff35d4",
@@ -18068,7 +18525,10 @@
         "countries": [],
         "basis": "主题归属，不推断国家"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "高频率运动学与开放词汇语义解耦的第一人称时序动作字幕生成",
+      "summary_zh": "论文提出通用机器人策略需时间戳、不重叠动作标签，现有范式难以兼顾高帧率定位与开放词汇语义。",
+      "ai_level": "basic_translation"
     },
     {
       "id": "59614b69e93507f4",
@@ -32241,7 +32701,12 @@
       "section": "本期新闻",
       "title_zh": "加沙卫生部称加沙战争死亡人数达7.5万",
       "summary_zh": "加沙卫生部周一表示，以色列与哈马斯战争中巴勒斯坦死亡人数已达7.5万；以色列称其针对构成威胁的哈马斯和其他武装分子。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e9b8ad4266dd6309",
+        "title": "加沙卫生部称加沙战争死亡人数达7.5万",
+        "evidence": "以色列与哈马斯战争中巴勒斯坦死亡人数已达7.5万"
+      }
     },
     {
       "id": "48dfc9c1a3fcf1f2",
@@ -32307,7 +32772,12 @@
       "section": "本期新闻",
       "title_zh": "今年贸促会共审批出国展览计划1781项",
       "summary_zh": "记者从今天中国贸促会月度发布会上了解到，2026年，中国贸促会共审批全国各组展单位报来的出国展览计划1781项，同比增长7.8%，计划展出面积97.8万平方米，覆盖69个国家。截至11月底，实际执行1262项，其中，赴欧洲、南美、非洲等地区项目数量均实现约10%的增长。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-83175a3a0daf6887",
+        "title": "中国贸促会举行月度发布会公布展览计划与证书签发数据",
+        "evidence": "2026年，中国贸促会共审批全国各组展单位报来的出国展览计划1781项"
+      }
     },
     {
       "id": "44538795d4a6b619",
@@ -32507,7 +32977,10 @@
         "countries": [],
         "basis": "主题归属，不推断国家"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "国安案件与蔡天凤谋杀案：香港2026年最大型审判",
+      "summary_zh": "香港法院在2026年持续受到国际关注，涉及反对派领袖的国安审判作出结论。",
+      "ai_level": "basic_translation"
     },
     {
       "id": "145a7b59eb523d50",
@@ -32542,7 +33015,12 @@
       "section": "本期新闻",
       "title_zh": "古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒",
       "summary_zh": "中新社北京12月29日电 哈瓦那消息：据古巴媒体当地时间12月28日报道，古巴国家主席迪亚斯-卡内尔当天表示，美国对古巴发动军事打击，其真正目的是控制古巴，攫取其资源，控制其经济。他强调，古巴人民不会被军事突袭吓倒，反而会因此更加团结。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-7768b39b35d873fb",
+        "title": "美国对古巴军事打击后古巴国家主席表态及普京通话支持",
+        "evidence": "古巴国家主席迪亚斯-卡内尔当天表示，美国对古巴发动军事打击，其真正目的是控制古巴"
+      }
     },
     {
       "id": "47cbf580084e50f2",
@@ -32576,7 +33054,12 @@
       "section": "本期新闻",
       "title_zh": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”",
       "summary_zh": "中新网12月29日电 据美国Axios新闻网当地时间12月27日报道，美国总统特朗普称不会签署针对中国的芯片出口管制法案。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-9fac5958a6efa2b3",
+        "title": "特朗普涉台湾地位言论及台湾方面回应",
+        "evidence": "特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”"
+      }
     },
     {
       "id": "1566c60f140bc5b7",
@@ -32612,7 +33095,12 @@
       "section": "本期新闻",
       "title_zh": "鸠山由纪夫怒批高市早苗：唯美是从！",
       "summary_zh": "中新网12月29日电 据日本富士电视台(FNN)等日本媒体报道，日本首相高市早苗28日就美国对古巴采取军事行动一事表态时，回避对美方行动作出明确评价，引发日本前首相鸠山由纪夫批评。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-981c9d56189df4a0",
+        "title": "日本首相高市早苗回避评价美国打击古巴引发批评",
+        "evidence": "日本首相高市早苗28日就美国对古巴采取军事行动一事表态时，回避对美方行动作出明确评价，引发日本前首相鸠山由纪夫批评。"
+      }
     },
     {
       "id": "9c2f81bf36fc6a9d",
@@ -32780,7 +33268,12 @@
       "section": "本期新闻",
       "title_zh": "中国贸促会：11月份累计签发各类证书同比增长9.35%",
       "summary_zh": "在今天举行的中国贸促会月度发布会上，中国贸促会还对外公布了今年11月份全国贸促系统签发原产地证书、商事证明书等各类证书的情况。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-83175a3a0daf6887",
+        "title": "中国贸促会举行月度发布会公布展览计划与证书签发数据",
+        "evidence": "中国贸促会还对外公布了今年11月份全国贸促系统签发原产地证书、商事证明书等各类证书的情况"
+      }
     },
     {
       "id": "16fb9c3d1415c1b7",
@@ -33023,7 +33516,12 @@
       "section": "本期新闻",
       "title_zh": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
       "summary_zh": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红；网络安全概念走强，通信设备、半导体大涨；锂电池、煤炭、房地产下跌",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-f58a89d03769b7ed",
+        "title": "A股开盘与午间行情",
+        "evidence": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红"
+      }
     },
     {
       "id": "a2e8d0703c320dfd",
@@ -33061,7 +33559,12 @@
       "section": "本期新闻",
       "title_zh": "中国表示支持古巴捍卫国家主权与尊严",
       "summary_zh": "中国外长王毅称中方反对美国对古巴任意使用武力，谴责违反国际法的行径，并支持古巴捍卫主权与尊严。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-392ce1346a7914fd",
+        "title": "美国对古巴实施军事打击后多国表态与联合国安理会紧急会议",
+        "evidence": "中国外长王毅称中方反对美国对古巴任意使用武力，谴责违反国际法的行径"
+      }
     },
     {
       "id": "badd9f50cff93cd7",
@@ -33235,7 +33738,12 @@
       "section": "本期新闻",
       "title_zh": "德国西部建筑坍塌至少两人死亡，数人失踪",
       "summary_zh": "勒沃库森消防部门认为，周一凌晨建筑坍塌时有16人在楼内。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-72900ea54ab2f8e3",
+        "title": "德国勒沃库森公寓楼坍塌",
+        "evidence": "德国西部建筑坍塌至少两人死亡，数人失踪"
+      }
     },
     {
       "id": "01ead438ed92d8de",
@@ -33559,7 +34067,12 @@
       "section": "本期新闻",
       "title_zh": "直播：联合国安理会将就美国打击古巴举行紧急会议",
       "summary_zh": "俄罗斯驻联合国代表团称，特朗普下令打击古巴后，安理会将于周二上午召开紧急会议。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1c84eeb7ebb08cf6",
+        "title": "联合国安理会就美国打击古巴召开紧急会议",
+        "evidence": "俄罗斯驻联合国代表团称，特朗普下令打击古巴后，安理会将于周二上午召开紧急会议。"
+      }
     },
     {
       "id": "7a1b0a3591e23eeb",
@@ -33625,7 +34138,12 @@
       "section": "本期新闻",
       "title_zh": "体验消费“火”到仓库里？“淘瓷”成为年轻人的新乐趣",
       "summary_zh": "近日，捡瓷、拼豆等体验式消费在社交平台持续升温，从线上讨论火到线下卖场。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-91809758d7139bb8",
+        "title": "年轻人“拼豆”等体验式消费走热",
+        "evidence": "捡瓷、拼豆等体验式消费在社交平台持续升温，从线上讨论火到线下卖场"
+      }
     },
     {
       "id": "420282318f6e7654",
@@ -33930,7 +34448,12 @@
       "section": "本期新闻",
       "title_zh": "单抗类药物联盟集采开标 可用于治疗癌症、感染性疾病等",
       "summary_zh": "今天(29日)上午，全国药品联盟集中带量采购(单克隆抗体)报价信息公开大会在安徽合肥举办。目前，企业已完成现场材料递交。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-1484c8da6b0768ac",
+        "title": "单克隆抗体类药物全国联盟集采开标",
+        "evidence": "全国药品联盟集中带量采购(单克隆抗体)报价信息公开大会在安徽合肥举办。"
+      }
     },
     {
       "id": "2da5fb8f7f5d832e",
@@ -34006,7 +34529,12 @@
       "section": "本期新闻",
       "title_zh": "王毅：反對美國任意對古巴使用武力",
       "summary_zh": "中共中央政治局委員、外長王毅，出席2026年國際形勢與中國外交研討會開幕式並發表演講時，提到古巴局勢，說反對美國任意對古巴使用武力，譴責一切公然違反國際法的行徑，支持古巴捍衛國家的主權和尊嚴。 編輯：盧曉珊",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-392ce1346a7914fd",
+        "title": "美国对古巴实施军事打击后多国表态与联合国安理会紧急会议",
+        "evidence": "提到古巴局勢，說反對美國任意對古巴使用武力，譴責一切公然違反國際法的行徑"
+      }
     },
     {
       "id": "8ba3e759a7561814",
@@ -34038,7 +34566,12 @@
       "section": "本期新闻",
       "title_zh": "单抗类药物联盟集采今天开标",
       "summary_zh": "今天(29日)上午，全国药品联盟集中带量采购(单克隆抗体)报价信息公开大会在安徽合肥举办。目前，企业已完成现场材料递交。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-1484c8da6b0768ac",
+        "title": "单克隆抗体类药物全国联盟集采开标",
+        "evidence": "全国药品联盟集中带量采购(单克隆抗体)报价信息公开大会在安徽合肥举办。"
+      }
     },
     {
       "id": "e26140fcaecc77b5",
@@ -34105,7 +34638,12 @@
       "section": "本期新闻",
       "title_zh": "苏丹边境冲突致数千人逃离，埃塞俄比亚紧张局势升级",
       "summary_zh": "联合国秘书长警告，若苏丹、埃塞俄比亚及地区大国不停止敌对行动，将产生“毁灭性后果”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-810c6b7e349642d3",
+        "title": "苏丹与埃塞俄比亚围绕RSF越境袭击的冲突",
+        "evidence": "联合国秘书长警告，若苏丹、埃塞俄比亚及地区大国不停止敌对行动，将产生“毁灭性后果”"
+      }
     },
     {
       "id": "c3d12e0048837cd3",
@@ -34275,7 +34813,12 @@
       "section": "本期新闻",
       "title_zh": "普京宣布：俄导弹因技术故障误入芬兰，将彻查此事",
       "summary_zh": "中新网12月29日电 据俄新社当地时间28日报道，俄罗斯总统普京表示，一枚俄罗斯导弹因技术故障偏离预定路线，误入芬兰领空并落在芬兰境内，俄方将彻查此事。他已与芬兰总统斯图布通话讨论了这一事件。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-7520f72867e188a2",
+        "title": "俄罗斯导弹误入芬兰领空，普京向芬兰致歉",
+        "evidence": "一枚俄罗斯导弹因技术故障偏离预定路线，误入芬兰领空并落在芬兰境内"
+      }
     },
     {
       "id": "4ab8554ad0a1ab60",
@@ -34756,7 +35299,15 @@
         ],
         "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "专家称美国针对的古巴无人机“小型”且“不复杂”",
+      "summary_zh": "分析公开图像的无人机专家反驳特朗普称古巴无人机“极其精密”的说法。",
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "专家反驳特朗普称古巴无人机“极其精密”的说法。"
+      }
     },
     {
       "id": "a247bfb63603bdb3",
@@ -34857,7 +35408,12 @@
       "section": "本期新闻",
       "title_zh": "A股开盘：三大指数集体高开，超2300只个股飘红",
       "summary_zh": "A股开盘：三大指数集体高开，超2300只个股飘红；半导体、通信设备上涨，互联网、房地产下跌",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-f58a89d03769b7ed",
+        "title": "A股开盘与午间行情",
+        "evidence": "A股开盘：三大指数集体高开，超2300只个股飘红"
+      }
     },
     {
       "id": "d058f66e0109fc38",
@@ -35217,7 +35773,12 @@
       "section": "本期新闻",
       "title_zh": "炸弹与断交：美国打击古巴之后接下来会怎样？",
       "summary_zh": "仅据标题：报道关注美国周一凌晨打击古巴一处军事基地后的后续走向。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "报道关注美国周一凌晨打击古巴一处军事基地后的后续走向。"
+      }
     },
     {
       "id": "70e6502c9801df5d",
@@ -35360,7 +35921,12 @@
       "section": "本期新闻",
       "title_zh": "澳大利亚南部发布“灾难性”丛林火灾风险警告",
       "summary_zh": "高温和强风抬高火险，维多利亚州和南澳大利亚州部分地区已实施全面禁火令。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d2232fa83b2e79d4",
+        "title": "澳大利亚维多利亚州强风与丛林火灾风险",
+        "evidence": "高温和强风抬高火险，维多利亚州和南澳大利亚州部分地区已实施全面禁火令。"
+      }
     },
     {
       "id": "4d70c73d529b87e7",
@@ -35398,7 +35964,12 @@
       "section": "本期新闻",
       "title_zh": "加沙卫生部称加沙地带死亡人数达7.5万",
       "summary_zh": "加沙卫生部称死亡人数已达7.5万；美国斡旋的停火生效以来，以色列持续打击已致至少1849名巴勒斯坦人死亡。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e9b8ad4266dd6309",
+        "title": "加沙卫生部称加沙战争死亡人数达7.5万",
+        "evidence": "加沙卫生部称死亡人数已达7.5万"
+      }
     },
     {
       "id": "13e8ee9671eb3981",
@@ -35472,7 +36043,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普称美国“可能采取到底”，世界各国领导人谴责对古巴的打击",
       "summary_zh": "特朗普拒绝排除进一步行动，暗示可能推翻古巴政府；全球批评美国此次单边军事行动。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "特朗普拒绝排除进一步行动，暗示可能推翻古巴政府；全球批评美国此次单边军事行动。"
+      }
     },
     {
       "id": "c02479c354a6fcd7",
@@ -35542,7 +36118,12 @@
       "section": "本期新闻",
       "title_zh": "苏丹与埃塞俄比亚就RSF越境袭击发生冲突",
       "summary_zh": "联合国对RSF武装人员从邻国埃塞俄比亚越境发动袭击表示关切，喀土穆宣布亚的斯亚贝巴为侵略国并召回大使；尼日利亚警方对公众赠送免费礼物发布新规，金沙萨霹雳舞团体也在行动。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-810c6b7e349642d3",
+        "title": "苏丹与埃塞俄比亚围绕RSF越境袭击的冲突",
+        "evidence": "联合国对RSF武装人员从邻国埃塞俄比亚越境发动袭击表示关切，喀土穆宣布亚的斯亚贝巴为侵略国并召回大使"
+      }
     },
     {
       "id": "c23572c8fd66b4e1",
@@ -35614,7 +36195,12 @@
       "section": "本期新闻",
       "title_zh": "炸完古巴硬刚法国，特朗普回呛马克龙：法国和古巴毫无瓜葛，为什么要来插手？",
       "summary_zh": "炸完古巴硬刚法国，特朗普回呛马克龙：法国和古巴毫无瓜葛，为什么要来插手？你该操心法国，“很快就要卸任的法国总统”｜国际早察",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-625ed4f60abbcf57",
+        "title": "特朗普回应马克龙批评美国袭击古巴",
+        "evidence": "炸完古巴硬刚法国，特朗普回呛马克龙：法国和古巴毫无瓜葛，为什么要来插手？"
+      }
     },
     {
       "id": "a992abf6f994da79",
@@ -35649,7 +36235,12 @@
       "section": "本期新闻",
       "title_zh": "美国对古巴动武引发国内反弹！国会民主党人喊话：明年第一件事就是弹劾总统",
       "summary_zh": "中新网12月29日电 综合报道，美国对古巴发动军事打击后，美国国内质疑和反对声浪持续升高。多名民主党籍国会议员及地方政治人物质疑特朗普政府动武的合法性和必要性，要求政府公布行动依据，并推动国会采取措施限制总统军事行动权力。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-bb1e1d37a0b9630c",
+        "title": "美国空袭古巴后民主党议员质疑行动合法性",
+        "evidence": "美国对古巴发动军事打击后，美国国内质疑和反对声浪持续升高。"
+      }
     },
     {
       "id": "f67fd41ff6be776c",
@@ -35718,7 +36309,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普回怼马克龙：少管古巴，先管好法国！",
       "summary_zh": "中新网12月29日电 据路透社等外媒报道，美国总统特朗普28日就法国总统马克龙谴责美国袭击古巴一事作出回应，反问法国为何要插手美国事务，并嘲讽马克龙应把精力放在法国国内局势上，而不是古巴。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-625ed4f60abbcf57",
+        "title": "特朗普回应马克龙批评美国袭击古巴",
+        "evidence": "美国总统特朗普28日就法国总统马克龙谴责美国袭击古巴一事作出回应"
+      }
     },
     {
       "id": "f9488860b64040bc",
@@ -35890,7 +36486,12 @@
       "section": "本期新闻",
       "title_zh": "哈西娜未遂归国考验印度对孟加拉国的押注",
       "summary_zh": "哈西娜归国失败，暴露印度押注人民联盟的风险，并加剧与达卡的关系紧张。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-cbe947280aa9eaa7",
+        "title": "哈西娜返国失败及对印度与孟加拉国关系的影响",
+        "evidence": "哈西娜归国失败，暴露印度押注人民联盟的风险"
+      }
     },
     {
       "id": "fa2bb5738331ddfd",
@@ -36001,7 +36602,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普为古巴打击辩护，批评者质疑武器威胁证据",
       "summary_zh": "特朗普命令空袭古巴军事设施，称其构成直接威胁，但未提供多少证据。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "特朗普命令空袭古巴军事设施，称其构成直接威胁，但未提供多少证据。"
+      }
     },
     {
       "id": "936a110b6a92c8c0",
@@ -36040,7 +36646,12 @@
       "section": "本期新闻",
       "title_zh": "古巴问题专家评美国空袭及该岛未来",
       "summary_zh": "节目就美国空袭古巴采访Ricardo Zúñiga和Orlando Gutiérrez-Boronat，讨论该岛未来。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "节目就美国空袭古巴采访Ricardo Zúñiga和Orlando Gutiérrez-Boronat"
+      }
     },
     {
       "id": "696e7fda206540fc",
@@ -36110,7 +36721,12 @@
       "section": "本期新闻",
       "title_zh": "一颗“小豆子”，凭啥硬控年轻人",
       "summary_zh": "一颗“小豆子”，凭啥硬控年轻人",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-91809758d7139bb8",
+        "title": "年轻人“拼豆”等体验式消费走热",
+        "evidence": "一颗“小豆子”，凭啥硬控年轻人"
+      }
     },
     {
       "id": "de26bd77f8c1cf48",
@@ -36220,7 +36836,12 @@
       "section": "本期新闻",
       "title_zh": "古巴海军设施卫星图像揭示更多打击损害情况",
       "summary_zh": "建筑物看似仓库、办公室或可能是维修设施。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a6738e7d3617999d",
+        "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+        "evidence": "古巴海军设施卫星图像揭示更多打击损害情况"
+      }
     },
     {
       "id": "a1d64ed516ba0680",
@@ -36567,6 +37188,9 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
+        "苏丹",
+        "脊髓灰质炎",
+        "疫苗接种",
         "医学研究"
       ],
       "geography": {
@@ -36576,12 +37200,22 @@
         "countries": [
           "SD"
         ],
-        "basis": "标题或摘要明确提及；不代表国家立场"
+        "basis": "AI 根据标题与摘要识别，附原始材料依据"
       },
       "section": "背景阅读",
-      "title_zh": "战乱中的苏丹在12州启动脊灰疫苗接种行动",
-      "summary_zh": "材料称，苏丹卫生部在世界卫生组织和联合国儿童基金会等支持下，于12州启动第二轮脊灰疫苗接种，目标覆盖约660万名五岁以下儿童。",
-      "ai_level": "basic_translation"
+      "title_zh": "战乱中的苏丹在12个州启动脊髓灰质炎疫苗接种行动",
+      "summary_zh": "据该报道，尽管战事持续，苏丹卫生部已完成第二轮脊髓灰质炎疫苗接种行动的启动，覆盖12个州，目标触达约660万名5岁以下儿童，并得到世界卫生组织、联合国儿童基金会及合作伙伴的支持。",
+      "ai_level": "basic_translation",
+      "title_en": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "country_mentions": [
+        {
+          "code": "SD",
+          "evidence": "Sudan’s health ministry"
+        }
+      ],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash",
+      "ai_review": "reviewed"
     },
     {
       "id": "aa534b70418d6ce1",
@@ -36886,31 +37520,49 @@
       "title": "金正恩谴责美国袭击古巴为“最严重侵犯主权行为”"
     },
     {
-      "id": "event-546f3860f45d92ce",
+      "id": "event-semantic-6c91343813cd3d05",
       "lead_id": "546f3860f45d92ce",
       "article_ids": [
-        "546f3860f45d92ce"
+        "546f3860f45d92ce",
+        "8347def0ae45254c",
+        "1b86ecdae86d9f08"
       ],
       "category": "国际政治",
-      "title": "教宗收到意外礼物：一只小狗"
+      "title": "教宗利奥接收松狮犬幼犬马克斯作为礼物",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-e004d450e4d9d6ce",
+      "id": "event-semantic-f880656da4dddf13",
       "lead_id": "e004d450e4d9d6ce",
       "article_ids": [
-        "e004d450e4d9d6ce"
+        "e004d450e4d9d6ce",
+        "a7ba407d7aabfd02",
+        "96046f0a1810e3b5",
+        "bd2982694290745b",
+        "ab24741c310c42ae",
+        "c9195402cb75163f",
+        "7998ac2eda1a4e6b",
+        "164e9bc86ead8359"
       ],
       "category": "国际政治",
-      "title": "联合国安理会紧急会议上美国对古巴的打击遭到普遍批评"
+      "title": "美国空袭古巴后联合国安理会召开紧急会议",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-bdbc61b3dee5efbe",
+      "id": "event-semantic-392ce1346a7914fd",
       "lead_id": "bdbc61b3dee5efbe",
       "article_ids": [
-        "bdbc61b3dee5efbe"
+        "bdbc61b3dee5efbe",
+        "eba4113ef9b728b1",
+        "07883bb37b9c0a9e",
+        "aea47d07eab6f3a8",
+        "664c826d0b4f9844",
+        "a2e8d0703c320dfd",
+        "f244b91dbb4ef843"
       ],
       "category": "国际政治",
-      "title": "中方在安理会强烈谴责美国军事打击古巴"
+      "title": "美国对古巴实施军事打击后多国表态与联合国安理会紧急会议",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-e036508a012fa2fc",
@@ -36940,13 +37592,15 @@
       "title": "马斯克旗下SpaceX计划以数百颗卫星打造月球互联网网络"
     },
     {
-      "id": "event-f020a096acfb7d11",
+      "id": "event-semantic-ac3d00b2a83afb9f",
       "lead_id": "f020a096acfb7d11",
       "article_ids": [
-        "f020a096acfb7d11"
+        "f020a096acfb7d11",
+        "e31469c20abd28fc"
       ],
       "category": "国际政治",
-      "title": "尼日利亚超载卡车撞车事故造成至少41人死亡"
+      "title": "尼日利亚中部超载卡车事故",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-b47b6dbd95f2633f",
@@ -37027,7 +37681,7 @@
         "0160d98cefe7fc7e"
       ],
       "category": "国际政治",
-      "title": "哈瓦那是否会援引古巴“全民战争”学说？"
+      "title": "哈瓦那会否援引古巴“全民战争”学说？"
     },
     {
       "id": "event-f76914b580038f39",
@@ -37037,15 +37691,6 @@
       ],
       "category": "社会与文化",
       "title": "特朗普计划禁止从美国向索马里汇款"
-    },
-    {
-      "id": "event-a7ba407d7aabfd02",
-      "lead_id": "a7ba407d7aabfd02",
-      "article_ids": [
-        "a7ba407d7aabfd02"
-      ],
-      "category": "国际政治",
-      "title": "联合国安理会成员谴责袭击古巴，美国遭孤立"
     },
     {
       "id": "event-615b7e99e93ef8fb",
@@ -37066,22 +37711,26 @@
       "title": "真主党支持者因解除武装压力封锁贝鲁特道路"
     },
     {
-      "id": "event-a3cc4686b234d38e",
+      "id": "event-semantic-e269998ac99e0456",
       "lead_id": "a3cc4686b234d38e",
       "article_ids": [
-        "a3cc4686b234d38e"
+        "a3cc4686b234d38e",
+        "5a6fbdc1948863ed"
       ],
       "category": "国际政治",
-      "title": "古巴人谈美国打击事件后的焦虑与担忧"
+      "title": "美国对哈瓦那造船厂打击后古巴民众反应",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-a4c63c65b6634a7a",
+      "id": "event-semantic-be342ab44688db2e",
       "lead_id": "a4c63c65b6634a7a",
       "article_ids": [
-        "a4c63c65b6634a7a"
+        "a4c63c65b6634a7a",
+        "916abdb3de92b863"
       ],
       "category": "科技与 AI",
-      "title": "马斯克、奥尔特曼、扎克伯格等将就AI安全赴国会作证"
+      "title": "马斯克、奥尔特曼等AI负责人将赴美国会就AI安全作证",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-f24e5c24595ab330",
@@ -37138,22 +37787,26 @@
       "title": "NASA授予项目分析与支持服务合同"
     },
     {
-      "id": "event-b81aaf9cc3b78944",
+      "id": "event-semantic-8b70739884289222",
       "lead_id": "b81aaf9cc3b78944",
       "article_ids": [
-        "b81aaf9cc3b78944"
+        "b81aaf9cc3b78944",
+        "b1578ab2bb6ccdea"
       ],
       "category": "国际政治",
-      "title": "特朗普攻击古巴意欲何为？"
+      "title": "分析美国攻击古巴的动机与谈判前景",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-ce64479b15388b2d",
+      "id": "event-semantic-e9ee838aefd23c20",
       "lead_id": "ce64479b15388b2d",
       "article_ids": [
-        "ce64479b15388b2d"
+        "ce64479b15388b2d",
+        "efd72545497f3885"
       ],
       "category": "科学与探索",
-      "title": "宇航员第三次太空行走修复国际空间站冷却系统"
+      "title": "国际空间站冷却系统太空行走修复",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-61263f43d09f7edb",
@@ -37163,15 +37816,6 @@
       ],
       "category": "国际政治",
       "title": "一名白人男子为何力争让加勒比岛屿保持黑人主导"
-    },
-    {
-      "id": "event-b1578ab2bb6ccdea",
-      "lead_id": "b1578ab2bb6ccdea",
-      "article_ids": [
-        "b1578ab2bb6ccdea"
-      ],
-      "category": "国际政治",
-      "title": "特朗普为何此刻攻击古巴？"
     },
     {
       "id": "event-092791fd777e9bba",
@@ -37201,22 +37845,27 @@
       "title": "美国袭击后古巴政府加强居家监控并逮捕活动人士和反对者"
     },
     {
-      "id": "event-15a769bc7bb21f5b",
+      "id": "event-semantic-1c84eeb7ebb08cf6",
       "lead_id": "15a769bc7bb21f5b",
       "article_ids": [
-        "15a769bc7bb21f5b"
+        "15a769bc7bb21f5b",
+        "1bd3d3f113649cba",
+        "516cf56154ebc5d0"
       ],
       "category": "国际政治",
-      "title": "法国与英国在联合国就古巴袭击罕见与北约盟友美国决裂"
+      "title": "联合国安理会就美国打击古巴召开紧急会议",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-ce527113c4a16177",
+      "id": "event-semantic-bb1e1d37a0b9630c",
       "lead_id": "ce527113c4a16177",
       "article_ids": [
-        "ce527113c4a16177"
+        "ce527113c4a16177",
+        "a992abf6f994da79"
       ],
       "category": "国际政治",
-      "title": "杰弗里斯和新任民主党人准备就古巴空袭向白宫施压"
+      "title": "美国空袭古巴后民主党议员质疑行动合法性",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-1c2a9b8d98a405b2",
@@ -37282,22 +37931,27 @@
       "title": "空气更脏，水也更脏"
     },
     {
-      "id": "event-3927809485cf8c9e",
+      "id": "event-semantic-f0dcb150804e01a8",
       "lead_id": "3927809485cf8c9e",
       "article_ids": [
-        "3927809485cf8c9e"
+        "3927809485cf8c9e",
+        "ea5e9b47c80edd1b"
       ],
       "category": "国际政治",
-      "title": "俄乌将于12月30日至31日交换1,400名战俘"
+      "title": "俄乌计划12月30日至31日交换1400名战俘",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-dfac1255eed6d62b",
+      "id": "event-semantic-9fac5958a6efa2b3",
       "lead_id": "dfac1255eed6d62b",
       "article_ids": [
-        "dfac1255eed6d62b"
+        "dfac1255eed6d62b",
+        "2cc245d218d3b2e0",
+        "47cbf580084e50f2"
       ],
       "category": "国际政治",
-      "title": "台湾驳斥特朗普称该岛属于中国的说法"
+      "title": "特朗普涉台湾地位言论及台湾方面回应",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-5deced8867d26bea",
@@ -37309,13 +37963,17 @@
       "title": "法官确定Elizabeth Holmes试图推翻判决的下一步程序"
     },
     {
-      "id": "event-951a1d30d9dacdd6",
+      "id": "event-semantic-7520f72867e188a2",
       "lead_id": "951a1d30d9dacdd6",
       "article_ids": [
-        "951a1d30d9dacdd6"
+        "951a1d30d9dacdd6",
+        "bf1d05f15d7d7363",
+        "d5445ab2f19c5943",
+        "551bd3b83381fd25"
       ],
       "category": "国际政治",
-      "title": "普京就导弹飞越芬兰道歉：目前所知情况"
+      "title": "俄罗斯导弹误入芬兰领空，普京向芬兰致歉",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-f02ea5bc92c64627",
@@ -37345,49 +38003,54 @@
       "title": "法官将涉Rosa Capilla抢劫案的两名被捕青年裁定封闭收容"
     },
     {
-      "id": "event-96046f0a1810e3b5",
-      "lead_id": "96046f0a1810e3b5",
-      "article_ids": [
-        "96046f0a1810e3b5"
-      ],
-      "category": "国际政治",
-      "title": "联合国展现特朗普在袭击古巴问题上的国际孤立"
-    },
-    {
-      "id": "event-a8defdf51689e3b9",
+      "id": "event-semantic-1bb54e1814695d89",
       "lead_id": "a8defdf51689e3b9",
       "article_ids": [
-        "a8defdf51689e3b9"
+        "a8defdf51689e3b9",
+        "3910e8e752376366",
+        "7fdf8a6f761cc4d1",
+        "93ef6f9b2af8c5dd"
       ],
       "category": "科技与 AI",
-      "title": "谷歌称攻击者窃取两个Gemini人工智能模型的代码"
+      "title": "谷歌称黑客窃取两个Gemini AI模型部分代码",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-d25408793c460267",
+      "id": "event-semantic-61e0352aa3bee29a",
       "lead_id": "d25408793c460267",
       "article_ids": [
-        "d25408793c460267"
+        "d25408793c460267",
+        "69b88b80c0297336",
+        "19c9bbc50d8926a4",
+        "9480becbb9994eb0"
       ],
       "category": "国际政治",
-      "title": "西班牙议员将于1月12日至13日辩论投票选举新右翼首相"
+      "title": "西班牙国王费利佩六世请费霍组阁并确定就职投票日期",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-bd2982694290745b",
-      "lead_id": "bd2982694290745b",
-      "article_ids": [
-        "bd2982694290745b"
-      ],
-      "category": "国际政治",
-      "title": "安理会成员就美国袭击古巴与国际法问题交锋"
-    },
-    {
-      "id": "event-b7ee4328a8ff0cce",
+      "id": "event-semantic-a6738e7d3617999d",
       "lead_id": "b7ee4328a8ff0cce",
       "article_ids": [
-        "b7ee4328a8ff0cce"
+        "b7ee4328a8ff0cce",
+        "b34702655012ac91",
+        "cdae77837c331bee",
+        "a9cd68e3256244c1",
+        "e6e5c3475842a646",
+        "81801566f630ee0d",
+        "99c615f1b54b997a",
+        "81884bef64e1bf4d",
+        "e49c7ddcc50ae535",
+        "40cec53e2c28827d",
+        "a12f5c64690e9bb7",
+        "c513b68a37b1bae2",
+        "84267903f0b37d2f",
+        "936a110b6a92c8c0",
+        "d76431c99f0cd97b"
       ],
       "category": "国际政治",
-      "title": "借对古巴打击，特朗普再度谋求主导西半球"
+      "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-490ea4401af7f1f0",
@@ -37405,16 +38068,7 @@
         "3bbc8e24ac684060"
       ],
       "category": "经济与投资",
-      "title": "各机构发布《社区再投资法》法规下的年度资产规模门槛"
-    },
-    {
-      "id": "event-b34702655012ac91",
-      "lead_id": "b34702655012ac91",
-      "article_ids": [
-        "b34702655012ac91"
-      ],
-      "category": "国际政治",
-      "title": "伯纳姆称英国“无法支持”特朗普对古巴的打击，部长们敦促缓和局势"
+      "title": "机构发布《社区再投资法》规定下的年度资产规模门槛"
     },
     {
       "id": "event-da32c2d2fccfa507",
@@ -37426,15 +38080,6 @@
       "title": "载有1500升柴油的搁浅船只被拖至兰萨罗特港"
     },
     {
-      "id": "event-ab24741c310c42ae",
-      "lead_id": "ab24741c310c42ae",
-      "article_ids": [
-        "ab24741c310c42ae"
-      ],
-      "category": "国际政治",
-      "title": "古巴警告安理会美国打击威胁地区安全"
-    },
-    {
       "id": "event-7870cf9d0f8bafae",
       "lead_id": "7870cf9d0f8bafae",
       "article_ids": [
@@ -37442,15 +38087,6 @@
       ],
       "category": "国际政治",
       "title": "美国打击古巴后特朗普面临质疑增多"
-    },
-    {
-      "id": "event-ea5e9b47c80edd1b",
-      "lead_id": "ea5e9b47c80edd1b",
-      "article_ids": [
-        "ea5e9b47c80edd1b"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯与乌克兰本周将再交换700名战俘"
     },
     {
       "id": "event-ccabf67dee7e4764",
@@ -37462,13 +38098,15 @@
       "title": "欧盟对古巴遭袭表示“担忧”但避免与特朗普冲突"
     },
     {
-      "id": "event-59e46eded517dbe5",
+      "id": "event-semantic-108c8f935334a2dd",
       "lead_id": "59e46eded517dbe5",
       "article_ids": [
-        "59e46eded517dbe5"
+        "59e46eded517dbe5",
+        "d8525e57f7b1742c"
       ],
       "category": "国际政治",
-      "title": "蒙古国为11岁男孩举行即位仪式，引发中国批评"
+      "title": "蒙古举行11岁男孩即位仪式引发中国批评",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-8913508032ed76d3",
@@ -37480,24 +38118,6 @@
       "title": "图集：法国青年运动如何引发全欧抗议"
     },
     {
-      "id": "event-cdae77837c331bee",
-      "lead_id": "cdae77837c331bee",
-      "article_ids": [
-        "cdae77837c331bee"
-      ],
-      "category": "国际政治",
-      "title": "直接威胁还是借口：美国所称古巴无人机武器库说法是否成立"
-    },
-    {
-      "id": "event-3910e8e752376366",
-      "lead_id": "3910e8e752376366",
-      "article_ids": [
-        "3910e8e752376366"
-      ],
-      "category": "科技与 AI",
-      "title": "黑客窃取谷歌Gemini AI模型相关代码"
-    },
-    {
       "id": "event-31a0fa3d3e88bd61",
       "lead_id": "31a0fa3d3e88bd61",
       "article_ids": [
@@ -37507,15 +38127,6 @@
       "title": "夏威夷火山2024年以来第59次喷发破纪录"
     },
     {
-      "id": "event-a9cd68e3256244c1",
-      "lead_id": "a9cd68e3256244c1",
-      "article_ids": [
-        "a9cd68e3256244c1"
-      ],
-      "category": "国际政治",
-      "title": "致命无人机还是“车库实验”？专家质疑美方关于古巴武器的说法"
-    },
-    {
       "id": "event-88f15ac9c732ee70",
       "lead_id": "88f15ac9c732ee70",
       "article_ids": [
@@ -37523,15 +38134,6 @@
       ],
       "category": "国际政治",
       "title": "刚果（金）总统府地下疑设有秘密监狱"
-    },
-    {
-      "id": "event-d8525e57f7b1742c",
-      "lead_id": "d8525e57f7b1742c",
-      "article_ids": [
-        "d8525e57f7b1742c"
-      ],
-      "category": "国际政治",
-      "title": "蒙古让11岁男孩成为新精神领袖，引发中国批评"
     },
     {
       "id": "event-382f77da3ae1e47c",
@@ -37550,15 +38152,6 @@
       ],
       "category": "国际政治",
       "title": "伊拉克镇压真主党旅能否帮助黎巴嫩？"
-    },
-    {
-      "id": "event-eba4113ef9b728b1",
-      "lead_id": "eba4113ef9b728b1",
-      "article_ids": [
-        "eba4113ef9b728b1"
-      ],
-      "category": "国际政治",
-      "title": "中方指美國軍事打擊古巴威脅拉美及加勒比地區以至世界和平與安全"
     },
     {
       "id": "event-e2df6505f771c471",
@@ -37595,15 +38188,6 @@
       ],
       "category": "国际政治",
       "title": "报道称数十个Polymarket账户在美国打击古巴前数小时下注"
-    },
-    {
-      "id": "event-7fdf8a6f761cc4d1",
-      "lead_id": "7fdf8a6f761cc4d1",
-      "article_ids": [
-        "7fdf8a6f761cc4d1"
-      ],
-      "category": "国际政治",
-      "title": "谷歌称黑客在圣诞节窃取其最新AI模型代码"
     },
     {
       "id": "event-f523b9569cd2d876",
@@ -37660,24 +38244,6 @@
       "title": "加沙：以抗争姿态坚守欢乐"
     },
     {
-      "id": "event-e6e5c3475842a646",
-      "lead_id": "e6e5c3475842a646",
-      "article_ids": [
-        "e6e5c3475842a646"
-      ],
-      "category": "国际政治",
-      "title": "美国打击古巴：现代以来“前所未有”的升级"
-    },
-    {
-      "id": "event-81801566f630ee0d",
-      "lead_id": "81801566f630ee0d",
-      "article_ids": [
-        "81801566f630ee0d"
-      ],
-      "category": "国际政治",
-      "title": "美国打击古巴的最新进展"
-    },
-    {
       "id": "event-252121be950e0344",
       "lead_id": "252121be950e0344",
       "article_ids": [
@@ -37703,33 +38269,6 @@
       ],
       "category": "科技与 AI",
       "title": "新AI工具可提前数年识别可致心脏病发作的心脏炎症"
-    },
-    {
-      "id": "event-07883bb37b9c0a9e",
-      "lead_id": "07883bb37b9c0a9e",
-      "article_ids": [
-        "07883bb37b9c0a9e"
-      ],
-      "category": "国际政治",
-      "title": "古特雷斯再譴責美國軍事打擊古巴 中方促美國停止進一步軍事行動"
-    },
-    {
-      "id": "event-8347def0ae45254c",
-      "lead_id": "8347def0ae45254c",
-      "article_ids": [
-        "8347def0ae45254c"
-      ],
-      "category": "国际政治",
-      "title": "梵蒂冈确认松狮幼犬属于教宗利奥府邸"
-    },
-    {
-      "id": "event-aea47d07eab6f3a8",
-      "lead_id": "aea47d07eab6f3a8",
-      "article_ids": [
-        "aea47d07eab6f3a8"
-      ],
-      "category": "国际政治",
-      "title": "重播：美国空袭古巴后，联合国秘书长呼吁停止军事行动"
     },
     {
       "id": "event-f362cc2851decea4",
@@ -37768,15 +38307,6 @@
       "title": "法国毒贩因法院失误潜逃"
     },
     {
-      "id": "event-bf1d05f15d7d7363",
-      "lead_id": "bf1d05f15d7d7363",
-      "article_ids": [
-        "bf1d05f15d7d7363"
-      ],
-      "category": "国际政治",
-      "title": "芬兰总统向BBC讲述普京为击落俄罗斯导弹致歉"
-    },
-    {
       "id": "event-05b892bc6cfd7085",
       "lead_id": "05b892bc6cfd7085",
       "article_ids": [
@@ -37786,22 +38316,16 @@
       "title": "距今约2700年 我国最早古琴实物修复后首次亮相"
     },
     {
-      "id": "event-f095a24c5109c4ef",
+      "id": "event-semantic-03e35115ea34a266",
       "lead_id": "f095a24c5109c4ef",
       "article_ids": [
-        "f095a24c5109c4ef"
+        "f095a24c5109c4ef",
+        "620c581224fa16cf",
+        "1d5f4606e71185d2"
       ],
       "category": "国际政治",
-      "title": "王毅稱中美只要摒棄成見就可互利共贏 為世界帶來正面預期"
-    },
-    {
-      "id": "event-c9195402cb75163f",
-      "lead_id": "c9195402cb75163f",
-      "article_ids": [
-        "c9195402cb75163f"
-      ],
-      "category": "国际政治",
-      "title": "美古局势：联合国秘书长警告勿进一步升级"
+      "title": "王毅在北京出席2026年国际形势与中国外交研讨会并发表讲话",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-5a1227d34abccc11",
@@ -37822,15 +38346,6 @@
       "title": "摄影：一份讣告"
     },
     {
-      "id": "event-620c581224fa16cf",
-      "lead_id": "620c581224fa16cf",
-      "article_ids": [
-        "620c581224fa16cf"
-      ],
-      "category": "国际政治",
-      "title": "王毅稱中國外交七亮點舉世矚目並影響深遠 各領域及方向卓有成效"
-    },
-    {
       "id": "event-36130514fdf05b14",
       "lead_id": "36130514fdf05b14",
       "article_ids": [
@@ -37838,24 +38353,6 @@
       ],
       "category": "国际政治",
       "title": "无人机与门罗主义等成为特朗普及官员为古巴空袭辩护的理由"
-    },
-    {
-      "id": "event-69b88b80c0297336",
-      "lead_id": "69b88b80c0297336",
-      "article_ids": [
-        "69b88b80c0297336"
-      ],
-      "category": "国际政治",
-      "title": "费霍确定就职投票日期，阿瓦斯卡尔对政府协议留悬念"
-    },
-    {
-      "id": "event-916abdb3de92b863",
-      "lead_id": "916abdb3de92b863",
-      "article_ids": [
-        "916abdb3de92b863"
-      ],
-      "category": "经济与投资",
-      "title": "马斯克、奥尔特曼等AI负责人将赴美国会作证"
     },
     {
       "id": "event-53aabcfb0f1a8487",
@@ -37894,15 +38391,6 @@
       "title": "哥伦比亚“性合同”丑闻震动政坛，佩特罗否认指控"
     },
     {
-      "id": "event-7998ac2eda1a4e6b",
-      "lead_id": "7998ac2eda1a4e6b",
-      "article_ids": [
-        "7998ac2eda1a4e6b"
-      ],
-      "category": "国际政治",
-      "title": "美国与古巴外交官在联合国安理会紧急会议上交锋"
-    },
-    {
       "id": "event-e8c915578ff653c2",
       "lead_id": "e8c915578ff653c2",
       "article_ids": [
@@ -37939,13 +38427,15 @@
       "title": "波兰图斯克警告：俄罗斯借空域侵犯试图分裂北约"
     },
     {
-      "id": "event-9180e18832abe07b",
+      "id": "event-semantic-3335f4a81735df2d",
       "lead_id": "9180e18832abe07b",
       "article_ids": [
-        "9180e18832abe07b"
+        "9180e18832abe07b",
+        "7f98195d8bc25eb5"
       ],
       "category": "国际政治",
-      "title": "真主党借助被推翻的阿萨德政权在叙利亚的武器重建"
+      "title": "真主党在叙利亚重建武器网络",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-bdc3b97165bf918b",
@@ -37957,13 +38447,15 @@
       "title": "哈西娜试图进入孟加拉国取得了什么成果？"
     },
     {
-      "id": "event-329b93b288749dfa",
+      "id": "event-semantic-7768b39b35d873fb",
       "lead_id": "329b93b288749dfa",
       "article_ids": [
-        "329b93b288749dfa"
+        "329b93b288749dfa",
+        "145a7b59eb523d50"
       ],
       "category": "国际政治",
-      "title": "普京与古巴国家主席通话"
+      "title": "美国对古巴军事打击后古巴国家主席表态及普京通话支持",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-3af30931914fdd3f",
@@ -38002,13 +38494,16 @@
       "title": "贵州“村字号”赛事搭台，非遗“唱”了什么戏？"
     },
     {
-      "id": "event-71d1520f68d54872",
+      "id": "event-semantic-cbe947280aa9eaa7",
       "lead_id": "71d1520f68d54872",
       "article_ids": [
-        "71d1520f68d54872"
+        "71d1520f68d54872",
+        "4e569b7166e418c7",
+        "80787b264e9098e9"
       ],
       "category": "国际政治",
-      "title": "孟加拉国：前领导人谢赫·哈西娜“最终寄生”于达卡与德里的双边关系"
+      "title": "哈西娜返国失败及对印度与孟加拉国关系的影响",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-f7fbf22fea969cb0",
@@ -38038,24 +38533,6 @@
       "title": "马来西亚警方查获逾300公斤疑似冰毒"
     },
     {
-      "id": "event-2cc245d218d3b2e0",
-      "lead_id": "2cc245d218d3b2e0",
-      "article_ids": [
-        "2cc245d218d3b2e0"
-      ],
-      "category": "国际政治",
-      "title": "台湾：特朗普就岛屿地位问题一点一点向中国让步"
-    },
-    {
-      "id": "event-164e9bc86ead8359",
-      "lead_id": "164e9bc86ead8359",
-      "article_ids": [
-        "164e9bc86ead8359"
-      ],
-      "category": "国际政治",
-      "title": "联合国安理会就古巴局势举行紧急会议"
-    },
-    {
       "id": "event-c3ee2abfe6855f3c",
       "lead_id": "c3ee2abfe6855f3c",
       "article_ids": [
@@ -38065,15 +38542,6 @@
       "title": "阿巴斯卡尔要求费霍埃其协议高于人民党对欧承诺"
     },
     {
-      "id": "event-19c9bbc50d8926a4",
-      "lead_id": "19c9bbc50d8926a4",
-      "article_ids": [
-        "19c9bbc50d8926a4"
-      ],
-      "category": "国际政治",
-      "title": "西班牙国王费利佩六世请保守派领袖费霍组阁"
-    },
-    {
       "id": "event-b458c24d69466643",
       "lead_id": "b458c24d69466643",
       "article_ids": [
@@ -38081,15 +38549,6 @@
       ],
       "category": "环境与气候",
       "title": "从野火到洪水：气候危机不断上升的代价"
-    },
-    {
-      "id": "event-a1294ddbdb60d81a",
-      "lead_id": "a1294ddbdb60d81a",
-      "article_ids": [
-        "a1294ddbdb60d81a"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯打击致乌克兰南部受创城市三人死亡"
     },
     {
       "id": "event-27009ca1352d8ca2",
@@ -38110,13 +38569,15 @@
       "title": "马德里酒店一名女子遭男子勒颈后死亡"
     },
     {
-      "id": "event-09c81eef5f7a4ffe",
+      "id": "event-semantic-d266000e71147fde",
       "lead_id": "09c81eef5f7a4ffe",
       "article_ids": [
+        "a1294ddbdb60d81a",
         "09c81eef5f7a4ffe"
       ],
       "category": "国际政治",
-      "title": "俄罗斯袭击乌克兰扎波罗热致数人死亡，正值第二次节日停火之前"
+      "title": "俄罗斯袭击乌克兰扎波罗热致人员死亡",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-a057979764da9e2e",
@@ -38144,24 +38605,6 @@
       ],
       "category": "国际政治",
       "title": "美国加州锡克教寺庙枪击案致1死5伤"
-    },
-    {
-      "id": "event-9480becbb9994eb0",
-      "lead_id": "9480becbb9994eb0",
-      "article_ids": [
-        "9480becbb9994eb0"
-      ],
-      "category": "国际政治",
-      "title": "西班牙：与极右翼谈判的右翼领袖费霍受命组阁"
-    },
-    {
-      "id": "event-93ef6f9b2af8c5dd",
-      "lead_id": "93ef6f9b2af8c5dd",
-      "article_ids": [
-        "93ef6f9b2af8c5dd"
-      ],
-      "category": "科技与 AI",
-      "title": "谷歌称黑客在数据泄露中窃取两个Gemini AI模型的代码"
     },
     {
       "id": "event-f26ab47b61913c8a",
@@ -38224,7 +38667,7 @@
         "e11864df47bf4a46"
       ],
       "category": "科技与 AI",
-      "title": "通过奥尔加与萨莎的信看乌克兰战争"
+      "title": "透过奥尔加与萨莎·库罗夫斯卡的书信看乌克兰战争"
     },
     {
       "id": "event-f09e42fef5d836c3",
@@ -38234,15 +38677,6 @@
       ],
       "category": "国际政治",
       "title": "中国汽车市场滑坡令专家困惑"
-    },
-    {
-      "id": "event-7f98195d8bc25eb5",
-      "lead_id": "7f98195d8bc25eb5",
-      "article_ids": [
-        "7f98195d8bc25eb5"
-      ],
-      "category": "国际政治",
-      "title": "真主党有了新的武器走私者，我们与他们见了面"
     },
     {
       "id": "event-e5a7922554fce0f0",
@@ -38308,15 +38742,6 @@
       "title": "涉对古巴动武，鲁比奥被美参议院传唤"
     },
     {
-      "id": "event-5a6fbdc1948863ed",
-      "lead_id": "5a6fbdc1948863ed",
-      "article_ids": [
-        "5a6fbdc1948863ed"
-      ],
-      "category": "国际政治",
-      "title": "许多古巴人更担心日常生存而非进一步袭击"
-    },
-    {
       "id": "event-18e7d5cce09ae32f",
       "lead_id": "18e7d5cce09ae32f",
       "article_ids": [
@@ -38344,13 +38769,15 @@
       "title": "人大常委会丨报告显示基层诊疗人次和占比连续5年“双提升”"
     },
     {
-      "id": "event-ea76d2716d646dbe",
+      "id": "event-semantic-981c9d56189df4a0",
       "lead_id": "ea76d2716d646dbe",
       "article_ids": [
-        "ea76d2716d646dbe"
+        "ea76d2716d646dbe",
+        "1566c60f140bc5b7"
       ],
       "category": "国际政治",
-      "title": "高市早苗遭日本政界批评：对美国依附到是非不分的地步"
+      "title": "日本首相高市早苗回避评价美国打击古巴引发批评",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-1c1cfa6e27125d68",
@@ -38371,22 +38798,13 @@
       "title": "马来西亚《2026年网络犯罪法》将于明年1月1日生效"
     },
     {
-      "id": "event-efd72545497f3885",
-      "lead_id": "efd72545497f3885",
-      "article_ids": [
-        "efd72545497f3885"
-      ],
-      "category": "科学与探索",
-      "title": "两名宇航员完成第三次太空行走修复国际空间站故障泵"
-    },
-    {
       "id": "event-635d8d53b279bffd",
       "lead_id": "635d8d53b279bffd",
       "article_ids": [
         "635d8d53b279bffd"
       ],
       "category": "社会与文化",
-      "title": "中央广播电视总台《2027年春节联欢晚会》四地分会场发布"
+      "title": "中央广播电视总台公布2027年春节联欢晚会四地分会场"
     },
     {
       "id": "event-9936dfc64cd97521",
@@ -38441,42 +38859,6 @@
       ],
       "category": "国际政治",
       "title": "铁靴所踏之处，只有废墟，何来人权？｜新漫评"
-    },
-    {
-      "id": "event-4e569b7166e418c7",
-      "lead_id": "4e569b7166e418c7",
-      "article_ids": [
-        "4e569b7166e418c7"
-      ],
-      "category": "国际政治",
-      "title": "哈西娜返国失败令印度陷入两难"
-    },
-    {
-      "id": "event-e31469c20abd28fc",
-      "lead_id": "e31469c20abd28fc",
-      "article_ids": [
-        "e31469c20abd28fc"
-      ],
-      "category": "国际政治",
-      "title": "尼日利亚一辆超载卡车翻车，41人死亡、71人受伤"
-    },
-    {
-      "id": "event-99c615f1b54b997a",
-      "lead_id": "99c615f1b54b997a",
-      "article_ids": [
-        "99c615f1b54b997a"
-      ],
-      "category": "国际政治",
-      "title": "美国打击古巴：1960年代以来最重大的军事升级？"
-    },
-    {
-      "id": "event-d5445ab2f19c5943",
-      "lead_id": "d5445ab2f19c5943",
-      "article_ids": [
-        "d5445ab2f19c5943"
-      ],
-      "category": "国际政治",
-      "title": "普京罕见近乎致歉，但芬兰领空事件果真是意外吗"
     },
     {
       "id": "event-27e52ef6031f5af4",
@@ -38542,15 +38924,6 @@
       "title": "李強：願同泰緬加強三方聯合打擊 徹底剷除網賭電詐毒瘤"
     },
     {
-      "id": "event-1d5f4606e71185d2",
-      "lead_id": "1d5f4606e71185d2",
-      "article_ids": [
-        "1d5f4606e71185d2"
-      ],
-      "category": "国际政治",
-      "title": "王毅稱2027年將做大國關係穩定維護者及國家利益捍衛者"
-    },
-    {
       "id": "event-dc51141fde8b7046",
       "lead_id": "dc51141fde8b7046",
       "article_ids": [
@@ -38567,24 +38940,6 @@
       ],
       "category": "国际政治",
       "title": "美国袭击古巴，就凭几张“航模”照片？"
-    },
-    {
-      "id": "event-1bd3d3f113649cba",
-      "lead_id": "1bd3d3f113649cba",
-      "article_ids": [
-        "1bd3d3f113649cba"
-      ],
-      "category": "国际政治",
-      "title": "美国在联合国安理会紧急会议上为打击古巴辩护"
-    },
-    {
-      "id": "event-1b86ecdae86d9f08",
-      "lead_id": "1b86ecdae86d9f08",
-      "article_ids": [
-        "1b86ecdae86d9f08"
-      ],
-      "category": "国际政治",
-      "title": "教宗在梵蒂冈迎接松狮犬幼犬马克斯"
     },
     {
       "id": "event-ff4d6e36d74eadda",
@@ -38713,15 +39068,6 @@
       "title": "芬兰与北约加强监控：一个月内第二枚导弹进入欧洲领土"
     },
     {
-      "id": "event-81884bef64e1bf4d",
-      "lead_id": "81884bef64e1bf4d",
-      "article_ids": [
-        "81884bef64e1bf4d"
-      ],
-      "category": "国际政治",
-      "title": "早间新闻简报：特朗普袭击古巴引发后续疑问"
-    },
-    {
       "id": "event-0ce6e8db7a6efb18",
       "lead_id": "0ce6e8db7a6efb18",
       "article_ids": [
@@ -38767,15 +39113,6 @@
       "title": "柏林：警方查获非法烟花仓库"
     },
     {
-      "id": "event-a5412ea7512f3d12",
-      "lead_id": "a5412ea7512f3d12",
-      "article_ids": [
-        "a5412ea7512f3d12"
-      ],
-      "category": "环境与气候",
-      "title": "山林火灾危险让位于强风，维多利亚州旅游热点大范围停电"
-    },
-    {
       "id": "event-a4c3dd93325c6d41",
       "lead_id": "a4c3dd93325c6d41",
       "article_ids": [
@@ -38803,40 +39140,27 @@
       "title": "从大漠孤烟到灯火胡杨 《垦荒》写下几代兵团人的史诗"
     },
     {
-      "id": "event-e49c7ddcc50ae535",
-      "lead_id": "e49c7ddcc50ae535",
-      "article_ids": [
-        "e49c7ddcc50ae535"
-      ],
-      "category": "国际政治",
-      "title": "分析人士称美国打击古巴意在迫使其政权更迭但华盛顿面临障碍"
-    },
-    {
-      "id": "event-8db734d2adee19e5",
+      "id": "event-semantic-e9b8ad4266dd6309",
       "lead_id": "8db734d2adee19e5",
       "article_ids": [
-        "8db734d2adee19e5"
+        "8db734d2adee19e5",
+        "c39a51441092f626",
+        "4d70c73d529b87e7"
       ],
       "category": "国际政治",
-      "title": "加沙战争死亡人数达7.5万：卫生部"
+      "title": "加沙卫生部称加沙战争死亡人数达7.5万",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-664c826d0b4f9844",
-      "lead_id": "664c826d0b4f9844",
-      "article_ids": [
-        "664c826d0b4f9844"
-      ],
-      "category": "国际政治",
-      "title": "外交部：美方應立即停止對古巴軍事行動 停止一切形式脅迫施壓"
-    },
-    {
-      "id": "event-8a54b13fa2149aab",
+      "id": "event-semantic-441b388d4edd4155",
       "lead_id": "8a54b13fa2149aab",
       "article_ids": [
-        "8a54b13fa2149aab"
+        "8a54b13fa2149aab",
+        "51d415196a1d479a"
       ],
       "category": "国际政治",
-      "title": "國家移民管理局：元旦假期迎出入境高峰 確保落實疏導及交通配套"
+      "title": "元旦假期全国口岸日均出入境旅客将达236万人次",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-f7925f2699ab44f9",
@@ -38866,13 +39190,15 @@
       "title": "印度新闻：曼尼普尔七名纳加族男子遭枪杀"
     },
     {
-      "id": "event-03c54b1ed9533b61",
+      "id": "event-semantic-72900ea54ab2f8e3",
       "lead_id": "03c54b1ed9533b61",
       "article_ids": [
-        "03c54b1ed9533b61"
+        "03c54b1ed9533b61",
+        "02ebd4e395161b06"
       ],
       "category": "国际政治",
-      "title": "德国新闻：勒沃库森建筑坍塌后数人仍失踪"
+      "title": "德国勒沃库森公寓楼坍塌",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-735cb3be0625a34d",
@@ -38882,15 +39208,6 @@
       ],
       "category": "社会与文化",
       "title": "李強晤柬埔寨首相 指願與柬方更緊密團結協作"
-    },
-    {
-      "id": "event-51d415196a1d479a",
-      "lead_id": "51d415196a1d479a",
-      "article_ids": [
-        "51d415196a1d479a"
-      ],
-      "category": "国际政治",
-      "title": "元旦假期日均出入境旅客将达236万人次"
     },
     {
       "id": "event-dbfd5a5f54ff35d4",
@@ -40996,7 +41313,7 @@
         "fb0451439658f2df"
       ],
       "category": "社会与文化",
-      "title": "Decoupling High-Frequency Kinematics from Open-Vocabulary Semantics for Egocentric Temporal Action Captioning"
+      "title": "高频率运动学与开放词汇语义解耦的第一人称时序动作字幕生成"
     },
     {
       "id": "event-59614b69e93507f4",
@@ -44167,15 +44484,6 @@
       "title": "已建成约2.6万公里 环疆通海“黄金大外环”建设进度条刷新→"
     },
     {
-      "id": "event-c39a51441092f626",
-      "lead_id": "c39a51441092f626",
-      "article_ids": [
-        "c39a51441092f626"
-      ],
-      "category": "国际政治",
-      "title": "加沙卫生部称加沙战争死亡人数达7.5万"
-    },
-    {
       "id": "event-48dfc9c1a3fcf1f2",
       "lead_id": "48dfc9c1a3fcf1f2",
       "article_ids": [
@@ -44185,13 +44493,15 @@
       "title": "湖北出台措施打造国家脑机接口医工交叉转化枢纽"
     },
     {
-      "id": "event-445870375dd9d59a",
+      "id": "event-semantic-83175a3a0daf6887",
       "lead_id": "445870375dd9d59a",
       "article_ids": [
-        "445870375dd9d59a"
+        "445870375dd9d59a",
+        "da8f60ac0d80b57d"
       ],
       "category": "经济与投资",
-      "title": "今年贸促会共审批出国展览计划1781项"
+      "title": "中国贸促会举行月度发布会公布展览计划与证书签发数据",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-44538795d4a6b619",
@@ -44245,34 +44555,7 @@
         "816bfebff3d9cdf8"
       ],
       "category": "国际政治",
-      "title": "National security cases, Abby Choi murder: Hong Kong’s biggest trials of 2026"
-    },
-    {
-      "id": "event-145a7b59eb523d50",
-      "lead_id": "145a7b59eb523d50",
-      "article_ids": [
-        "145a7b59eb523d50"
-      ],
-      "category": "国际政治",
-      "title": "古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒"
-    },
-    {
-      "id": "event-47cbf580084e50f2",
-      "lead_id": "47cbf580084e50f2",
-      "article_ids": [
-        "47cbf580084e50f2"
-      ],
-      "category": "科技与 AI",
-      "title": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”"
-    },
-    {
-      "id": "event-1566c60f140bc5b7",
-      "lead_id": "1566c60f140bc5b7",
-      "article_ids": [
-        "1566c60f140bc5b7"
-      ],
-      "category": "国际政治",
-      "title": "鸠山由纪夫怒批高市早苗：唯美是从！"
+      "title": "国安案件与蔡天凤谋杀案：香港2026年最大型审判"
     },
     {
       "id": "event-9c2f81bf36fc6a9d",
@@ -44309,15 +44592,6 @@
       ],
       "category": "国际政治",
       "title": "法国左翼批评特朗普：在部分分歧中显露团结"
-    },
-    {
-      "id": "event-da8f60ac0d80b57d",
-      "lead_id": "da8f60ac0d80b57d",
-      "article_ids": [
-        "da8f60ac0d80b57d"
-      ],
-      "category": "经济与投资",
-      "title": "中国贸促会：11月份累计签发各类证书同比增长9.35%"
     },
     {
       "id": "event-16fb9c3d1415c1b7",
@@ -44374,22 +44648,15 @@
       "title": "天津积分落户新规发布 2027年1月1日起施行"
     },
     {
-      "id": "event-84b958ba578204b0",
+      "id": "event-semantic-f58a89d03769b7ed",
       "lead_id": "84b958ba578204b0",
       "article_ids": [
-        "84b958ba578204b0"
+        "84b958ba578204b0",
+        "0244a66a1645d431"
       ],
       "category": "科技与 AI",
-      "title": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红"
-    },
-    {
-      "id": "event-a2e8d0703c320dfd",
-      "lead_id": "a2e8d0703c320dfd",
-      "article_ids": [
-        "a2e8d0703c320dfd"
-      ],
-      "category": "国际政治",
-      "title": "中国表示支持古巴捍卫国家主权与尊严"
+      "title": "A股开盘与午间行情",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-badd9f50cff93cd7",
@@ -44426,15 +44693,6 @@
       ],
       "category": "社会与文化",
       "title": "智能穿戴消费升温，南昌如何抢占新赛道？"
-    },
-    {
-      "id": "event-02ebd4e395161b06",
-      "lead_id": "02ebd4e395161b06",
-      "article_ids": [
-        "02ebd4e395161b06"
-      ],
-      "category": "国际政治",
-      "title": "德国西部建筑坍塌至少两人死亡，数人失踪"
     },
     {
       "id": "event-01ead438ed92d8de",
@@ -44509,15 +44767,6 @@
       "title": "中国生物产业大会2026生物制造创新创业大赛在广州举行"
     },
     {
-      "id": "event-516cf56154ebc5d0",
-      "lead_id": "516cf56154ebc5d0",
-      "article_ids": [
-        "516cf56154ebc5d0"
-      ],
-      "category": "国际政治",
-      "title": "直播：联合国安理会将就美国打击古巴举行紧急会议"
-    },
-    {
       "id": "event-7a1b0a3591e23eeb",
       "lead_id": "7a1b0a3591e23eeb",
       "article_ids": [
@@ -44527,13 +44776,15 @@
       "title": "中国电信集团云网运营部原副总经理许洪接受审查调查"
     },
     {
-      "id": "event-c0298d69c5ab3da8",
+      "id": "event-semantic-91809758d7139bb8",
       "lead_id": "c0298d69c5ab3da8",
       "article_ids": [
-        "c0298d69c5ab3da8"
+        "c0298d69c5ab3da8",
+        "721dca69d0d74b72"
       ],
       "category": "经济与投资",
-      "title": "体验消费“火”到仓库里？“淘瓷”成为年轻人的新乐趣"
+      "title": "年轻人“拼豆”等体验式消费走热",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-420282318f6e7654",
@@ -44608,13 +44859,15 @@
       "title": "超半数美国人反对军事打击古巴，民众在白宫外举行抗议集会"
     },
     {
-      "id": "event-15a385d5057e10fa",
+      "id": "event-semantic-1484c8da6b0768ac",
       "lead_id": "15a385d5057e10fa",
       "article_ids": [
-        "15a385d5057e10fa"
+        "15a385d5057e10fa",
+        "8ba3e759a7561814"
       ],
       "category": "经济与投资",
-      "title": "单抗类药物联盟集采开标 可用于治疗癌症、感染性疾病等"
+      "title": "单克隆抗体类药物全国联盟集采开标",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-2da5fb8f7f5d832e",
@@ -44626,24 +44879,6 @@
       "title": "巴西、加拿大和墨西哥敦促美国停止进一步打击古巴"
     },
     {
-      "id": "event-f244b91dbb4ef843",
-      "lead_id": "f244b91dbb4ef843",
-      "article_ids": [
-        "f244b91dbb4ef843"
-      ],
-      "category": "国际政治",
-      "title": "王毅：反對美國任意對古巴使用武力"
-    },
-    {
-      "id": "event-8ba3e759a7561814",
-      "lead_id": "8ba3e759a7561814",
-      "article_ids": [
-        "8ba3e759a7561814"
-      ],
-      "category": "经济与投资",
-      "title": "单抗类药物联盟集采今天开标"
-    },
-    {
       "id": "event-e26140fcaecc77b5",
       "lead_id": "e26140fcaecc77b5",
       "article_ids": [
@@ -44653,13 +44888,15 @@
       "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖"
     },
     {
-      "id": "event-cd4c293ce80c0273",
+      "id": "event-semantic-810c6b7e349642d3",
       "lead_id": "cd4c293ce80c0273",
       "article_ids": [
-        "cd4c293ce80c0273"
+        "cd4c293ce80c0273",
+        "8f3a85b39c99e897"
       ],
       "category": "国际政治",
-      "title": "苏丹边境冲突致数千人逃离，埃塞俄比亚紧张局势升级"
+      "title": "苏丹与埃塞俄比亚围绕RSF越境袭击的冲突",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-c3d12e0048837cd3",
@@ -44696,15 +44933,6 @@
       ],
       "category": "国际政治",
       "title": "阿斯塔纳中国文化中心新址启用 中哈两国民众共迎新年"
-    },
-    {
-      "id": "event-551bd3b83381fd25",
-      "lead_id": "551bd3b83381fd25",
-      "article_ids": [
-        "551bd3b83381fd25"
-      ],
-      "category": "国际政治",
-      "title": "普京宣布：俄导弹因技术故障误入芬兰，将彻查此事"
     },
     {
       "id": "event-4ab8554ad0a1ab60",
@@ -44824,15 +45052,6 @@
       "title": "一图梳理：对其封锁超过半世纪，美国“闪电袭击”古巴有何图谋？"
     },
     {
-      "id": "event-40cec53e2c28827d",
-      "lead_id": "40cec53e2c28827d",
-      "article_ids": [
-        "40cec53e2c28827d"
-      ],
-      "category": "国际政治",
-      "title": "Experts call Cuban drones targeted by US 'small' and 'unsophisticated'"
-    },
-    {
       "id": "event-a247bfb63603bdb3",
       "lead_id": "a247bfb63603bdb3",
       "article_ids": [
@@ -44849,15 +45068,6 @@
       ],
       "category": "国际政治",
       "title": "美国曾为古巴报复做准备，但报复未出现"
-    },
-    {
-      "id": "event-0244a66a1645d431",
-      "lead_id": "0244a66a1645d431",
-      "article_ids": [
-        "0244a66a1645d431"
-      ],
-      "category": "科技与 AI",
-      "title": "A股开盘：三大指数集体高开，超2300只个股飘红"
     },
     {
       "id": "event-d058f66e0109fc38",
@@ -44941,15 +45151,6 @@
       "title": "“百戏迎春”贺岁演出季在北京启幕 南北好戏将轮番登场"
     },
     {
-      "id": "event-a12f5c64690e9bb7",
-      "lead_id": "a12f5c64690e9bb7",
-      "article_ids": [
-        "a12f5c64690e9bb7"
-      ],
-      "category": "国际政治",
-      "title": "炸弹与断交：美国打击古巴之后接下来会怎样？"
-    },
-    {
       "id": "event-70e6502c9801df5d",
       "lead_id": "70e6502c9801df5d",
       "article_ids": [
@@ -44977,22 +45178,15 @@
       "title": "中国养老主题FOF面临清盘潮，基金关闭数量创新高"
     },
     {
-      "id": "event-ffa61424f1b89f0c",
+      "id": "event-semantic-d2232fa83b2e79d4",
       "lead_id": "ffa61424f1b89f0c",
       "article_ids": [
+        "a5412ea7512f3d12",
         "ffa61424f1b89f0c"
       ],
       "category": "国际政治",
-      "title": "澳大利亚南部发布“灾难性”丛林火灾风险警告"
-    },
-    {
-      "id": "event-4d70c73d529b87e7",
-      "lead_id": "4d70c73d529b87e7",
-      "article_ids": [
-        "4d70c73d529b87e7"
-      ],
-      "category": "国际政治",
-      "title": "加沙卫生部称加沙地带死亡人数达7.5万"
+      "title": "澳大利亚维多利亚州强风与丛林火灾风险",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-13e8ee9671eb3981",
@@ -45004,15 +45198,6 @@
       "title": "柏林如何试图提前应对跨年夜烟花事故"
     },
     {
-      "id": "event-c513b68a37b1bae2",
-      "lead_id": "c513b68a37b1bae2",
-      "article_ids": [
-        "c513b68a37b1bae2"
-      ],
-      "category": "国际政治",
-      "title": "特朗普称美国“可能采取到底”，世界各国领导人谴责对古巴的打击"
-    },
-    {
       "id": "event-c02479c354a6fcd7",
       "lead_id": "c02479c354a6fcd7",
       "article_ids": [
@@ -45020,15 +45205,6 @@
       ],
       "category": "社会与文化",
       "title": "2026世界年度账单出炉：150亿世界杯进项、483亿军费支出、1.18亿人背井离乡……还有多少“挂账”留给2027？"
-    },
-    {
-      "id": "event-8f3a85b39c99e897",
-      "lead_id": "8f3a85b39c99e897",
-      "article_ids": [
-        "8f3a85b39c99e897"
-      ],
-      "category": "国际政治",
-      "title": "苏丹与埃塞俄比亚就RSF越境袭击发生冲突"
     },
     {
       "id": "event-c23572c8fd66b4e1",
@@ -45040,22 +45216,15 @@
       "title": "“妈妈需要休养”：外籍家庭为何选择香港产后月嫂"
     },
     {
-      "id": "event-5666f343ea73ff37",
+      "id": "event-semantic-625ed4f60abbcf57",
       "lead_id": "5666f343ea73ff37",
       "article_ids": [
-        "5666f343ea73ff37"
+        "5666f343ea73ff37",
+        "fe77bc77c4877786"
       ],
       "category": "国际政治",
-      "title": "炸完古巴硬刚法国，特朗普回呛马克龙：法国和古巴毫无瓜葛，为什么要来插手？"
-    },
-    {
-      "id": "event-a992abf6f994da79",
-      "lead_id": "a992abf6f994da79",
-      "article_ids": [
-        "a992abf6f994da79"
-      ],
-      "category": "国际政治",
-      "title": "美国对古巴动武引发国内反弹！国会民主党人喊话：明年第一件事就是弹劾总统"
+      "title": "特朗普回应马克龙批评美国袭击古巴",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-f67fd41ff6be776c",
@@ -45065,15 +45234,6 @@
       ],
       "category": "国际政治",
       "title": "特朗普指责古巴资助“黑人的命也是命”抗议"
-    },
-    {
-      "id": "event-fe77bc77c4877786",
-      "lead_id": "fe77bc77c4877786",
-      "article_ids": [
-        "fe77bc77c4877786"
-      ],
-      "category": "国际政治",
-      "title": "特朗普回怼马克龙：少管古巴，先管好法国！"
     },
     {
       "id": "event-f9488860b64040bc",
@@ -45112,15 +45272,6 @@
       "title": "加拿大如何将文化爆款转化为软实力"
     },
     {
-      "id": "event-80787b264e9098e9",
-      "lead_id": "80787b264e9098e9",
-      "article_ids": [
-        "80787b264e9098e9"
-      ],
-      "category": "国际政治",
-      "title": "哈西娜未遂归国考验印度对孟加拉国的押注"
-    },
-    {
       "id": "event-fa2bb5738331ddfd",
       "lead_id": "fa2bb5738331ddfd",
       "article_ids": [
@@ -45139,24 +45290,6 @@
       "title": "美对古巴动武直播：哈瓦那抨击帝国侵略，誓言不让步"
     },
     {
-      "id": "event-84267903f0b37d2f",
-      "lead_id": "84267903f0b37d2f",
-      "article_ids": [
-        "84267903f0b37d2f"
-      ],
-      "category": "国际政治",
-      "title": "特朗普为古巴打击辩护，批评者质疑武器威胁证据"
-    },
-    {
-      "id": "event-936a110b6a92c8c0",
-      "lead_id": "936a110b6a92c8c0",
-      "article_ids": [
-        "936a110b6a92c8c0"
-      ],
-      "category": "国际政治",
-      "title": "古巴问题专家评美国空袭及该岛未来"
-    },
-    {
       "id": "event-696e7fda206540fc",
       "lead_id": "696e7fda206540fc",
       "article_ids": [
@@ -45164,15 +45297,6 @@
       ],
       "category": "国际政治",
       "title": "美军打击之下，古巴没有好选择"
-    },
-    {
-      "id": "event-721dca69d0d74b72",
-      "lead_id": "721dca69d0d74b72",
-      "article_ids": [
-        "721dca69d0d74b72"
-      ],
-      "category": "社会与文化",
-      "title": "一颗“小豆子”，凭啥硬控年轻人"
     },
     {
       "id": "event-de26bd77f8c1cf48",
@@ -45191,15 +45315,6 @@
       ],
       "category": "国际政治",
       "title": "被关押在伊朗的英国夫妇恳求国际援助"
-    },
-    {
-      "id": "event-d76431c99f0cd97b",
-      "lead_id": "d76431c99f0cd97b",
-      "article_ids": [
-        "d76431c99f0cd97b"
-      ],
-      "category": "国际政治",
-      "title": "古巴海军设施卫星图像揭示更多打击损害情况"
     },
     {
       "id": "event-a1d64ed516ba0680",
@@ -45336,7 +45451,7 @@
         "67a0507a516490af"
       ],
       "category": "科学与探索",
-      "title": "战乱中的苏丹在12州启动脊灰疫苗接种行动"
+      "title": "战乱中的苏丹在12个州启动脊髓灰质炎疫苗接种行动"
     },
     {
       "id": "event-409ea6e23f96d0df",
@@ -45368,45 +45483,48 @@
   ],
   "briefing": [
     {
-      "event_id": "event-1c8b12704424b7c6",
-      "article_id": "1c8b12704424b7c6",
+      "event_id": "event-semantic-61e0352aa3bee29a",
+      "article_id": "d25408793c460267",
       "category": "国际政治",
-      "title": "美国为何袭击古巴？",
-      "summary": "半岛电视台的哈拉·阿尔沙米解释美国此时袭击古巴的原因。",
+      "title": "西班牙国王费利佩六世请费霍组阁并确定就职投票日期",
+      "summary": "极右翼Vox掌握阿尔贝托·努涅斯·费霍上台的关键，1月12日至13日投票前组阁谈判仍未解决。",
       "selection": {
-        "impact": "本期观察",
-        "independent_sources": 8,
-        "recent_days": 2,
-        "social_heat": "unavailable",
-        "basis": "local"
-      }
-    },
-    {
-      "event_id": "event-8db734d2adee19e5",
-      "article_id": "8db734d2adee19e5",
-      "category": "国际政治",
-      "title": "加沙战争死亡人数达7.5万：卫生部",
-      "summary": "仅据标题：加沙战争死亡人数达7.5万：卫生部",
-      "selection": {
-        "impact": "战争与外交进展",
-        "independent_sources": 3,
+        "impact": "选举与权力变化",
+        "independent_sources": 4,
         "recent_days": 1,
         "social_heat": "unavailable",
-        "basis": "local"
+        "basis": "ai_shortlist",
+        "reason": "西班牙极右翼或借组阁进入政府，改变欧洲政治版图"
       }
     },
     {
-      "event_id": "event-09c81eef5f7a4ffe",
+      "event_id": "event-semantic-a6738e7d3617999d",
+      "article_id": "b7ee4328a8ff0cce",
+      "category": "国际政治",
+      "title": "美国空袭古巴哈瓦那海军设施及相关争议",
+      "summary": "特朗普2024年竞选承诺不卷入长期海外冲突，但其政府转而通过打击古巴展示对该地区的主导。",
+      "selection": {
+        "impact": "本期观察",
+        "independent_sources": 11,
+        "recent_days": 1,
+        "social_heat": "unavailable",
+        "basis": "ai_shortlist",
+        "reason": "美打击古巴或重塑西半球主导格局，影响地区力量平衡"
+      }
+    },
+    {
+      "event_id": "event-semantic-d266000e71147fde",
       "article_id": "09c81eef5f7a4ffe",
       "category": "国际政治",
-      "title": "俄罗斯袭击乌克兰扎波罗热致数人死亡，正值第二次节日停火之前",
+      "title": "俄罗斯袭击乌克兰扎波罗热致人员死亡",
       "summary": "地区州长 Mykhailo Semikin 周二称，俄无人机和火箭袭击扎波罗热，至少5人死亡，时值三次计划停火中的第二次之前。",
       "selection": {
         "impact": "国际安全",
-        "independent_sources": 1,
+        "independent_sources": 2,
         "recent_days": 1,
         "social_heat": "unavailable",
-        "basis": "local"
+        "basis": "ai_shortlist",
+        "reason": "停火间隙的袭击凸显俄乌冲突持续，冲击欧洲安全"
       }
     }
   ],
@@ -45452,5 +45570,9 @@
       "全球": 570
     }
   },
-  "reading_minutes": 172
+  "reading_minutes": 172,
+  "revision": 1,
+  "revision_note": "首次出版",
+  "published_at": "2026-12-30T07:21:07.912311+00:00",
+  "content_hash": "68a5154c48efc7e642d504edb6bca41ccd74683847cc1d87174263ac94e54395"
 }

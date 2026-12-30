@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-30",
+  "checked_at": "2026-12-30T07:21:08.159999+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "美国空袭古巴哈瓦那海军设施及相关争议",
+      "article_ids": [
+        "b7ee4328a8ff0cce",
+        "b34702655012ac91",
+        "cdae77837c331bee",
+        "a9cd68e3256244c1",
+        "e6e5c3475842a646",
+        "81801566f630ee0d",
+        "99c615f1b54b997a",
+        "81884bef64e1bf4d",
+        "e49c7ddcc50ae535",
+        "40cec53e2c28827d",
+        "a12f5c64690e9bb7",
+        "c513b68a37b1bae2",
+        "84267903f0b37d2f",
+        "936a110b6a92c8c0",
+        "d76431c99f0cd97b"
+      ],
+      "priority_score": 41,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Cuba strikes Trump again seeks dominate Western Hemisphere official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "美国空袭古巴后联合国安理会召开紧急会议",
+      "article_ids": [
+        "e004d450e4d9d6ce",
+        "a7ba407d7aabfd02",
+        "96046f0a1810e3b5",
+        "bd2982694290745b",
+        "ab24741c310c42ae",
+        "c9195402cb75163f",
+        "7998ac2eda1a4e6b",
+        "164e9bc86ead8359"
+      ],
+      "priority_score": 29,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:un.org U S strike Cuba is roundly criticized emergency meeting U N Security Council",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "U S strike Cuba is roundly criticized emergency meeting U N Security Council official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "西班牙国王费利佩六世请费霍组阁并确定就职投票日期",
+      "article_ids": [
+        "d25408793c460267",
+        "69b88b80c0297336",
+        "19c9bbc50d8926a4",
+        "9480becbb9994eb0"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Spanish MPs debate voting new right-wing PM Jan official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 11,
+  "attempts": 1
+}
