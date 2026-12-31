@@ -2,48 +2,39 @@
   "state": "complete",
   "model": "deepseek-flash",
   "enriched": 6,
-  "cached": 0,
+  "cached": 5,
   "failed": 0,
-  "reviewed": 6,
+  "reviewed": 0,
   "budget_exhausted": true,
-  "processed_at": "2026-12-30T07:19:51.482814+00:00",
-  "basic_translated": 3,
-  "basic_cached": 930,
-  "planned_tokens": 60000,
-  "semantic_event_groups": 33,
-  "morning_selected": 3,
+  "processed_at": "2026-12-31T03:35:28.454004+00:00",
+  "basic_translated": 900,
+  "basic_cached": 6,
+  "planned_tokens": 380000,
+  "semantic_event_groups": 32,
+  "morning_selected": 0,
+  "morning_fallback": "budget_or_daily_limit",
   "comparison_candidates": 12,
   "comparison_cached": 0,
   "comparison_state": "partial",
   "remaining": 0,
-  "detailed_remaining": 937,
+  "detailed_remaining": 1006,
   "usage": {
-    "calls": 14,
+    "calls": 165,
     "retries": 0,
-    "prompt_tokens": 36941,
-    "completion_tokens": 14713,
+    "prompt_tokens": 176995,
+    "completion_tokens": 70210,
     "missing_usage": 0,
     "reasoning_tokens": 0,
     "stages": {
       "edit": {
-        "calls": 12,
-        "prompt_tokens": 33081,
-        "completion_tokens": 13705
-      },
-      "morning": {
-        "calls": 1,
-        "prompt_tokens": 1620,
-        "completion_tokens": 145
-      },
-      "review": {
-        "calls": 1,
-        "prompt_tokens": 2240,
-        "completion_tokens": 863
+        "calls": 165,
+        "prompt_tokens": 176995,
+        "completion_tokens": 70210
       }
     }
   },
   "token_budget": 500000,
-  "accounted_tokens": 248230,
-  "opening_daily_usage": 196576,
+  "accounted_tokens": 289441,
+  "opening_daily_usage": 42236,
   "budget_basis": "UTF-8 bytes + framing + max output reserved before every attempt; settled from provider usage when available; unknown attempts retain reservation. Not a billing guarantee."
 }

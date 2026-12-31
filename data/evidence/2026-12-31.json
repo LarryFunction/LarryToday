@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-31",
+  "checked_at": "2026-12-31T03:41:03.171056+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "美方斡旋的乌克兰新年48小时停火生效",
+      "article_ids": [
+        "7f4fef3178106545",
+        "0318b9ca6ca3090d",
+        "4ac98e53006750fd",
+        "a04391c63a5af856"
+      ],
+      "priority_score": 24,
+      "materials": [],
+      "searches": [
+        {
+          "query": "New Year truce goes into effect Kyiv Moscow swap POWs official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "俄乌停火前互袭与战俘交换",
+      "article_ids": [
+        "5057d845d1fd325a",
+        "07f610aaec7e7e2f",
+        "880d6db030ae02e9",
+        "20617d5db5a88e54",
+        "45df09265a20ac1c"
+      ],
+      "priority_score": 22,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Russian Missiles Pound Kyiv Ukrainian Cities Hours Before Truce official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "特朗普称鲁比奥正与古巴代表谈判",
+      "article_ids": [
+        "e3d7cc27399d4b9e",
+        "6b6f6d22e6add514",
+        "3399575c639de8e6",
+        "f0e061f30f5f0136",
+        "804fbb47a984e6b3"
+      ],
+      "priority_score": 17,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Trump signals extremely good talks between Rubio unnamed Cuban officials official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 10,
+  "attempts": 1
+}

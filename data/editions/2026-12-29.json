@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-30T07:19:46.502791+00:00",
+  "updated_at": "2026-12-31T03:35:21.220304+00:00",
   "mode": "live",
   "sources_status": [
     {
@@ -640,40 +640,47 @@
   ],
   "comparisons": [],
   "ai_status": {
-    "state": "partial",
+    "state": "complete",
     "model": "deepseek-flash",
     "enriched": 0,
-    "cached": 0,
+    "cached": 1,
     "failed": 0,
     "reviewed": 0,
-    "budget_exhausted": false,
-    "processed_at": "2026-12-30T07:19:40.221593+00:00",
-    "basic_translated": 0,
-    "basic_cached": 324,
+    "budget_exhausted": true,
+    "processed_at": "2026-12-31T03:34:51.124075+00:00",
+    "basic_translated": 3,
+    "basic_cached": 323,
     "planned_tokens": 60000,
+    "semantic_event_groups": 27,
+    "morning_selected": 3,
     "comparison_candidates": 12,
     "comparison_cached": 0,
     "comparison_state": "partial",
-    "remaining": 3,
-    "detailed_remaining": 333,
+    "remaining": 0,
+    "detailed_remaining": 332,
     "usage": {
-      "calls": 2,
+      "calls": 13,
       "retries": 0,
-      "prompt_tokens": 898,
-      "completion_tokens": 568,
+      "prompt_tokens": 31605,
+      "completion_tokens": 10631,
       "missing_usage": 0,
       "reasoning_tokens": 0,
       "stages": {
         "edit": {
-          "calls": 2,
-          "prompt_tokens": 898,
-          "completion_tokens": 568
+          "calls": 12,
+          "prompt_tokens": 29954,
+          "completion_tokens": 10427
+        },
+        "morning": {
+          "calls": 1,
+          "prompt_tokens": 1651,
+          "completion_tokens": 204
         }
       }
     },
     "token_budget": 500000,
-    "accounted_tokens": 196576,
-    "opening_daily_usage": 195110,
+    "accounted_tokens": 42236,
+    "opening_daily_usage": 0,
     "budget_basis": "UTF-8 bytes + framing + max output reserved before every attempt; settled from provider usage when available; unknown attempts retain reservation. Not a billing guarantee."
   },
   "social_posts": [
@@ -759,7 +766,18 @@
       "section": "本期新闻",
       "title_zh": "美国新芯片出口管制可能如何影响中国和世界",
       "summary_zh": "措施获两院压倒性通过，将于1月1日成为法律，但特朗普总统未签署该法案。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5efc5fdd42ebada4",
+        "title": "特朗普不签署美国国会限制对华AI芯片出口的法案",
+        "evidence": "美国新芯片出口管制可能如何影响中国和世界"
+      },
+      "editorial_pick": {
+        "order": 0,
+        "reason": "美芯片出口管制将成法，或重塑中美技术贸易格局",
+        "evidence": "措施获两院压倒性通过，将于1月1日成为法律",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "9dc66af7e316a44e",
@@ -793,7 +811,12 @@
       "section": "本期新闻",
       "title_zh": "联合国安理会将就古巴问题召开紧急会议",
       "summary_zh": "此次紧急会议由俄罗斯和中国要求，将于周二（12月29日）举行。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-afcc5ad6014b2a4d",
+        "title": "古巴呼吁联合国安理会就美国空袭召开紧急会议",
+        "evidence": "此次紧急会议由俄罗斯和中国要求，将于周二（12月29日）举行"
+      }
     },
     {
       "id": "a6ddc922032dec5d",
@@ -866,7 +889,12 @@
       "section": "本期新闻",
       "title_zh": "世界各地城市爆发反对美国袭击古巴的抗议",
       "summary_zh": "仅据标题：世界各地城市爆发反对美国袭击古巴的抗议",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-ebf86aaba959d27a",
+        "title": "世界各地就美袭古巴举行抗议集会",
+        "evidence": "世界各地城市爆发反对美国袭击古巴的抗议"
+      }
     },
     {
       "id": "6d9c7eb0255de007",
@@ -904,7 +932,12 @@
       "section": "本期新闻",
       "title_zh": "美国打击古巴后，特朗普警告“我们还没完”",
       "summary_zh": "特朗普政府称被袭古巴设施藏有进攻性武器，袭击发生于黎明前，正值特朗普推动该国政权更迭；专家质疑哈瓦那武器的威胁。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bb48c47cc00e83d8",
+        "title": "美国打击古巴后特朗普警告报复并预示进一步行动",
+        "evidence": "美国打击古巴后，特朗普警告“我们还没完”"
+      }
     },
     {
       "id": "313221b45dc7c500",
@@ -1045,7 +1078,12 @@
       "section": "本期新闻",
       "title_zh": "普京：俄导弹因技术故障侵入芬兰领空",
       "summary_zh": "中新社莫斯科12月28日电 俄罗斯总统普京28日对俄媒表示，他当天与芬兰总统斯图布进行了通话，讨论了本月23日一枚俄罗斯导弹侵入芬兰领空并落在芬兰境内事件。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-3675da1a73fba814",
+        "title": "俄罗斯导弹进入芬兰领空事件",
+        "evidence": "讨论了本月23日一枚俄罗斯导弹侵入芬兰领空并落在芬兰境内事件"
+      }
     },
     {
       "id": "ede89237840030e5",
@@ -1186,7 +1224,12 @@
       "section": "本期新闻",
       "title_zh": "联合国秘书长谴责美国袭击古巴",
       "summary_zh": "中新社联合国12月28日电 联合国秘书长古特雷斯28日在纽约联合国总部谴责美国当天早些时候袭击古巴，呼吁各方保持最大限度克制。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-12af9b4c7cb10b7e",
+        "title": "各国及联合国对美袭古巴的反应与谴责",
+        "evidence": "联合国秘书长古特雷斯28日在纽约联合国总部谴责美国当天早些时候袭击古巴"
+      }
     },
     {
       "id": "5f37122dffc8dac7",
@@ -1258,7 +1301,18 @@
       "section": "本期新闻",
       "title_zh": "阿尔巴尼斯称澳大利亚不支持特朗普打击古巴：“我们不想看到又一场战争”",
       "summary_zh": "澳大利亚总理拒绝“谴责”美国对哈瓦那船厂的军事袭击，但表示不希望看到战争后果波及全球。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e36492de5e3f8532",
+        "title": "美国两党国会及国际方面对美国打击古巴的反应",
+        "evidence": "澳大利亚总理拒绝“谴责”美国对哈瓦那船厂的军事袭击"
+      },
+      "editorial_pick": {
+        "order": 1,
+        "reason": "美打击古巴引发澳等盟友罕见分歧，或重塑地区力量平衡",
+        "evidence": "澳大利亚总理拒绝“谴责”美国对哈瓦那船厂的军事袭击",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "c0db659b817b89a2",
@@ -1296,7 +1350,12 @@
       "section": "本期新闻",
       "title_zh": "对古巴的打击凸显拉美在美国政策上的分歧",
       "summary_zh": "周一，一些美国右翼盟友与左翼批评者一道，对美国在哈瓦那的军事行动表示担忧。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-12af9b4c7cb10b7e",
+        "title": "各国及联合国对美袭古巴的反应与谴责",
+        "evidence": "周一，一些美国右翼盟友与左翼批评者一道，对美国在哈瓦那的军事行动表示担忧"
+      }
     },
     {
       "id": "eb841146674947bd",
@@ -1340,7 +1399,7 @@
       "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
       "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
       "source_id": "nyt",
-      "category": "国际政治",
+      "category": "科技与 AI",
       "published_at": "2026-12-28T22:09:52+00:00",
       "feed_excerpt": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
       "summary": "",
@@ -1356,7 +1415,8 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
-        "国际事务"
+        "国际事务",
+        "芯片产业"
       ],
       "geography": {
         "kind": "single",
@@ -1367,7 +1427,10 @@
         ],
         "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "台湾拒绝特朗普称该岛属于中国的说法",
+      "summary_zh": "特朗普在警告一项收紧先进AI芯片对华销售管制的法案将很危险时，曾称台湾为“中国”。",
+      "ai_level": "basic_translation"
     },
     {
       "id": "f480571ee7a41cc9",
@@ -1406,7 +1469,12 @@
       "section": "本期新闻",
       "title_zh": "加沙卫生部称以色列-哈马斯战争巴勒斯坦死亡人数已达7.5万",
       "summary_zh": "加沙卫生部称，尽管停火脆弱，以色列军方行动在新政府领导下持续，巴勒斯坦死亡人数已达7.5万。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3824f6411cf43ac3",
+        "title": "加沙战争巴勒斯坦死亡人数达7.5万",
+        "evidence": "加沙卫生部称以色列-哈马斯战争巴勒斯坦死亡人数已达7.5万"
+      }
     },
     {
       "id": "5bbed9a44565fdfe",
@@ -1479,7 +1547,12 @@
       "section": "本期新闻",
       "title_zh": "以色列对加沙战争已致7.5万名巴勒斯坦人死亡",
       "summary_zh": "安瓦尔·阿布·拉亚拉被杀，使自2023年10月以来以色列对加沙战争中的巴勒斯坦死亡人数达到7.5万。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3824f6411cf43ac3",
+        "title": "加沙战争巴勒斯坦死亡人数达7.5万",
+        "evidence": "以色列对加沙战争已致7.5万名巴勒斯坦人死亡"
+      }
     },
     {
       "id": "5b65c79ba1e52264",
@@ -1623,7 +1696,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普在古巴想要什么",
       "summary_zh": "美国对哈瓦那的打击是总统谋求地区主导地位的一次重大升级。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3fb5a39985110584",
+        "title": "美国持续施压古巴的政治与外交背景",
+        "evidence": "美国对哈瓦那的打击是总统谋求地区主导地位的一次重大升级"
+      }
     },
     {
       "id": "ee5638b7e31f930b",
@@ -1658,7 +1736,12 @@
       "section": "本期新闻",
       "title_zh": "世界对美国打击古巴作出反应",
       "summary_zh": "美国对古巴实施打击后，世界各地爆发抗议活动。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-ebf86aaba959d27a",
+        "title": "世界各地就美袭古巴举行抗议集会",
+        "evidence": "美国对古巴实施打击后，世界各地爆发抗议活动"
+      }
     },
     {
       "id": "b3d1906bae869abe",
@@ -1771,7 +1854,12 @@
       "section": "本期新闻",
       "title_zh": "美方将长鑫存储移出五角大楼中国军工企业名单",
       "summary_zh": "美国国防部在联邦公报中披露移出长鑫存储，援引上诉法院8月18日认定五角大楼侵犯禾赛权利的裁决。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-9685225494f008d5",
+        "title": "美国将长鑫存储移出五角大楼中国军工企业名单",
+        "evidence": "美方将长鑫存储移出五角大楼中国军工企业名单"
+      }
     },
     {
       "id": "f1a4b09db9ea6af9",
@@ -1952,7 +2040,18 @@
       "section": "本期新闻",
       "title_zh": "早期官方计票确认拉多米尔·沙伊契奇赢得塞尔维亚总统选举",
       "summary_zh": "周一早期官方结果显示，化学学者拉多米尔·沙伊契奇在周末总统选举中取得压倒性胜利，重申学生运动的优势；两个月前该运动推翻了前强人亚历山大·武契奇的政府。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-2dc44d26ab9efd2d",
+        "title": "塞尔维亚总统选举萨伊契奇获胜",
+        "evidence": "周一早期官方结果显示，化学学者拉多米尔·沙伊契奇在周末总统选举中取得压倒性胜利，重申学生运动的优势"
+      },
+      "editorial_pick": {
+        "order": 2,
+        "reason": "学生运动候选人胜选，塞尔维亚政局转折或影响巴尔干局势",
+        "evidence": "化学学者拉多米尔·沙伊契奇在周末总统选举中取得压倒性胜利",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "0309db47aa39194c",
@@ -1989,7 +2088,12 @@
       "section": "本期新闻",
       "title_zh": "“计划是什么？”：连特朗普盟友也对新的古巴对外干预感到疲惫",
       "summary_zh": "美国打击古巴的消息分裂共和党人并遭民主党人广泛谴责，正值国会控制权易手前不到一周。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e36492de5e3f8532",
+        "title": "美国两党国会及国际方面对美国打击古巴的反应",
+        "evidence": "美国打击古巴的消息分裂共和党人并遭民主党人广泛谴责"
+      }
     },
     {
       "id": "44290c585600858b",
@@ -2059,7 +2163,12 @@
       "section": "本期新闻",
       "title_zh": "谢赫·哈西娜给孟加拉国和印度带来什么难题？",
       "summary_zh": "遭罢免的总理在国内面临死刑判决，仍寻求回国。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4d2b8e553c501b63",
+        "title": "孟加拉国前总理哈西娜试图结束流亡回国及边境受阻",
+        "evidence": "遭罢免的总理在国内面临死刑判决，仍寻求回国。"
+      }
     },
     {
       "id": "afaa395c1cf95eae",
@@ -2203,7 +2312,12 @@
       "section": "本期新闻",
       "title_zh": "美国打击古巴后澳多地拟抗议并呼吁结束奥库斯",
       "summary_zh": "绿党领袖肖布里奇谴责袭击为“犯罪”，悉尼、墨尔本、布里斯班和珀斯将举行抗议。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-ebf86aaba959d27a",
+        "title": "世界各地就美袭古巴举行抗议集会",
+        "evidence": "绿党领袖肖布里奇谴责袭击为“犯罪”，悉尼、墨尔本、布里斯班和珀斯将举行抗议"
+      }
     },
     {
       "id": "36de4c676e0af652",
@@ -2308,7 +2422,12 @@
       "section": "本期新闻",
       "title_zh": "苏丹为何指责埃塞俄比亚支持RSF？",
       "summary_zh": "苏丹宣布埃塞俄比亚为侵略国，指责其协助RSF跨境袭击。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6405e8c531deef58",
+        "title": "苏丹指控埃塞俄比亚介入苏丹内战并宣布其为侵略国",
+        "evidence": "苏丹宣布埃塞俄比亚为侵略国，指责其协助RSF跨境袭击"
+      }
     },
     {
       "id": "137d30758ed9e522",
@@ -2384,7 +2503,12 @@
       "section": "本期新闻",
       "title_zh": "民主党议员称“缺乏可信度”并誓言阻止特朗普对古巴的战争",
       "summary_zh": "民主党议员誓言在掌控国会两院前六天挑战特朗普对古巴的军事行动，共和党内部也质疑其理由和未经国会授权。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e36492de5e3f8532",
+        "title": "美国两党国会及国际方面对美国打击古巴的反应",
+        "evidence": "民主党议员誓言在掌控国会两院前六天挑战特朗普对古巴的军事行动"
+      }
     },
     {
       "id": "2201e25c8141e1ff",
@@ -2491,7 +2615,12 @@
       "section": "本期新闻",
       "title_zh": "古巴直播：总统迪亚斯-卡内尔称古巴绝不攻击美国但绝不放弃自卫主权",
       "summary_zh": "古巴领导人迪亚斯-卡内尔在古巴电视上讲话，随后前往美国驻哈瓦那大使馆前参加示威；特朗普在记者会上为周一上午对哈瓦那的轰炸辩护，并称可能“不会到此为止”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8482393532cf8754",
+        "title": "古巴总统迪亚斯-卡内尔回应美袭古巴及特朗普记者会",
+        "evidence": "特朗普在记者会上为周一上午对哈瓦那的轰炸辩护，并称可能“不会到此为止”"
+      }
     },
     {
       "id": "1a43eb59bb13c177",
@@ -2530,7 +2659,12 @@
       "section": "本期新闻",
       "title_zh": "美国袭击古巴后，美洲多国出现航班扰动",
       "summary_zh": "周一，古巴及美国通往该岛的主要门户包括迈阿密均出现航班取消和延误。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-c0854b6df08eb5e7",
+        "title": "美国空袭古巴引发航班扰动",
+        "evidence": "周一，古巴及美国通往该岛的主要门户包括迈阿密均出现航班取消和延误"
+      }
     },
     {
       "id": "485791368366f090",
@@ -2567,7 +2701,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普援引门罗主义为袭击古巴辩护：该主义的历史",
       "summary_zh": "门罗和西奥多·罗斯福总统塑造了该政策，为美国干预拉丁美洲等地区提供理由；特朗普则将其推向新高度。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3fb5a39985110584",
+        "title": "美国持续施压古巴的政治与外交背景",
+        "evidence": "特朗普援引门罗主义为袭击古巴辩护"
+      }
     },
     {
       "id": "ebd105bd7f4fe7dd",
@@ -2602,7 +2741,12 @@
       "section": "本期新闻",
       "title_zh": "古巴在美国袭击后呼吁联合国安理会召开紧急会议",
       "summary_zh": "古兹曼在纽约联合国总部发表上述讲话，数小时前美国战机轰炸了哈瓦那的军事设施以摧毁无人机。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-afcc5ad6014b2a4d",
+        "title": "古巴呼吁联合国安理会就美国空袭召开紧急会议",
+        "evidence": "古巴在美国袭击后呼吁联合国安理会召开紧急会议"
+      }
     },
     {
       "id": "503b1f46462147eb",
@@ -2675,7 +2819,12 @@
       "section": "本期新闻",
       "title_zh": "普京就俄罗斯导弹进入芬兰领空向芬兰“道歉”",
       "summary_zh": "普京为俄导弹进入芬兰领空道歉后，在莫斯科接待斯洛伐克总理菲科；菲科批评欧盟对俄制裁并呼吁对话。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3675da1a73fba814",
+        "title": "俄罗斯导弹进入芬兰领空事件",
+        "evidence": "普京为俄导弹进入芬兰领空道歉后"
+      }
     },
     {
       "id": "87151540985f0070",
@@ -2714,7 +2863,12 @@
       "section": "本期新闻",
       "title_zh": "数千人在欧洲集会反对美国袭击古巴",
       "summary_zh": "数千人周一在欧洲各国首都集会，举横幅反对美国对哈瓦那的袭击。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-ebf86aaba959d27a",
+        "title": "世界各地就美袭古巴举行抗议集会",
+        "evidence": "数千人周一在欧洲各国首都集会，举横幅反对美国对哈瓦那的袭击"
+      }
     },
     {
       "id": "76615ddbc4e2bac5",
@@ -2749,7 +2903,12 @@
       "section": "本期新闻",
       "title_zh": "普京承认芬兰领空遭导弹越境，归咎技术故障",
       "summary_zh": "普京在与芬兰总统通话时对领空侵犯表示遗憾。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3675da1a73fba814",
+        "title": "俄罗斯导弹进入芬兰领空事件",
+        "evidence": "普京承认芬兰领空遭导弹越境，归咎技术故障"
+      }
     },
     {
       "id": "678079f4d55e4170",
@@ -2786,7 +2945,12 @@
       "section": "本期新闻",
       "title_zh": "古巴人的声音缺席",
       "summary_zh": "在对古巴的袭击中，美国再次僭称有权在国际法之外干预一个主权国家。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8b52815a4dbe58e2",
+        "title": "美国对古巴发动军事打击及国际各方反应",
+        "evidence": "在对古巴的袭击中，美国再次僭称有权在国际法之外干预一个主权国家。"
+      }
     },
     {
       "id": "4a8e4a64229c822d",
@@ -2856,7 +3020,12 @@
       "section": "本期新闻",
       "title_zh": "通知显示美国将长鑫存储移出五角大楼中国军工企业名单",
       "summary_zh": "周一的决定出台之际，华盛顿正权衡进一步限制中国获取先进技术。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-9685225494f008d5",
+        "title": "美国将长鑫存储移出五角大楼中国军工企业名单",
+        "evidence": "通知显示美国将长鑫存储移出五角大楼中国军工企业名单"
+      }
     },
     {
       "id": "3b090eb7ccef43db",
@@ -3006,7 +3175,12 @@
       "section": "本期新闻",
       "title_zh": "普京称俄罗斯导弹越境进入芬兰是“无意”事件",
       "summary_zh": "俄罗斯总统普京证实，一枚俄罗斯巡航导弹上周越过边界进入芬兰，他称这是“无意”事件。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3675da1a73fba814",
+        "title": "俄罗斯导弹进入芬兰领空事件",
+        "evidence": "一枚俄罗斯巡航导弹上周越过边界进入芬兰"
+      }
     },
     {
       "id": "6bcf876435b0b92e",
@@ -3115,7 +3289,12 @@
       "section": "本期新闻",
       "title_zh": "美国轰炸古巴后，巴西与墨西哥谴责，拉美其余国家保持观望",
       "summary_zh": "华盛顿对哈瓦那的打击发生在委内瑞拉总统马杜罗被带走近一年后，当时此举曾确认美国在美洲霸权主义 doctrine 重新抬头，少有国家谴责特朗普的军事干预。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-12af9b4c7cb10b7e",
+        "title": "各国及联合国对美袭古巴的反应与谴责",
+        "evidence": "美国轰炸古巴后，巴西与墨西哥谴责，拉美其余国家保持观望"
+      }
     },
     {
       "id": "44cbbaa6010d638d",
@@ -3220,7 +3399,12 @@
       "section": "本期新闻",
       "title_zh": "埃塞俄比亚境内的苏丹准军事部队发动攻势后，地区局势升级风险上升",
       "summary_zh": "自12月25日来自埃塞俄比亚的苏丹快速支援部队士兵袭击苏丹边境一城镇后战斗持续，埃总理阿比·艾哈迈德目前否认本国参与。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6405e8c531deef58",
+        "title": "苏丹指控埃塞俄比亚介入苏丹内战并宣布其为侵略国",
+        "evidence": "自12月25日来自埃塞俄比亚的苏丹快速支援部队士兵袭击苏丹边境一城镇后战斗持续"
+      }
     },
     {
       "id": "8a205f49c21bf08c",
@@ -3243,13 +3427,23 @@
         "国际事务"
       ],
       "geography": {
-        "kind": "topic",
-        "code": "AFFAIRS",
-        "label": "国际事务",
-        "countries": [],
-        "basis": "主题归属，不推断国家"
+        "kind": "single",
+        "code": "FI",
+        "label": "芬兰",
+        "countries": [
+          "FI"
+        ],
+        "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "普京承认俄对芬兰被击落导弹负有“责任”并称系技术错误",
+      "summary_zh": "普京在与芬兰总统斯图布通话中向芬兰“致歉”；赫尔辛基认定该导弹为俄罗斯所有，其于12月23日在芬兰领空被击落。",
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3675da1a73fba814",
+        "title": "俄罗斯导弹进入芬兰领空事件",
+        "evidence": "普京承认俄对芬兰被击落导弹负有“责任”并称系技术错误"
+      }
     },
     {
       "id": "2c9d294dd7e03536",
@@ -3317,7 +3511,12 @@
       "section": "本期新闻",
       "title_zh": "美国在什么条件下有权对另一国采取军事行动？",
       "summary_zh": "特朗普以古巴发展无人机和导弹计划为由，为轰炸哈瓦那港辩护；该军事行动的合法性随即受到质疑。相关文本如何规定？",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3bb9db05711d7a52",
+        "title": "美国对古巴军事袭击引发国际质疑",
+        "evidence": "特朗普以古巴发展无人机和导弹计划为由，为轰炸哈瓦那港辩护；该军事行动的合法性随即受到质疑。"
+      }
     },
     {
       "id": "3aed7f45fc35a35c",
@@ -3381,15 +3580,24 @@
         "国际事务"
       ],
       "geography": {
-        "kind": "single",
-        "code": "US",
-        "label": "美国",
+        "kind": "pair",
+        "code": "US / CU",
+        "label": "美国 / 古巴",
         "countries": [
-          "US"
+          "US",
+          "CU"
         ],
         "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "古巴人因美国袭击爆炸声惊醒，担忧接下来会发生什么",
+      "summary_zh": "一些古巴人在袭击面前表现强硬，另一些人则希望袭击可能带来改变。",
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a3ef22b7db75a796",
+        "title": "美国对古巴实施打击后哈瓦那发生爆炸",
+        "evidence": "古巴人因美国袭击爆炸声惊醒"
+      }
     },
     {
       "id": "5084091c65fac0c5",
@@ -3871,7 +4079,12 @@
       "section": "本期新闻",
       "title_zh": "古巴：美国空袭后特朗普发出严厉警告",
       "summary_zh": "特朗普周一警告古巴，若对美国夜间空袭哈瓦那进行报复，将面临“毁灭性、压倒性”打击，并称空袭“完全成功”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bb48c47cc00e83d8",
+        "title": "美国打击古巴后特朗普警告报复并预示进一步行动",
+        "evidence": "特朗普周一警告古巴，若对美国夜间空袭哈瓦那进行报复，将面临“毁灭性、压倒性”打击"
+      }
     },
     {
       "id": "2fcff7fd9afaacaa",
@@ -3943,7 +4156,12 @@
       "section": "本期新闻",
       "title_zh": "普京称俄罗斯导弹因“故障”进入芬兰领空并承担责任",
       "summary_zh": "芬兰总统府称，普京告知芬兰总统斯图布，上周在芬兰中部被击落的俄巡航导弹因“技术故障”进入芬领空。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3675da1a73fba814",
+        "title": "俄罗斯导弹进入芬兰领空事件",
+        "evidence": "上周在芬兰中部被击落的俄巡航导弹因“技术故障”进入芬领空"
+      }
     },
     {
       "id": "316820d733c3b05d",
@@ -4113,7 +4331,12 @@
       "section": "本期新闻",
       "title_zh": "回放：美国打击古巴后，特朗普称赞“完美表现”",
       "summary_zh": "特朗普12月28日称，他尚未“结束”对古巴的行动，并暗示若古巴领导人不屈从政府要求，可能还会发生更多袭击。特朗普在佛罗里达州海湖庄园对记者说：“我们还没结束。”“我们做了一件了不起的事，这是一次伟大的打击。委内瑞拉是一次伟大的打击。伊朗是一次伟大的打击。”",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bb48c47cc00e83d8",
+        "title": "美国打击古巴后特朗普警告报复并预示进一步行动",
+        "evidence": "特朗普12月28日称，他尚未“结束”对古巴的行动"
+      }
     },
     {
       "id": "b7130d00205fbbeb",
@@ -4224,7 +4447,12 @@
       "section": "本期新闻",
       "title_zh": "塞尔维亚新总统、化学教授拉多米尔·萨伊契奇是谁？",
       "summary_zh": "周一初步官方结果确认拉多米尔·萨伊契奇在塞尔维亚总统选举中大胜，重申学生运动主导地位。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-2dc44d26ab9efd2d",
+        "title": "塞尔维亚总统选举萨伊契奇获胜",
+        "evidence": "周一初步官方结果确认拉多米尔·萨伊契奇在塞尔维亚总统选举中大胜，重申学生运动主导地位。"
+      }
     },
     {
       "id": "f98b2781d73a7616",
@@ -4259,7 +4487,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普警告美国可能“一路走到底”，古巴领导人誓言抵抗",
       "summary_zh": "此次袭击是特朗普政府施压古巴行动的急剧升级，也是这位以不介入海外冲突为竞选承诺的总统发起的最新军事行动。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bb48c47cc00e83d8",
+        "title": "美国打击古巴后特朗普警告报复并预示进一步行动",
+        "evidence": "特朗普警告美国可能“一路走到底”，古巴领导人誓言抵抗"
+      }
     },
     {
       "id": "3c1a48fb26f90e3b",
@@ -4514,7 +4747,12 @@
       "section": "本期新闻",
       "title_zh": "古巴国家主席否认美国指控 多国发声谴责美方军事行动",
       "summary_zh": "中新社北京12月28日电 综合消息：古巴国家主席迪亚斯-卡内尔28日在社交媒体上驳斥了美国政府对古巴发动军事袭击的理由。他强调，古巴从未采购或研制用于攻击美国领土的进攻性武器，今后也不会这样做。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-3bb9db05711d7a52",
+        "title": "美国对古巴军事袭击引发国际质疑",
+        "evidence": "古巴国家主席迪亚斯-卡内尔28日在社交媒体上驳斥了美国政府对古巴发动军事袭击的理由。"
+      }
     },
     {
       "id": "e07e5e39dd24c905",
@@ -4590,7 +4828,12 @@
       "section": "本期新闻",
       "title_zh": "迈阿密古巴流亡者因攻击古巴而欢呼：“特朗普要对他们动手了”",
       "summary_zh": "数百名古巴人聚集在佛罗里达州流亡者堡垒凡尔赛餐厅，庆祝这次军事行动。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-16dbb90e73a62955",
+        "title": "美国打击古巴后迈阿密古巴侨民集会支持特朗普",
+        "evidence": "数百名古巴人聚集在佛罗里达州流亡者堡垒凡尔赛餐厅，庆祝这次军事行动"
+      }
     },
     {
       "id": "7c57e1639dd2717c",
@@ -4665,7 +4908,12 @@
       "section": "本期新闻",
       "title_zh": "塞尔维亚选举：宣布获胜者拉多米尔·赛契奇是谁？",
       "summary_zh": "官方结果尚未公布，学生名单运动宣布其候选人赛契奇大胜；该运动两个月前终结了武契奇14年的政治主导。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-2dc44d26ab9efd2d",
+        "title": "塞尔维亚总统选举萨伊契奇获胜",
+        "evidence": "官方结果尚未公布，学生名单运动宣布其候选人赛契奇大胜；该运动两个月前终结了武契奇14年的政治主导。"
+      }
     },
     {
       "id": "b4e71a1dac21c68c",
@@ -4704,7 +4952,12 @@
       "section": "本期新闻",
       "title_zh": "美国打击古巴后，迈阿密古巴侨民集会支持特朗普",
       "summary_zh": "美国近期对古巴发动军事打击后，迈阿密的古巴裔美国人周一挥舞美国与古巴国旗集会，高喊支持特朗普并呼吁结束古巴共产主义。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-16dbb90e73a62955",
+        "title": "美国打击古巴后迈阿密古巴侨民集会支持特朗普",
+        "evidence": "美国近期对古巴发动军事打击后，迈阿密的古巴裔美国人周一挥舞美国与古巴国旗集会"
+      }
     },
     {
       "id": "7aed6edbc3e1c582",
@@ -4780,7 +5033,12 @@
       "section": "本期新闻",
       "title_zh": "世界领导人回应美国袭击古巴，以谴责为主",
       "summary_zh": "从美国盟友法国到地区大国墨西哥和巴西，美国夜间对古巴发动“精确打击”后，国际谴责迅速出现。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-12af9b4c7cb10b7e",
+        "title": "各国及联合国对美袭古巴的反应与谴责",
+        "evidence": "从美国盟友法国到地区大国墨西哥和巴西，美国夜间对古巴发动“精确打击”后，国际谴责迅速出现"
+      }
     },
     {
       "id": "48cfed86ad4719c8",
@@ -4818,7 +5076,12 @@
       "section": "本期新闻",
       "title_zh": "民主党抨击特朗普未经国会授权对古巴行动：“美国不需要另一场战争”",
       "summary_zh": "参众两院领导人宣布将针对总统的“军事冒险主义”采取措施，因国会将于1月3日出现民主党多数。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e36492de5e3f8532",
+        "title": "美国两党国会及国际方面对美国打击古巴的反应",
+        "evidence": "参众两院领导人宣布将针对总统的“军事冒险主义”采取措施"
+      }
     },
     {
       "id": "8a4cd97c89faf4f6",
@@ -4856,7 +5119,12 @@
       "section": "本期新闻",
       "title_zh": "🔴现场直播：美国军事打击哈瓦那后特朗普举行记者会",
       "summary_zh": "仅据标题：🔴现场直播：美国军事打击哈瓦那后特朗普举行记者会",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8482393532cf8754",
+        "title": "古巴总统迪亚斯-卡内尔回应美袭古巴及特朗普记者会",
+        "evidence": "美国军事打击哈瓦那后特朗普举行记者会"
+      }
     },
     {
       "id": "59c03b5d9e195e18",
@@ -4995,7 +5263,12 @@
       "section": "本期新闻",
       "title_zh": "喀麦隆演出组织者被捕，死伤人群踩踏引发愤怒",
       "summary_zh": "刚果裔法国说唱歌手Tiakola在喀麦隆首都雅温得演出发生人群踩踏致21死31伤后，组织者被捕，幸存者质疑安保。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3fa0669081b46467",
+        "title": "喀麦隆Tiakola音乐会踩踏事故",
+        "evidence": "Tiakola在喀麦隆首都雅温得演出发生人群踩踏致21死31伤后，组织者被捕"
+      }
     },
     {
       "id": "163abb019cb668a4",
@@ -5033,7 +5306,12 @@
       "section": "本期新闻",
       "title_zh": "新加坡就与英伟达AI芯片走私案有关的案件起诉Megaspeed",
       "summary_zh": "在美国调查涉嫌帮助向中国走私英伟达先进AI芯片后，新加坡对Megaspeed提起指控；此前有披露称英伟达CEO黄仁勋与一名疑似中国间谍有婚外情。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-ce49f864bb95e201",
+        "title": "新加坡就英伟达AI芯片走私案起诉Megaspeed",
+        "evidence": "新加坡就与英伟达AI芯片走私案有关的案件起诉Megaspeed"
+      }
     },
     {
       "id": "d7a404a40f83d1c0",
@@ -5102,7 +5380,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普为何难以在古巴找到愿意配合的新领导人",
       "summary_zh": "美政府官员已要求情报机构物色可能接掌权力的领导人。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3fb5a39985110584",
+        "title": "美国持续施压古巴的政治与外交背景",
+        "evidence": "美政府官员已要求情报机构物色可能接掌权力的领导人"
+      }
     },
     {
       "id": "4db0dcb900d5c695",
@@ -5591,7 +5874,12 @@
       "section": "本期新闻",
       "title_zh": "美国打击与古巴空域禁令引发地区航班延误担忧",
       "summary_zh": "加勒比业内人士和官员称目前航空交通影响有限，但担心美国在古巴的长期行动外溢，延误依赖旅游业的地区航班和邮轮。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-c0854b6df08eb5e7",
+        "title": "美国空袭古巴引发航班扰动",
+        "evidence": "加勒比业内人士和官员称目前航空交通影响有限，但担心美国在古巴的长期行动外溢"
+      }
     },
     {
       "id": "c789e46e21097511",
@@ -6040,7 +6328,12 @@
       "section": "本期新闻",
       "title_zh": "费霍与阿瓦斯卡尔就古巴问题分歧：人民党要求尊重国际法，Vox支持特朗普",
       "summary_zh": "Vox领导人称将支持“任何限制该政权对其他国家和本国人民进攻能力的行动”，人民党则要求尊重国际法。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e36492de5e3f8532",
+        "title": "美国两党国会及国际方面对美国打击古巴的反应",
+        "evidence": "Vox领导人称将支持“任何限制该政权对其他国家和本国人民进攻能力的行动”，人民党则要求尊重国际法"
+      }
     },
     {
       "id": "840f50537d30e97f",
@@ -6077,7 +6370,12 @@
       "section": "本期新闻",
       "title_zh": "孟加拉国前领导人谢赫·哈西娜试图结束流亡回国 其党派称",
       "summary_zh": "谢赫·哈西娜2024年学生领导革命后逃往印度，她高调抵达边境城镇但未能进入祖国。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4d2b8e553c501b63",
+        "title": "孟加拉国前总理哈西娜试图结束流亡回国及边境受阻",
+        "evidence": "孟加拉国前领导人谢赫·哈西娜试图结束流亡回国"
+      }
     },
     {
       "id": "efe258980bbda8df",
@@ -6229,7 +6527,12 @@
       "section": "本期新闻",
       "title_zh": "拉美国家对古巴遭袭立场分裂：阿根廷和哥伦比亚辩护，巴西和墨西哥谴责",
       "summary_zh": "米莱转发称军事行动为保护大陆所必需；卢拉称其公然违反国际法。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-12af9b4c7cb10b7e",
+        "title": "各国及联合国对美袭古巴的反应与谴责",
+        "evidence": "阿根廷和哥伦比亚辩护，巴西和墨西哥谴责"
+      }
     },
     {
       "id": "a2dfcd4c3918127e",
@@ -6450,7 +6753,12 @@
       "section": "本期新闻",
       "title_zh": "哈瓦那目击者称听到无人机并感到爆炸，“大家都醒了”",
       "summary_zh": "特朗普称美国对古巴实施“精确打击”后，两名目击者描述在哈瓦那听到无人机声并感受到爆炸冲击。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a3ef22b7db75a796",
+        "title": "美国对古巴实施打击后哈瓦那发生爆炸",
+        "evidence": "特朗普称美国对古巴实施“精确打击”后，两名目击者描述在哈瓦那听到无人机声并感受到爆炸冲击"
+      }
     },
     {
       "id": "ffc9435ef0cf8816",
@@ -6625,7 +6933,12 @@
       "section": "本期新闻",
       "title_zh": "联合国秘书长称美国对古巴军事袭击违反国际法",
       "summary_zh": "联合国秘书长古特雷斯谴责美国在周一凌晨对古巴的军事袭击违反国际法。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3bb9db05711d7a52",
+        "title": "美国对古巴军事袭击引发国际质疑",
+        "evidence": "联合国秘书长古特雷斯谴责美国在周一凌晨对古巴的军事袭击违反国际法。"
+      }
     },
     {
       "id": "6389182d7b71c600",
@@ -6931,7 +7244,12 @@
       "section": "本期新闻",
       "title_zh": "美國對古巴發動打擊 中方強烈譴責促立即停止對古巴軍事行動",
       "summary_zh": "美國對古巴發動打擊，在北京，外交部表示強烈譴責，指出美國再次對一個主權國家動武，嚴重違反國際法，侵犯古巴主權，違反《聯合國憲章》宗旨和原則，威脅拉美和加勒比地區乃至世界和平與安全。 發言人回應有關提問時又說，中方敦促美方立即停止對古巴的軍事行動、封鎖制裁等任何形式的脅迫施壓。中方將同國際社會一起，堅定支持古巴維護國家主權和安全。 被問到美軍對古巴的行動中是否有中國公民傷亡，發言人說，目前未有中國公民傷亡報告。 編輯：鄭皓璟",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-8b52815a4dbe58e2",
+        "title": "美国对古巴发动军事打击及国际各方反应",
+        "evidence": "美國對古巴發動打擊 中方強烈譴責促立即停止對古巴軍事行動"
+      }
     },
     {
       "id": "b20be723f22dbd98",
@@ -7064,7 +7382,12 @@
       "section": "本期新闻",
       "title_zh": "世界对美军打击古巴表示沮丧并予以谴责",
       "summary_zh": "美军打击古巴引发国际谴责，一些政界人士质疑其合法性并警告防止进一步升级。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-12af9b4c7cb10b7e",
+        "title": "各国及联合国对美袭古巴的反应与谴责",
+        "evidence": "美军打击古巴引发国际谴责"
+      }
     },
     {
       "id": "1da7fae8d153bd38",
@@ -7101,7 +7424,12 @@
       "section": "本期新闻",
       "title_zh": "全国铁路定新图开新线 流动中国添活力",
       "summary_zh": "全国铁路定新图开新线 流动中国添活力-",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-e90ae97bd4b73b1a",
+        "title": "中国全国铁路实行新列车运行图",
+        "evidence": "全国铁路定新图开新线"
+      }
     },
     {
       "id": "80d845bae71cc40a",
@@ -7314,7 +7642,12 @@
       "section": "本期新闻",
       "title_zh": "苏丹指责埃塞俄比亚介入内战，威胁地区稳定",
       "summary_zh": "苏丹指责邻国埃塞俄比亚介入其破坏性内战，引发对非洲之角出现危险新地区冲突的担忧。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6405e8c531deef58",
+        "title": "苏丹指控埃塞俄比亚介入苏丹内战并宣布其为侵略国",
+        "evidence": "苏丹指责邻国埃塞俄比亚介入其破坏性内战"
+      }
     },
     {
       "id": "fc55c312b93a3aca",
@@ -7353,7 +7686,12 @@
       "section": "本期新闻",
       "title_zh": "从革命到特朗普能源封锁：美古紧张关系时间线",
       "summary_zh": "近年制裁与外交紧张加剧，凸显两国关系的持续复杂性。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3fb5a39985110584",
+        "title": "美国持续施压古巴的政治与外交背景",
+        "evidence": "从革命到特朗普能源封锁：美古紧张关系时间线"
+      }
     },
     {
       "id": "9e1cee20adcf8f0b",
@@ -7624,7 +7962,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普威胁若古巴报复将发动“毁灭性”攻击",
       "summary_zh": "特朗普称美国进一步对古巴军事行动不太可能，但警告哈瓦那不要报复；古巴坚称“对美国或任何其他国家都不构成任何威胁”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bb48c47cc00e83d8",
+        "title": "美国打击古巴后特朗普警告报复并预示进一步行动",
+        "evidence": "特朗普称美国进一步对古巴军事行动不太可能，但警告哈瓦那不要报复"
+      }
     },
     {
       "id": "55458b5096c4cf31",
@@ -7702,7 +8045,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普称不会签署严格限制AI芯片出口的法案",
       "summary_zh": "特朗普称该法案会损害美国与中国的关系，但仍会让其在他未签署的情况下推进。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5efc5fdd42ebada4",
+        "title": "特朗普不签署美国国会限制对华AI芯片出口的法案",
+        "evidence": "特朗普称不会签署严格限制AI芯片出口的法案"
+      }
     },
     {
       "id": "99911ea666d5c74e",
@@ -7740,7 +8088,12 @@
       "section": "本期新闻",
       "title_zh": "美国打击古巴后，特朗普称“我们还没完”",
       "summary_zh": "特朗普称美国打击哈瓦那军事设施是为“消除其进攻性无人机和导弹计划”；古巴总统称政权希望避免军事升级，但誓言捍卫国家。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bb48c47cc00e83d8",
+        "title": "美国打击古巴后特朗普警告报复并预示进一步行动",
+        "evidence": "美国打击古巴后，特朗普称“我们还没完”"
+      }
     },
     {
       "id": "abc98dcf3c6e0850",
@@ -7778,7 +8131,12 @@
       "section": "本期新闻",
       "title_zh": "马克龙谴责美国对古巴军事打击违反国际法",
       "summary_zh": "法国总统马克龙谴责美国周一对古巴的军事打击违反国际法，并敦促华盛顿保持克制；法国左右两翼政界人士呼吁采取外交行动防止加勒比地区冲突扩大。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-12af9b4c7cb10b7e",
+        "title": "各国及联合国对美袭古巴的反应与谴责",
+        "evidence": "法国总统马克龙谴责美国周一对古巴的军事打击违反国际法"
+      }
     },
     {
       "id": "41b97d2fd94cf045",
@@ -8052,7 +8410,12 @@
       "section": "本期新闻",
       "title_zh": "苏丹宣布埃塞俄比亚为“侵略国”，呼吁联合国紧急会议",
       "summary_zh": "苏丹周日指埃塞俄比亚允许跨境袭击，将其列为“侵略国”；数千人逃离战事，担心苏丹近四年战争出现新战线，苏丹请求安理会周一紧急开会。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6405e8c531deef58",
+        "title": "苏丹指控埃塞俄比亚介入苏丹内战并宣布其为侵略国",
+        "evidence": "苏丹周日指埃塞俄比亚允许跨境袭击，将其列为“侵略国”"
+      }
     },
     {
       "id": "2361dd35f6d9883d",
@@ -8087,7 +8450,12 @@
       "section": "本期新闻",
       "title_zh": "全国铁路实行新的列车运行图",
       "summary_zh": "全国铁路实行新的列车运行图-",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-e90ae97bd4b73b1a",
+        "title": "中国全国铁路实行新列车运行图",
+        "evidence": "全国铁路实行新的列车运行图"
+      }
     },
     {
       "id": "c6cba595f9b7c649",
@@ -8573,7 +8941,12 @@
       "section": "本期新闻",
       "title_zh": "新加坡成为首个就英伟达芯片丑闻指控Megaspeed的国家",
       "summary_zh": "该公司因涉嫌芯片走私及一名前高管与黄仁勋的婚外情而受到审查。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-ce49f864bb95e201",
+        "title": "新加坡就英伟达AI芯片走私案起诉Megaspeed",
+        "evidence": "新加坡成为首个就英伟达芯片丑闻指控Megaspeed的国家"
+      }
     },
     {
       "id": "e40e23be084fbc9b",
@@ -8639,7 +9012,12 @@
       "section": "本期新闻",
       "title_zh": "塞尔维亚学生主导运动宣布在总统选举中获胜",
       "summary_zh": "民调机构CRTA初步数据显示，学生名单候选人Radomir Saičić获得83.7%选票。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-2dc44d26ab9efd2d",
+        "title": "塞尔维亚总统选举萨伊契奇获胜",
+        "evidence": "民调机构CRTA初步数据显示，学生名单候选人Radomir Saičić获得83.7%选票。"
+      }
     },
     {
       "id": "b86f41a474dcb07b",
@@ -8703,7 +9081,12 @@
       "section": "本期新闻",
       "title_zh": "人工智能法草案提請審議 從發展、治理和國際合作等作出規定",
       "summary_zh": "十四屆全國人大常委會第二十六次會議今日起一連四日在北京舉行，多條草案及修訂草案提請全國人大常委會會議審議，其中人工智能法草案首次提請審議。 新華社報道，草案共6章、81條，從人工智能發展、治理和國際合作等方面作出規定，同時為人工智能在各行業應用發展預留制度空間。 主要內容涉及五方面，包括明確總體要求，強調人工智能發展和治理工作堅持統籌發展和安全，明確國家將建立人工智能協調機制，構建覆蓋全生命周期的安全風險防治體系；另外要促進人工智能發展，加強全鏈條創新能力建設和全要素生態培育，科學評估並積極應對人工智能對社會的影響。 草案亦提出加強人工智能治理，建立分級分類治理機制及動態適應的監管體系，提出倫理準則，並對關鍵人工智能的治理作出特別規定。在國際合作及法律責任方面，草案提出構建各國廣泛參與、公正合理的人工智能全球規則體系，並對不履行安全義務、導致安全風險或嚴重後果，以及從事危害人工智能自身安全等行為，明確法律責任。 編輯：譚佩貞",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-1432fa647b6c02f0",
+        "title": "中国人工智能法草案提请全国人大常委会初次审议",
+        "evidence": "其中人工智能法草案首次提請審議"
+      }
     },
     {
       "id": "d0743452d04dd5a6",
@@ -8737,7 +9120,12 @@
       "section": "本期新闻",
       "title_zh": "被罢免的总理谢赫·哈西娜未能进入孟加拉国",
       "summary_zh": "她称抵达边境后被劝返，达卡方面坚称若她入境将被逮捕。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4d2b8e553c501b63",
+        "title": "孟加拉国前总理哈西娜试图结束流亡回国及边境受阻",
+        "evidence": "被罢免的总理谢赫·哈西娜未能进入孟加拉国"
+      }
     },
     {
       "id": "85576a8bd0efb622",
@@ -8807,7 +9195,12 @@
       "section": "本期新闻",
       "title_zh": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪",
       "summary_zh": "中新网北京12月28日电 基多消息：厄瓜多尔当局当地时间27日通报称，该国北部沿海地区埃斯梅拉达斯省附近海域26日发生一起沉船事故，已造成6人死亡、3人失踪。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-f220f47478bf7cbb",
+        "title": "厄瓜多尔埃斯梅拉达斯省翻船事故",
+        "evidence": "埃斯梅拉达斯省附近海域26日发生一起沉船事故，已造成6人死亡、3人失踪"
+      }
     },
     {
       "id": "82948f3a8cdcd677",
@@ -8874,7 +9267,12 @@
       "section": "本期新闻",
       "title_zh": "苏丹指控埃塞俄比亚实施“侵略” 召回驻埃塞大使",
       "summary_zh": "中新社北京12月28日电 喀土穆消息：苏丹国防部长哈桑·卡布伦当地时间27日表示，该国已掌握足够证据认定埃塞俄比亚对苏丹实施了“侵略”。同日，苏丹外交部召回驻埃塞俄比亚大使。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-6405e8c531deef58",
+        "title": "苏丹指控埃塞俄比亚介入苏丹内战并宣布其为侵略国",
+        "evidence": "苏丹国防部长哈桑·卡布伦当地时间27日表示，该国已掌握足够证据认定埃塞俄比亚对苏丹实施了“侵略”"
+      }
     },
     {
       "id": "1e21584d8adc9547",
@@ -8908,7 +9306,12 @@
       "section": "本期新闻",
       "title_zh": "前11个月我国物流供给规模平稳增长",
       "summary_zh": "中国物流与采购联合会今天(28日)发布今年1—11月物流运行数据。今年1—11月，我国物流供给规模稳步增长，物流市场活力稳步释放。各细分领域提质增效、协同联动，为产业链供应链稳定运行、国内国际双循环畅通提供坚实支撑。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-83c324ced8fb0eee",
+        "title": "中国前11个月物流运行数据发布",
+        "evidence": "前11个月我国物流供给规模平稳增长"
+      }
     },
     {
       "id": "092373eb366c20d2",
@@ -9108,7 +9511,12 @@
       "section": "本期新闻",
       "title_zh": "往來港澳人才簽注實施範圍擴大至全國 涵蓋科研、文教及衛健等",
       "summary_zh": "國家出入境管理局公布即日起，在前期試點基礎上，將往來港澳人才簽注政策實施範圍擴大至全國，以便利內地與港澳間人員往來，支持港澳經濟社會發展、更好融入和服務國家發展大局，助力港澳打造國際高端人才集聚高地。 出入境管理局表示，內地居民中的傑出、科研、文教、衛健、法律和其他6類人才往來港澳開展交流活動，憑有關部門認定材料或符合要求的證明材料，可向工作地縣級以上公安機關出入境管理機構申請有效期為5年、3年或1年的多次往來港澳人才簽注，在簽注有效期內可以不限次數往來港澳，在港澳每次停留不超過30天。 上述6類人才可以根據實際需要，單獨或者同時申請辦理往來香港人才簽注和往來澳門人才簽注。 編輯：譚佩貞",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-fff1105fa200fd22",
+        "title": "往来港澳人才签注政策实施范围扩大至全国",
+        "evidence": "將往來港澳人才簽注政策實施範圍擴大至全國"
+      }
     },
     {
       "id": "5281a13b9f56c08b",
@@ -9174,7 +9582,12 @@
       "section": "本期新闻",
       "title_zh": "人工智能法草案提请全国人大常委会会议初次审议",
       "summary_zh": "《中华人民共和国人工智能法(草案)》12月28日提请十四届全国人大常委会第二十六次会议初次审议。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-1432fa647b6c02f0",
+        "title": "中国人工智能法草案提请全国人大常委会初次审议",
+        "evidence": "《中华人民共和国人工智能法(草案)》12月28日提请十四届全国人大常委会第二十六次会议初次审议。"
+      }
     },
     {
       "id": "d6be19fc7767ea52",
@@ -9504,7 +9917,12 @@
       "section": "本期新闻",
       "title_zh": "芬兰确认被击落物为俄罗斯巡航导弹",
       "summary_zh": "仅据标题：芬兰确认被击落物为俄罗斯巡航导弹",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3675da1a73fba814",
+        "title": "俄罗斯导弹进入芬兰领空事件",
+        "evidence": "芬兰确认被击落物为俄罗斯巡航导弹"
+      }
     },
     {
       "id": "7168e97be0c28061",
@@ -9571,7 +9989,12 @@
       "section": "本期新闻",
       "title_zh": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议",
       "summary_zh": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议-",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-1432fa647b6c02f0",
+        "title": "中国人工智能法草案提请全国人大常委会初次审议",
+        "evidence": "人工智能法草案提请全国人大常委会会议初次审议"
+      }
     },
     {
       "id": "5f604113820a99ad",
@@ -9739,7 +10162,12 @@
       "section": "本期新闻",
       "title_zh": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举 武契奇祝贺",
       "summary_zh": "中新网12月28日电 综合外媒报道，当地时间27日晚间，“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。塞尔维亚前总统武契奇随后向其表示祝贺。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-2dc44d26ab9efd2d",
+        "title": "塞尔维亚总统选举萨伊契奇获胜",
+        "evidence": "“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。塞尔维亚前总统武契奇随后向其表示祝贺。"
+      }
     },
     {
       "id": "9ccee2fe6335b881",
@@ -9879,7 +10307,12 @@
       "section": "本期新闻",
       "title_zh": "有效期最长5年！今起往来港澳人才签注政策实施范围扩大至全国",
       "summary_zh": "中新网12月28日电 据国家移民管理局微信公众号消息，为便利内地与港澳间人员往来，支持港澳经济社会发展、更好融入和服务国家发展大局，助力港澳打造国际高端人才集聚高地，在前期试点基础上，中华人民共和国出入境管理局决定，自2026年12月28日起，将往来港澳人才签注政策实施范围扩大至全国。现公告如下：",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-fff1105fa200fd22",
+        "title": "往来港澳人才签注政策实施范围扩大至全国",
+        "evidence": "今起往来港澳人才签注政策实施范围扩大至全国"
+      }
     },
     {
       "id": "03ed61c05f5bfa2a",
@@ -9981,7 +10414,12 @@
       "section": "本期新闻",
       "title_zh": "直播：孟加拉国在谢赫·哈西娜或从印度返回前高度戒备",
       "summary_zh": "当局称，面临死刑判决的被罢免总理若返回将被立即逮捕。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4d2b8e553c501b63",
+        "title": "孟加拉国前总理哈西娜试图结束流亡回国及边境受阻",
+        "evidence": "孟加拉国在谢赫·哈西娜或从印度返回前高度戒备"
+      }
     },
     {
       "id": "a02e4dae5f26a6e1",
@@ -10399,7 +10837,12 @@
       "section": "本期新闻",
       "title_zh": "京滬高鐵首次開行一站直達列車 只需4小時8分鐘",
       "summary_zh": "京滬高鐵首次開行一站直達列車，1318公里只需要4小時8分鐘，行車時間壓縮16分鐘。 新華社報道，早上9時20分，G14次列車由上海虹橋站開往北京南站，同一時間G3次列車由北京南站前往上海虹橋站。 報道指，京滬高鐵是全國最繁忙的高鐵幹線之一，形容為一條「黃金通道」，串聯京津冀與長三角兩大城市群，加速人才、資源、信息的流動，促進區域間的經濟交流與合作。 編輯：譚佩貞",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-dc3a361b498f767b",
+        "title": "京沪高铁首次开行一站直达列车",
+        "evidence": "京滬高鐵首次開行一站直達列車，1318公里只需要4小時8分鐘"
+      }
     },
     {
       "id": "610559113e3e2b82",
@@ -10569,7 +11012,12 @@
       "section": "本期新闻",
       "title_zh": "新华社权威快报丨京沪高铁首次开行一站直达列车",
       "summary_zh": "新华社权威快报丨京沪高铁首次开行一站直达列车-",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-dc3a361b498f767b",
+        "title": "京沪高铁首次开行一站直达列车",
+        "evidence": "京沪高铁首次开行一站直达列车"
+      }
     },
     {
       "id": "8a1f1280c7b8907a",
@@ -10672,7 +11120,12 @@
       "section": "本期新闻",
       "title_zh": "喀麦隆Tiakola音乐会踩踏致21人死亡，组织者被拘",
       "summary_zh": "一名政府部长称，到场观众远超Ngoa-Ekelle军事体育场的容量。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3fa0669081b46467",
+        "title": "喀麦隆Tiakola音乐会踩踏事故",
+        "evidence": "Tiakola音乐会踩踏致21人死亡，组织者被拘"
+      }
     },
     {
       "id": "548d93128bb35693",
@@ -10706,7 +11159,12 @@
       "section": "本期新闻",
       "title_zh": "前11个月全国社会物流总额352.6万亿元 同比增长4.7%",
       "summary_zh": "中国物流与采购联合会今天(28日)发布今年1—11月物流运行数据。前11个月，物流需求规模继续扩大，需求结构转换提速，新动能拉动作用进一步增强。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-83c324ced8fb0eee",
+        "title": "中国前11个月物流运行数据发布",
+        "evidence": "前11个月全国社会物流总额352.6万亿元 同比增长4.7%"
+      }
     },
     {
       "id": "05b354bc541fcae8",
@@ -10805,7 +11263,12 @@
       "section": "本期新闻",
       "title_zh": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺",
       "summary_zh": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺｜国际早察",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-2dc44d26ab9efd2d",
+        "title": "塞尔维亚总统选举萨伊契奇获胜",
+        "evidence": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺"
+      }
     },
     {
       "id": "010cfb81b7e91b55",
@@ -10986,7 +11449,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普称不会否决加强AI芯片出口管制的法案",
       "summary_zh": "特朗普表示将让“误导性立法”推进但不签署，因该法案对美国“危险”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5efc5fdd42ebada4",
+        "title": "特朗普不签署美国国会限制对华AI芯片出口的法案",
+        "evidence": "特朗普称不会否决加强AI芯片出口管制的法案"
+      }
     },
     {
       "id": "3b220596b38c86e2",
@@ -11020,7 +11488,12 @@
       "section": "本期新闻",
       "title_zh": "塞尔维亚萨伊契奇将赢得总统选举",
       "summary_zh": "由塞尔维亚学生领导的抗议运动支持的大学教授拉多米尔·萨伊契奇宣布获胜。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-2dc44d26ab9efd2d",
+        "title": "塞尔维亚总统选举萨伊契奇获胜",
+        "evidence": "由塞尔维亚学生领导的抗议运动支持的大学教授拉多米尔·萨伊契奇宣布获胜。"
+      }
     },
     {
       "id": "fb072d36867bbc02",
@@ -11261,7 +11734,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普燃油禁运如何重创古巴医疗体系",
       "summary_zh": "联合国警告称，美国制裁下不断加深的医疗危机已使古巴陷入近年最艰难的一年。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-3fb5a39985110584",
+        "title": "美国持续施压古巴的政治与外交背景",
+        "evidence": "联合国警告称，美国制裁下不断加深的医疗危机已使古巴陷入近年最艰难的一年"
+      }
     },
     {
       "id": "20b4a8a4dd788b49",
@@ -11296,7 +11774,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普拒绝签署美国国会限制对华芯片销售的法案",
       "summary_zh": "总统指责2026年《出口管制现代化法案》损害美国与中国的关系。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5efc5fdd42ebada4",
+        "title": "特朗普不签署美国国会限制对华AI芯片出口的法案",
+        "evidence": "特朗普拒绝签署美国国会限制对华芯片销售的法案"
+      }
     },
     {
       "id": "4d3350c1a39862c9",
@@ -11572,7 +12055,12 @@
       "section": "本期新闻",
       "title_zh": "被罢免的孟加拉国总理哈西娜计划结束流亡回国，尽管面临死刑",
       "summary_zh": "孟加拉国被罢免总理谢赫·哈西娜计划周一向印度流亡地返回，尽管面临死刑和立即逮捕威胁。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4d2b8e553c501b63",
+        "title": "孟加拉国前总理哈西娜试图结束流亡回国及边境受阻",
+        "evidence": "被罢免的孟加拉国总理哈西娜计划结束流亡回国，尽管面临死刑"
+      }
     },
     {
       "id": "362be84d7ec7a7f2",
@@ -11675,7 +12163,12 @@
       "section": "本期新闻",
       "title_zh": "谢赫·哈西娜预期回国前孟加拉国发生致命骚乱",
       "summary_zh": "一名警察死亡、另一名受伤；孟加拉国政府承诺逮捕这位前总理。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4d2b8e553c501b63",
+        "title": "孟加拉国前总理哈西娜试图结束流亡回国及边境受阻",
+        "evidence": "谢赫·哈西娜预期回国前孟加拉国发生致命骚乱"
+      }
     },
     {
       "id": "ffb37a4f84f0de3b",
@@ -11845,7 +12338,12 @@
       "section": "本期新闻",
       "title_zh": "美国：部分议员反对对古巴军事行动，特朗普对可能行动保持含糊",
       "summary_zh": "参议院外交委员会成员、民主党参议员科里·布克写道：“我们不能让这位总统将国家拖入又一场违宪且轻率的军事冲突。”美国最近在距古巴最近的佛罗里达州重新部署了约20架加油机。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e36492de5e3f8532",
+        "title": "美国两党国会及国际方面对美国打击古巴的反应",
+        "evidence": "参议院外交委员会成员、民主党参议员科里·布克写道：“我们不能让这位总统将国家拖入又一场违宪且轻率的军事冲突。”"
+      }
     },
     {
       "id": "08b263f44d4754bb",
@@ -11917,7 +12415,12 @@
       "section": "本期新闻",
       "title_zh": "厄瓜多尔受厄尔尼诺风暴影响发生翻船事故至少六人死亡",
       "summary_zh": "埃斯梅拉达斯省报告翻船后，另有三人（含一名青少年）失踪。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f220f47478bf7cbb",
+        "title": "厄瓜多尔埃斯梅拉达斯省翻船事故",
+        "evidence": "埃斯梅拉达斯省报告翻船后，另有三人（含一名青少年）失踪"
+      }
     },
     {
       "id": "aa1b5f8143bb5033",
@@ -12019,7 +12522,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普称不会签署芯片出口管制法案但允许其成法",
       "summary_zh": "特朗普称该法案会损害美中关系并伤及美国农民，中国则威胁就立法采取反制措施。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-5efc5fdd42ebada4",
+        "title": "特朗普不签署美国国会限制对华AI芯片出口的法案",
+        "evidence": "特朗普称不会签署芯片出口管制法案但允许其成法"
+      }
     },
     {
       "id": "b2c30842388fd568",
@@ -12108,6 +12616,9 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
+        "苏丹",
+        "脊髓灰质炎",
+        "疫苗接种",
         "医学研究"
       ],
       "geography": {
@@ -12117,12 +12628,21 @@
         "countries": [
           "SD"
         ],
-        "basis": "标题或摘要明确提及；不代表国家立场"
+        "basis": "AI 根据标题与摘要识别，附原始材料依据"
       },
       "section": "背景阅读",
-      "title_zh": "战乱中的苏丹在12州启动脊灰疫苗接种行动",
-      "summary_zh": "材料称，苏丹卫生部在世界卫生组织和联合国儿童基金会等支持下，于12州启动第二轮脊灰疫苗接种，目标覆盖约660万名五岁以下儿童。",
-      "ai_level": "basic_translation"
+      "title_zh": "战乱中的苏丹在12个州启动脊髓灰质炎疫苗接种行动",
+      "summary_zh": "据该报道，尽管战事持续，苏丹卫生部已完成第二轮脊髓灰质炎疫苗接种行动的启动，覆盖12个州，目标触达约660万名5岁以下儿童，并得到世界卫生组织、联合国儿童基金会及合作伙伴的支持。",
+      "ai_level": "basic_translation",
+      "title_en": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "country_mentions": [
+        {
+          "code": "SD",
+          "evidence": "Sudan’s health ministry"
+        }
+      ],
+      "ai_basis": "rss_excerpt",
+      "ai_model": "deepseek-flash"
     },
     {
       "id": "2af1527ed95824ad",
@@ -12455,22 +12975,29 @@
   ],
   "events": [
     {
-      "id": "event-afe0df369208dc7a",
+      "id": "event-semantic-5efc5fdd42ebada4",
       "lead_id": "afe0df369208dc7a",
       "article_ids": [
-        "afe0df369208dc7a"
+        "afe0df369208dc7a",
+        "6263e927d1d273a5",
+        "ed3f1ce7a4aef575",
+        "20b4a8a4dd788b49",
+        "ab99c78556681915"
       ],
       "category": "科技与 AI",
-      "title": "美国新芯片出口管制可能如何影响中国和世界"
+      "title": "特朗普不签署美国国会限制对华AI芯片出口的法案",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-9dc66af7e316a44e",
+      "id": "event-semantic-afcc5ad6014b2a4d",
       "lead_id": "9dc66af7e316a44e",
       "article_ids": [
-        "9dc66af7e316a44e"
+        "9dc66af7e316a44e",
+        "ebd105bd7f4fe7dd"
       ],
       "category": "国际政治",
-      "title": "联合国安理会将就古巴问题召开紧急会议"
+      "title": "古巴呼吁联合国安理会就美国空袭召开紧急会议",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-a6ddc922032dec5d",
@@ -12482,22 +13009,32 @@
       "title": "特朗普涉台言论暗示重大政策转变"
     },
     {
-      "id": "event-50b16d2f0b57090a",
+      "id": "event-semantic-ebf86aaba959d27a",
       "lead_id": "50b16d2f0b57090a",
       "article_ids": [
-        "50b16d2f0b57090a"
+        "50b16d2f0b57090a",
+        "ee5638b7e31f930b",
+        "18dd5dc835cb6a18",
+        "87151540985f0070"
       ],
       "category": "国际政治",
-      "title": "世界各地城市爆发反对美国袭击古巴的抗议"
+      "title": "世界各地就美袭古巴举行抗议集会",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-6d9c7eb0255de007",
+      "id": "event-semantic-bb48c47cc00e83d8",
       "lead_id": "6d9c7eb0255de007",
       "article_ids": [
-        "6d9c7eb0255de007"
+        "6d9c7eb0255de007",
+        "8cb56b0c383f3845",
+        "3beb3d9017681fc9",
+        "f98b2781d73a7616",
+        "0637f83989910437",
+        "99911ea666d5c74e"
       ],
       "category": "国际政治",
-      "title": "美国打击古巴后，特朗普警告“我们还没完”"
+      "title": "美国打击古巴后特朗普警告报复并预示进一步行动",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-313221b45dc7c500",
@@ -12527,13 +13064,20 @@
       "title": "特朗普为何在此时打击古巴？"
     },
     {
-      "id": "event-177ac7881fe3329a",
+      "id": "event-semantic-3675da1a73fba814",
       "lead_id": "177ac7881fe3329a",
       "article_ids": [
-        "177ac7881fe3329a"
+        "177ac7881fe3329a",
+        "4dd0044b5da53966",
+        "76615ddbc4e2bac5",
+        "2e7be982d35ca349",
+        "8a205f49c21bf08c",
+        "239315d798089f4d",
+        "40c70dbe22c3a095"
       ],
       "category": "国际政治",
-      "title": "普京：俄导弹因技术故障侵入芬兰领空"
+      "title": "俄罗斯导弹进入芬兰领空事件",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-ede89237840030e5",
@@ -12563,13 +13107,20 @@
       "title": "视觉分析削弱特朗普称古巴无人机构成威胁的说法"
     },
     {
-      "id": "event-5fb8e2416a2046d0",
+      "id": "event-semantic-12af9b4c7cb10b7e",
       "lead_id": "5fb8e2416a2046d0",
       "article_ids": [
-        "5fb8e2416a2046d0"
+        "5fb8e2416a2046d0",
+        "c0db659b817b89a2",
+        "c5ed7f0b8471986f",
+        "94b08bbc75d367c8",
+        "6e013cbd280a7e5d",
+        "dabc9b33ba438502",
+        "abc98dcf3c6e0850"
       ],
       "category": "国际政治",
-      "title": "联合国秘书长谴责美国袭击古巴"
+      "title": "各国及联合国对美袭古巴的反应与谴责",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-5f37122dffc8dac7",
@@ -12581,22 +13132,19 @@
       "title": "泰国新年假期旅游收入预计超200亿泰铢"
     },
     {
-      "id": "event-ab1af6ff4e26b57e",
+      "id": "event-semantic-e36492de5e3f8532",
       "lead_id": "ab1af6ff4e26b57e",
       "article_ids": [
-        "ab1af6ff4e26b57e"
+        "ab1af6ff4e26b57e",
+        "0309db47aa39194c",
+        "115cde67ed6e2134",
+        "48cfed86ad4719c8",
+        "c3df5200c2499568",
+        "6fa4e7e2a4bf28bb"
       ],
       "category": "国际政治",
-      "title": "阿尔巴尼斯称澳大利亚不支持特朗普打击古巴：“我们不想看到又一场战争”"
-    },
-    {
-      "id": "event-c0db659b817b89a2",
-      "lead_id": "c0db659b817b89a2",
-      "article_ids": [
-        "c0db659b817b89a2"
-      ],
-      "category": "国际政治",
-      "title": "对古巴的打击凸显拉美在美国政策上的分歧"
+      "title": "美国两党国会及国际方面对美国打击古巴的反应",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-eb841146674947bd",
@@ -12613,17 +13161,19 @@
       "article_ids": [
         "7dd79eebacef2e7c"
       ],
-      "category": "国际政治",
-      "title": "Taiwan Rejects Trump’s Claim that Island is Part of China"
+      "category": "科技与 AI",
+      "title": "台湾拒绝特朗普称该岛属于中国的说法"
     },
     {
-      "id": "event-f480571ee7a41cc9",
+      "id": "event-semantic-3824f6411cf43ac3",
       "lead_id": "f480571ee7a41cc9",
       "article_ids": [
-        "f480571ee7a41cc9"
+        "f480571ee7a41cc9",
+        "55a18b55ba8e0720"
       ],
       "category": "国际政治",
-      "title": "加沙卫生部称以色列-哈马斯战争巴勒斯坦死亡人数已达7.5万"
+      "title": "加沙战争巴勒斯坦死亡人数达7.5万",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-5bbed9a44565fdfe",
@@ -12633,15 +13183,6 @@
       ],
       "category": "经济与投资",
       "title": "德国为何从中国进口的机械多于出口？"
-    },
-    {
-      "id": "event-55a18b55ba8e0720",
-      "lead_id": "55a18b55ba8e0720",
-      "article_ids": [
-        "55a18b55ba8e0720"
-      ],
-      "category": "国际政治",
-      "title": "以色列对加沙战争已致7.5万名巴勒斯坦人死亡"
     },
     {
       "id": "event-5b65c79ba1e52264",
@@ -12671,22 +13212,18 @@
       "title": "特朗普谈美国对古巴打击讲话的五大要点"
     },
     {
-      "id": "event-93d505dad8f723a2",
+      "id": "event-semantic-3fb5a39985110584",
       "lead_id": "93d505dad8f723a2",
       "article_ids": [
-        "93d505dad8f723a2"
+        "93d505dad8f723a2",
+        "485791368366f090",
+        "9df1617a433b63f1",
+        "fc55c312b93a3aca",
+        "e03591c409f72edf"
       ],
       "category": "国际政治",
-      "title": "特朗普在古巴想要什么"
-    },
-    {
-      "id": "event-ee5638b7e31f930b",
-      "lead_id": "ee5638b7e31f930b",
-      "article_ids": [
-        "ee5638b7e31f930b"
-      ],
-      "category": "国际政治",
-      "title": "世界对美国打击古巴作出反应"
+      "title": "美国持续施压古巴的政治与外交背景",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-b3d1906bae869abe",
@@ -12707,13 +13244,15 @@
       "title": "G7、金砖与G20能否维系世界经济？"
     },
     {
-      "id": "event-af48a5bdfcf60b50",
+      "id": "event-semantic-9685225494f008d5",
       "lead_id": "af48a5bdfcf60b50",
       "article_ids": [
-        "af48a5bdfcf60b50"
+        "af48a5bdfcf60b50",
+        "9b3769dc98acd1a1"
       ],
       "category": "科技与 AI",
-      "title": "美方将长鑫存储移出五角大楼中国军工企业名单"
+      "title": "美国将长鑫存储移出五角大楼中国军工企业名单",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-f1a4b09db9ea6af9",
@@ -12752,22 +13291,20 @@
       "title": "一月转会窗口十大目标是谁：维尼修斯、努萨、拉什福德？"
     },
     {
-      "id": "event-3d24e874e0afed8e",
+      "id": "event-semantic-2dc44d26ab9efd2d",
       "lead_id": "3d24e874e0afed8e",
       "article_ids": [
-        "3d24e874e0afed8e"
+        "3d24e874e0afed8e",
+        "9aa48c7df7a1c148",
+        "a1d5c0704494f0e6",
+        "3f73da3aab01ebd2",
+        "d98386f17428f23d",
+        "515c31de40ed8a31",
+        "3b220596b38c86e2"
       ],
       "category": "国际政治",
-      "title": "早期官方计票确认拉多米尔·沙伊契奇赢得塞尔维亚总统选举"
-    },
-    {
-      "id": "event-0309db47aa39194c",
-      "lead_id": "0309db47aa39194c",
-      "article_ids": [
-        "0309db47aa39194c"
-      ],
-      "category": "国际政治",
-      "title": "“计划是什么？”：连特朗普盟友也对新的古巴对外干预感到疲惫"
+      "title": "塞尔维亚总统选举萨伊契奇获胜",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-44290c585600858b",
@@ -12779,13 +13316,19 @@
       "title": "美国打击古巴使特朗普进一步扰乱全球航空交通"
     },
     {
-      "id": "event-e8db3b191ed55a61",
+      "id": "event-semantic-4d2b8e553c501b63",
       "lead_id": "e8db3b191ed55a61",
       "article_ids": [
-        "e8db3b191ed55a61"
+        "e8db3b191ed55a61",
+        "840f50537d30e97f",
+        "d0743452d04dd5a6",
+        "d4f609b90aee2805",
+        "a76bc5f2620f6c2d",
+        "0573bc3289fcfc9d"
       ],
       "category": "国际政治",
-      "title": "谢赫·哈西娜给孟加拉国和印度带来什么难题？"
+      "title": "孟加拉国前总理哈西娜试图结束流亡回国及边境受阻",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-afaa395c1cf95eae",
@@ -12815,15 +13358,6 @@
       "title": "也门军队指挥官在塔伊兹率部对抗胡塞武装时身亡"
     },
     {
-      "id": "event-18dd5dc835cb6a18",
-      "lead_id": "18dd5dc835cb6a18",
-      "article_ids": [
-        "18dd5dc835cb6a18"
-      ],
-      "category": "国际政治",
-      "title": "美国打击古巴后澳多地拟抗议并呼吁结束奥库斯"
-    },
-    {
       "id": "event-36de4c676e0af652",
       "lead_id": "36de4c676e0af652",
       "article_ids": [
@@ -12842,15 +13376,6 @@
       "title": "AI图像已破坏摄影这一社会制度"
     },
     {
-      "id": "event-b1a13c292d5c81ad",
-      "lead_id": "b1a13c292d5c81ad",
-      "article_ids": [
-        "b1a13c292d5c81ad"
-      ],
-      "category": "国际政治",
-      "title": "苏丹为何指责埃塞俄比亚支持RSF？"
-    },
-    {
       "id": "event-137d30758ed9e522",
       "lead_id": "137d30758ed9e522",
       "article_ids": [
@@ -12858,15 +13383,6 @@
       ],
       "category": "国际政治",
       "title": "视频：美国打击古巴后，特朗普告诫其政权报复将是“愚蠢”的"
-    },
-    {
-      "id": "event-115cde67ed6e2134",
-      "lead_id": "115cde67ed6e2134",
-      "article_ids": [
-        "115cde67ed6e2134"
-      ],
-      "category": "国际政治",
-      "title": "民主党议员称“缺乏可信度”并誓言阻止特朗普对古巴的战争"
     },
     {
       "id": "event-2201e25c8141e1ff",
@@ -12887,40 +13403,26 @@
       "title": "特朗普难理清对古巴战略，对新打击可能性留模糊"
     },
     {
-      "id": "event-a1e5e073e615a74a",
+      "id": "event-semantic-8482393532cf8754",
       "lead_id": "a1e5e073e615a74a",
       "article_ids": [
-        "a1e5e073e615a74a"
+        "a1e5e073e615a74a",
+        "8a4cd97c89faf4f6"
       ],
       "category": "国际政治",
-      "title": "古巴直播：总统迪亚斯-卡内尔称古巴绝不攻击美国但绝不放弃自卫主权"
+      "title": "古巴总统迪亚斯-卡内尔回应美袭古巴及特朗普记者会",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-1a43eb59bb13c177",
+      "id": "event-semantic-c0854b6df08eb5e7",
       "lead_id": "1a43eb59bb13c177",
       "article_ids": [
-        "1a43eb59bb13c177"
+        "1a43eb59bb13c177",
+        "507160af22399189"
       ],
       "category": "国际政治",
-      "title": "美国袭击古巴后，美洲多国出现航班扰动"
-    },
-    {
-      "id": "event-485791368366f090",
-      "lead_id": "485791368366f090",
-      "article_ids": [
-        "485791368366f090"
-      ],
-      "category": "国际政治",
-      "title": "特朗普援引门罗主义为袭击古巴辩护：该主义的历史"
-    },
-    {
-      "id": "event-ebd105bd7f4fe7dd",
-      "lead_id": "ebd105bd7f4fe7dd",
-      "article_ids": [
-        "ebd105bd7f4fe7dd"
-      ],
-      "category": "国际政治",
-      "title": "古巴在美国袭击后呼吁联合国安理会召开紧急会议"
+      "title": "美国空袭古巴引发航班扰动",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-503b1f46462147eb",
@@ -12932,42 +13434,6 @@
       "title": "特朗普称古巴无人机威胁美国，并非人人信服"
     },
     {
-      "id": "event-4dd0044b5da53966",
-      "lead_id": "4dd0044b5da53966",
-      "article_ids": [
-        "4dd0044b5da53966"
-      ],
-      "category": "国际政治",
-      "title": "普京就俄罗斯导弹进入芬兰领空向芬兰“道歉”"
-    },
-    {
-      "id": "event-87151540985f0070",
-      "lead_id": "87151540985f0070",
-      "article_ids": [
-        "87151540985f0070"
-      ],
-      "category": "国际政治",
-      "title": "数千人在欧洲集会反对美国袭击古巴"
-    },
-    {
-      "id": "event-76615ddbc4e2bac5",
-      "lead_id": "76615ddbc4e2bac5",
-      "article_ids": [
-        "76615ddbc4e2bac5"
-      ],
-      "category": "国际政治",
-      "title": "普京承认芬兰领空遭导弹越境，归咎技术故障"
-    },
-    {
-      "id": "event-678079f4d55e4170",
-      "lead_id": "678079f4d55e4170",
-      "article_ids": [
-        "678079f4d55e4170"
-      ],
-      "category": "国际政治",
-      "title": "古巴人的声音缺席"
-    },
-    {
       "id": "event-4a8e4a64229c822d",
       "lead_id": "4a8e4a64229c822d",
       "article_ids": [
@@ -12975,15 +13441,6 @@
       ],
       "category": "国际政治",
       "title": "美国袭击古巴：唐纳德·特朗普执政下紧张升级的时间线"
-    },
-    {
-      "id": "event-9b3769dc98acd1a1",
-      "lead_id": "9b3769dc98acd1a1",
-      "article_ids": [
-        "9b3769dc98acd1a1"
-      ],
-      "category": "国际政治",
-      "title": "通知显示美国将长鑫存储移出五角大楼中国军工企业名单"
     },
     {
       "id": "event-3b090eb7ccef43db",
@@ -13013,15 +13470,6 @@
       "title": "俄罗斯打击乌克兰致4人死亡，第二次停火计划前再现停电"
     },
     {
-      "id": "event-2e7be982d35ca349",
-      "lead_id": "2e7be982d35ca349",
-      "article_ids": [
-        "2e7be982d35ca349"
-      ],
-      "category": "国际政治",
-      "title": "普京称俄罗斯导弹越境进入芬兰是“无意”事件"
-    },
-    {
       "id": "event-6bcf876435b0b92e",
       "lead_id": "6bcf876435b0b92e",
       "article_ids": [
@@ -13038,15 +13486,6 @@
       ],
       "category": "国际政治",
       "title": "乌克兰战争直播：泽连斯基称俄准备大规模攻势，正值第二次停火前夕"
-    },
-    {
-      "id": "event-c5ed7f0b8471986f",
-      "lead_id": "c5ed7f0b8471986f",
-      "article_ids": [
-        "c5ed7f0b8471986f"
-      ],
-      "category": "国际政治",
-      "title": "美国轰炸古巴后，巴西与墨西哥谴责，拉美其余国家保持观望"
     },
     {
       "id": "event-44cbbaa6010d638d",
@@ -13067,24 +13506,6 @@
       "title": "《世界报》档案中的古巴与美国：从猪湾登陆失败到导弹危机"
     },
     {
-      "id": "event-d863c65b94bb0297",
-      "lead_id": "d863c65b94bb0297",
-      "article_ids": [
-        "d863c65b94bb0297"
-      ],
-      "category": "国际政治",
-      "title": "埃塞俄比亚境内的苏丹准军事部队发动攻势后，地区局势升级风险上升"
-    },
-    {
-      "id": "event-8a205f49c21bf08c",
-      "lead_id": "8a205f49c21bf08c",
-      "article_ids": [
-        "8a205f49c21bf08c"
-      ],
-      "category": "国际政治",
-      "title": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique"
-    },
-    {
       "id": "event-2c9d294dd7e03536",
       "lead_id": "2c9d294dd7e03536",
       "article_ids": [
@@ -13094,13 +13515,16 @@
       "title": "为何韩国学生对又一位领导人失去信心"
     },
     {
-      "id": "event-4f02e505af133d1a",
+      "id": "event-semantic-3bb9db05711d7a52",
       "lead_id": "4f02e505af133d1a",
       "article_ids": [
-        "4f02e505af133d1a"
+        "4f02e505af133d1a",
+        "f93cab657b306833",
+        "fcaf9561ccac355f"
       ],
       "category": "国际政治",
-      "title": "美国在什么条件下有权对另一国采取军事行动？"
+      "title": "美国对古巴军事袭击引发国际质疑",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-3aed7f45fc35a35c",
@@ -13112,13 +13536,15 @@
       "title": "尼日利亚：总统竞选期间食品捐赠反复酿成惨剧"
     },
     {
-      "id": "event-f3f0041f31ed04c5",
+      "id": "event-semantic-a3ef22b7db75a796",
       "lead_id": "f3f0041f31ed04c5",
       "article_ids": [
-        "f3f0041f31ed04c5"
+        "f3f0041f31ed04c5",
+        "ec64a579361922cd"
       ],
       "category": "国际政治",
-      "title": "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next"
+      "title": "美国对古巴实施打击后哈瓦那发生爆炸",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-5084091c65fac0c5",
@@ -13229,15 +13655,6 @@
       "title": "特朗普对哈瓦那遭轰炸表示满意，古巴否认发展针对美国的进攻性武器"
     },
     {
-      "id": "event-8cb56b0c383f3845",
-      "lead_id": "8cb56b0c383f3845",
-      "article_ids": [
-        "8cb56b0c383f3845"
-      ],
-      "category": "国际政治",
-      "title": "古巴：美国空袭后特朗普发出严厉警告"
-    },
-    {
       "id": "event-2fcff7fd9afaacaa",
       "lead_id": "2fcff7fd9afaacaa",
       "article_ids": [
@@ -13245,15 +13662,6 @@
       ],
       "category": "国际政治",
       "title": "古巴经济为何崩溃"
-    },
-    {
-      "id": "event-239315d798089f4d",
-      "lead_id": "239315d798089f4d",
-      "article_ids": [
-        "239315d798089f4d"
-      ],
-      "category": "国际政治",
-      "title": "普京称俄罗斯导弹因“故障”进入芬兰领空并承担责任"
     },
     {
       "id": "event-316820d733c3b05d",
@@ -13292,15 +13700,6 @@
       "title": "白俄罗斯反对派阿莱斯·比亚利亚茨基：狱中曾想利用诺贝尔奖知名度"
     },
     {
-      "id": "event-3beb3d9017681fc9",
-      "lead_id": "3beb3d9017681fc9",
-      "article_ids": [
-        "3beb3d9017681fc9"
-      ],
-      "category": "国际政治",
-      "title": "回放：美国打击古巴后，特朗普称赞“完美表现”"
-    },
-    {
       "id": "event-b7130d00205fbbeb",
       "lead_id": "b7130d00205fbbeb",
       "article_ids": [
@@ -13317,24 +13716,6 @@
       ],
       "category": "国际政治",
       "title": "专家称美国攻击古巴违反国际法"
-    },
-    {
-      "id": "event-9aa48c7df7a1c148",
-      "lead_id": "9aa48c7df7a1c148",
-      "article_ids": [
-        "9aa48c7df7a1c148"
-      ],
-      "category": "国际政治",
-      "title": "塞尔维亚新总统、化学教授拉多米尔·萨伊契奇是谁？"
-    },
-    {
-      "id": "event-f98b2781d73a7616",
-      "lead_id": "f98b2781d73a7616",
-      "article_ids": [
-        "f98b2781d73a7616"
-      ],
-      "category": "国际政治",
-      "title": "特朗普警告美国可能“一路走到底”，古巴领导人誓言抵抗"
     },
     {
       "id": "event-3c1a48fb26f90e3b",
@@ -13391,15 +13772,6 @@
       "title": "美国打击古巴：摧毁无人机项目是“借口”"
     },
     {
-      "id": "event-f93cab657b306833",
-      "lead_id": "f93cab657b306833",
-      "article_ids": [
-        "f93cab657b306833"
-      ],
-      "category": "国际政治",
-      "title": "古巴国家主席否认美国指控 多国发声谴责美方军事行动"
-    },
-    {
       "id": "event-e07e5e39dd24c905",
       "lead_id": "e07e5e39dd24c905",
       "article_ids": [
@@ -13409,13 +13781,15 @@
       "title": "迈阿密小哈瓦那民众聚集庆祝美国打击古巴"
     },
     {
-      "id": "event-3499215a3923c58e",
+      "id": "event-semantic-16dbb90e73a62955",
       "lead_id": "3499215a3923c58e",
       "article_ids": [
-        "3499215a3923c58e"
+        "3499215a3923c58e",
+        "b4e71a1dac21c68c"
       ],
       "category": "国际政治",
-      "title": "迈阿密古巴流亡者因攻击古巴而欢呼：“特朗普要对他们动手了”"
+      "title": "美国打击古巴后迈阿密古巴侨民集会支持特朗普",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-7c57e1639dd2717c",
@@ -13427,24 +13801,6 @@
       "title": "美古关系：马尔科·鲁比奥与古巴岛的关系"
     },
     {
-      "id": "event-a1d5c0704494f0e6",
-      "lead_id": "a1d5c0704494f0e6",
-      "article_ids": [
-        "a1d5c0704494f0e6"
-      ],
-      "category": "国际政治",
-      "title": "塞尔维亚选举：宣布获胜者拉多米尔·赛契奇是谁？"
-    },
-    {
-      "id": "event-b4e71a1dac21c68c",
-      "lead_id": "b4e71a1dac21c68c",
-      "article_ids": [
-        "b4e71a1dac21c68c"
-      ],
-      "category": "国际政治",
-      "title": "美国打击古巴后，迈阿密古巴侨民集会支持特朗普"
-    },
-    {
       "id": "event-7aed6edbc3e1c582",
       "lead_id": "7aed6edbc3e1c582",
       "article_ids": [
@@ -13452,33 +13808,6 @@
       ],
       "category": "国际政治",
       "title": "美国发动长期威胁的袭击：轰炸古巴首都军事目标"
-    },
-    {
-      "id": "event-94b08bbc75d367c8",
-      "lead_id": "94b08bbc75d367c8",
-      "article_ids": [
-        "94b08bbc75d367c8"
-      ],
-      "category": "国际政治",
-      "title": "世界领导人回应美国袭击古巴，以谴责为主"
-    },
-    {
-      "id": "event-48cfed86ad4719c8",
-      "lead_id": "48cfed86ad4719c8",
-      "article_ids": [
-        "48cfed86ad4719c8"
-      ],
-      "category": "国际政治",
-      "title": "民主党抨击特朗普未经国会授权对古巴行动：“美国不需要另一场战争”"
-    },
-    {
-      "id": "event-8a4cd97c89faf4f6",
-      "lead_id": "8a4cd97c89faf4f6",
-      "article_ids": [
-        "8a4cd97c89faf4f6"
-      ],
-      "category": "国际政治",
-      "title": "🔴现场直播：美国军事打击哈瓦那后特朗普举行记者会"
     },
     {
       "id": "event-59c03b5d9e195e18",
@@ -13508,22 +13837,26 @@
       "title": "青海高原古村迎“於菟”"
     },
     {
-      "id": "event-e583d0d1e19eeba1",
+      "id": "event-semantic-3fa0669081b46467",
       "lead_id": "e583d0d1e19eeba1",
       "article_ids": [
-        "e583d0d1e19eeba1"
+        "e583d0d1e19eeba1",
+        "95e5a8ce6988ea7e"
       ],
       "category": "社会与文化",
-      "title": "喀麦隆演出组织者被捕，死伤人群踩踏引发愤怒"
+      "title": "喀麦隆Tiakola音乐会踩踏事故",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-163abb019cb668a4",
+      "id": "event-semantic-ce49f864bb95e201",
       "lead_id": "163abb019cb668a4",
       "article_ids": [
-        "163abb019cb668a4"
+        "163abb019cb668a4",
+        "c324f4808337d4d9"
       ],
       "category": "科技与 AI",
-      "title": "新加坡就与英伟达AI芯片走私案有关的案件起诉Megaspeed"
+      "title": "新加坡就英伟达AI芯片走私案起诉Megaspeed",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-d7a404a40f83d1c0",
@@ -13533,15 +13866,6 @@
       ],
       "category": "国际政治",
       "title": "“欧洲不会在推迟环境转型中实现再工业化”"
-    },
-    {
-      "id": "event-9df1617a433b63f1",
-      "lead_id": "9df1617a433b63f1",
-      "article_ids": [
-        "9df1617a433b63f1"
-      ],
-      "category": "国际政治",
-      "title": "特朗普为何难以在古巴找到愿意配合的新领导人"
     },
     {
       "id": "event-4db0dcb900d5c695",
@@ -13661,15 +13985,6 @@
       "title": "古巴与法庭的方式"
     },
     {
-      "id": "event-507160af22399189",
-      "lead_id": "507160af22399189",
-      "article_ids": [
-        "507160af22399189"
-      ],
-      "category": "国际政治",
-      "title": "美国打击与古巴空域禁令引发地区航班延误担忧"
-    },
-    {
       "id": "event-c789e46e21097511",
       "lead_id": "c789e46e21097511",
       "article_ids": [
@@ -13778,24 +14093,6 @@
       "title": "赞比亚公民社会集会反对取消总统任期限制的提议"
     },
     {
-      "id": "event-c3df5200c2499568",
-      "lead_id": "c3df5200c2499568",
-      "article_ids": [
-        "c3df5200c2499568"
-      ],
-      "category": "国际政治",
-      "title": "费霍与阿瓦斯卡尔就古巴问题分歧：人民党要求尊重国际法，Vox支持特朗普"
-    },
-    {
-      "id": "event-840f50537d30e97f",
-      "lead_id": "840f50537d30e97f",
-      "article_ids": [
-        "840f50537d30e97f"
-      ],
-      "category": "国际政治",
-      "title": "孟加拉国前领导人谢赫·哈西娜试图结束流亡回国 其党派称"
-    },
-    {
       "id": "event-efe258980bbda8df",
       "lead_id": "efe258980bbda8df",
       "article_ids": [
@@ -13821,15 +14118,6 @@
       ],
       "category": "国际政治",
       "title": "新书称前帝国列强被指延续殖民主义：独立未终结殖民"
-    },
-    {
-      "id": "event-6e013cbd280a7e5d",
-      "lead_id": "6e013cbd280a7e5d",
-      "article_ids": [
-        "6e013cbd280a7e5d"
-      ],
-      "category": "国际政治",
-      "title": "拉美国家对古巴遭袭立场分裂：阿根廷和哥伦比亚辩护，巴西和墨西哥谴责"
     },
     {
       "id": "event-a2dfcd4c3918127e",
@@ -13877,15 +14165,6 @@
       "title": "迪亚斯-卡内尔在美国大使馆前称决心仍是“祖国或死亡”"
     },
     {
-      "id": "event-ec64a579361922cd",
-      "lead_id": "ec64a579361922cd",
-      "article_ids": [
-        "ec64a579361922cd"
-      ],
-      "category": "国际政治",
-      "title": "哈瓦那目击者称听到无人机并感到爆炸，“大家都醒了”"
-    },
-    {
       "id": "event-ffc9435ef0cf8816",
       "lead_id": "ffc9435ef0cf8816",
       "article_ids": [
@@ -13920,15 +14199,6 @@
       ],
       "category": "国际政治",
       "title": "联合国警告2027年阿富汗面临深化的人道主义危机"
-    },
-    {
-      "id": "event-fcaf9561ccac355f",
-      "lead_id": "fcaf9561ccac355f",
-      "article_ids": [
-        "fcaf9561ccac355f"
-      ],
-      "category": "国际政治",
-      "title": "联合国秘书长称美国对古巴军事袭击违反国际法"
     },
     {
       "id": "event-6389182d7b71c600",
@@ -14003,13 +14273,15 @@
       "title": "“土十条”实施十年，净土保卫战成效怎样、如何加力"
     },
     {
-      "id": "event-94c25913a4fb6dc0",
+      "id": "event-semantic-8b52815a4dbe58e2",
       "lead_id": "94c25913a4fb6dc0",
       "article_ids": [
+        "678079f4d55e4170",
         "94c25913a4fb6dc0"
       ],
       "category": "国际政治",
-      "title": "美國對古巴發動打擊 中方強烈譴責促立即停止對古巴軍事行動"
+      "title": "美国对古巴发动军事打击及国际各方反应",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-b20be723f22dbd98",
@@ -14039,22 +14311,15 @@
       "title": "李強：冀柬泰持續釋放相向而行善意 在雙向奔赴中化解分歧"
     },
     {
-      "id": "event-dabc9b33ba438502",
-      "lead_id": "dabc9b33ba438502",
-      "article_ids": [
-        "dabc9b33ba438502"
-      ],
-      "category": "国际政治",
-      "title": "世界对美军打击古巴表示沮丧并予以谴责"
-    },
-    {
-      "id": "event-1da7fae8d153bd38",
+      "id": "event-semantic-e90ae97bd4b73b1a",
       "lead_id": "1da7fae8d153bd38",
       "article_ids": [
-        "1da7fae8d153bd38"
+        "1da7fae8d153bd38",
+        "2361dd35f6d9883d"
       ],
       "category": "国际政治",
-      "title": "全国铁路定新图开新线 流动中国添活力"
+      "title": "中国全国铁路实行新列车运行图",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-80d845bae71cc40a",
@@ -14102,22 +14367,18 @@
       "title": "厌战美国人越来越不愿为台湾抵御中国可能攻击而战"
     },
     {
-      "id": "event-0c5893abfb69a833",
+      "id": "event-semantic-6405e8c531deef58",
       "lead_id": "0c5893abfb69a833",
       "article_ids": [
-        "0c5893abfb69a833"
+        "b1a13c292d5c81ad",
+        "d863c65b94bb0297",
+        "0c5893abfb69a833",
+        "bef311e7ad8a7558",
+        "ca2b3cc4a9cfb1cf"
       ],
       "category": "国际政治",
-      "title": "苏丹指责埃塞俄比亚介入内战，威胁地区稳定"
-    },
-    {
-      "id": "event-fc55c312b93a3aca",
-      "lead_id": "fc55c312b93a3aca",
-      "article_ids": [
-        "fc55c312b93a3aca"
-      ],
-      "category": "国际政治",
-      "title": "从革命到特朗普能源封锁：美古紧张关系时间线"
+      "title": "苏丹指控埃塞俄比亚介入苏丹内战并宣布其为侵略国",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-9e1cee20adcf8f0b",
@@ -14183,15 +14444,6 @@
       "title": "德国：公寓楼倒塌致2人死亡、数人失踪"
     },
     {
-      "id": "event-0637f83989910437",
-      "lead_id": "0637f83989910437",
-      "article_ids": [
-        "0637f83989910437"
-      ],
-      "category": "国际政治",
-      "title": "特朗普威胁若古巴报复将发动“毁灭性”攻击"
-    },
-    {
       "id": "event-55458b5096c4cf31",
       "lead_id": "55458b5096c4cf31",
       "article_ids": [
@@ -14199,33 +14451,6 @@
       ],
       "category": "国际政治",
       "title": "特朗普称美国在数月紧张升级后已对古巴发动打击"
-    },
-    {
-      "id": "event-6263e927d1d273a5",
-      "lead_id": "6263e927d1d273a5",
-      "article_ids": [
-        "6263e927d1d273a5"
-      ],
-      "category": "科技与 AI",
-      "title": "特朗普称不会签署严格限制AI芯片出口的法案"
-    },
-    {
-      "id": "event-99911ea666d5c74e",
-      "lead_id": "99911ea666d5c74e",
-      "article_ids": [
-        "99911ea666d5c74e"
-      ],
-      "category": "国际政治",
-      "title": "美国打击古巴后，特朗普称“我们还没完”"
-    },
-    {
-      "id": "event-abc98dcf3c6e0850",
-      "lead_id": "abc98dcf3c6e0850",
-      "article_ids": [
-        "abc98dcf3c6e0850"
-      ],
-      "category": "国际政治",
-      "title": "马克龙谴责美国对古巴军事打击违反国际法"
     },
     {
       "id": "event-41b97d2fd94cf045",
@@ -14289,24 +14514,6 @@
       ],
       "category": "社会与文化",
       "title": "日本处决在养老院刺死19人的男子"
-    },
-    {
-      "id": "event-bef311e7ad8a7558",
-      "lead_id": "bef311e7ad8a7558",
-      "article_ids": [
-        "bef311e7ad8a7558"
-      ],
-      "category": "国际政治",
-      "title": "苏丹宣布埃塞俄比亚为“侵略国”，呼吁联合国紧急会议"
-    },
-    {
-      "id": "event-2361dd35f6d9883d",
-      "lead_id": "2361dd35f6d9883d",
-      "article_ids": [
-        "2361dd35f6d9883d"
-      ],
-      "category": "国际政治",
-      "title": "全国铁路实行新的列车运行图"
     },
     {
       "id": "event-c6cba595f9b7c649",
@@ -14426,15 +14633,6 @@
       "title": "2026年最佳餐厅：El Comidista的精选名单"
     },
     {
-      "id": "event-c324f4808337d4d9",
-      "lead_id": "c324f4808337d4d9",
-      "article_ids": [
-        "c324f4808337d4d9"
-      ],
-      "category": "科技与 AI",
-      "title": "新加坡成为首个就英伟达芯片丑闻指控Megaspeed的国家"
-    },
-    {
       "id": "event-e40e23be084fbc9b",
       "lead_id": "e40e23be084fbc9b",
       "article_ids": [
@@ -14442,15 +14640,6 @@
       ],
       "category": "社会与文化",
       "title": "文化和旅游部发布元旦、春节假期出游提示"
-    },
-    {
-      "id": "event-3f73da3aab01ebd2",
-      "lead_id": "3f73da3aab01ebd2",
-      "article_ids": [
-        "3f73da3aab01ebd2"
-      ],
-      "category": "国际政治",
-      "title": "塞尔维亚学生主导运动宣布在总统选举中获胜"
     },
     {
       "id": "event-b86f41a474dcb07b",
@@ -14462,22 +14651,16 @@
       "title": "靖江王府建成650周年纪念活动在广西桂林举行"
     },
     {
-      "id": "event-fe7fd2402abf8fd2",
+      "id": "event-semantic-1432fa647b6c02f0",
       "lead_id": "fe7fd2402abf8fd2",
       "article_ids": [
-        "fe7fd2402abf8fd2"
+        "fe7fd2402abf8fd2",
+        "78a1ca87ecd74d34",
+        "8dab4b1fba6ccdd0"
       ],
       "category": "科技与 AI",
-      "title": "人工智能法草案提請審議 從發展、治理和國際合作等作出規定"
-    },
-    {
-      "id": "event-d0743452d04dd5a6",
-      "lead_id": "d0743452d04dd5a6",
-      "article_ids": [
-        "d0743452d04dd5a6"
-      ],
-      "category": "国际政治",
-      "title": "被罢免的总理谢赫·哈西娜未能进入孟加拉国"
+      "title": "中国人工智能法草案提请全国人大常委会初次审议",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-85576a8bd0efb622",
@@ -14489,13 +14672,15 @@
       "title": "特朗普称美联储是最大美国敌人，甚于中国或俄罗斯"
     },
     {
-      "id": "event-17933ab79ec028cd",
+      "id": "event-semantic-f220f47478bf7cbb",
       "lead_id": "17933ab79ec028cd",
       "article_ids": [
-        "17933ab79ec028cd"
+        "17933ab79ec028cd",
+        "f46367fd4b510efd"
       ],
       "category": "国际政治",
-      "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪"
+      "title": "厄瓜多尔埃斯梅拉达斯省翻船事故",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-82948f3a8cdcd677",
@@ -14507,22 +14692,15 @@
       "title": "新版家用清洁机器人性能测试国家标准发布"
     },
     {
-      "id": "event-ca2b3cc4a9cfb1cf",
-      "lead_id": "ca2b3cc4a9cfb1cf",
-      "article_ids": [
-        "ca2b3cc4a9cfb1cf"
-      ],
-      "category": "国际政治",
-      "title": "苏丹指控埃塞俄比亚实施“侵略” 召回驻埃塞大使"
-    },
-    {
-      "id": "event-1e21584d8adc9547",
+      "id": "event-semantic-83c324ced8fb0eee",
       "lead_id": "1e21584d8adc9547",
       "article_ids": [
-        "1e21584d8adc9547"
+        "1e21584d8adc9547",
+        "548d93128bb35693"
       ],
       "category": "经济与投资",
-      "title": "前11个月我国物流供给规模平稳增长"
+      "title": "中国前11个月物流运行数据发布",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-092373eb366c20d2",
@@ -14570,13 +14748,15 @@
       "title": "托育服务法草案二审 明确普惠性托育机构收费实行政府指导价"
     },
     {
-      "id": "event-24c84d1ae87a9b15",
+      "id": "event-semantic-fff1105fa200fd22",
       "lead_id": "24c84d1ae87a9b15",
       "article_ids": [
-        "24c84d1ae87a9b15"
+        "24c84d1ae87a9b15",
+        "f33e10e73244e1fe"
       ],
       "category": "国际政治",
-      "title": "往來港澳人才簽注實施範圍擴大至全國 涵蓋科研、文教及衛健等"
+      "title": "往来港澳人才签注政策实施范围扩大至全国",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-5281a13b9f56c08b",
@@ -14586,15 +14766,6 @@
       ],
       "category": "科技与 AI",
       "title": "A股周一开盘：超4000只个股飘绿，三大指数集体低开"
-    },
-    {
-      "id": "event-78a1ca87ecd74d34",
-      "lead_id": "78a1ca87ecd74d34",
-      "article_ids": [
-        "78a1ca87ecd74d34"
-      ],
-      "category": "科技与 AI",
-      "title": "人工智能法草案提请全国人大常委会会议初次审议"
     },
     {
       "id": "event-d6be19fc7767ea52",
@@ -14678,15 +14849,6 @@
       "title": "海关总署推出支持北京（京津冀）国际科技创新中心建设15条举措"
     },
     {
-      "id": "event-40c70dbe22c3a095",
-      "lead_id": "40c70dbe22c3a095",
-      "article_ids": [
-        "40c70dbe22c3a095"
-      ],
-      "category": "国际政治",
-      "title": "芬兰确认被击落物为俄罗斯巡航导弹"
-    },
-    {
       "id": "event-7168e97be0c28061",
       "lead_id": "7168e97be0c28061",
       "article_ids": [
@@ -14694,15 +14856,6 @@
       ],
       "category": "经济与投资",
       "title": "国家统计局：经最终核实2025年GDP现价总量为1400573亿元"
-    },
-    {
-      "id": "event-8dab4b1fba6ccdd0",
-      "lead_id": "8dab4b1fba6ccdd0",
-      "article_ids": [
-        "8dab4b1fba6ccdd0"
-      ],
-      "category": "科技与 AI",
-      "title": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议"
     },
     {
       "id": "event-5f604113820a99ad",
@@ -14741,15 +14894,6 @@
       "title": "中国拟修法完善教师待遇保障 强化权益保障"
     },
     {
-      "id": "event-d98386f17428f23d",
-      "lead_id": "d98386f17428f23d",
-      "article_ids": [
-        "d98386f17428f23d"
-      ],
-      "category": "国际政治",
-      "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举 武契奇祝贺"
-    },
-    {
       "id": "event-9ccee2fe6335b881",
       "lead_id": "9ccee2fe6335b881",
       "article_ids": [
@@ -14777,15 +14921,6 @@
       "title": "马来亚银行新加坡遭入侵，138个账户被转走17.5万美元"
     },
     {
-      "id": "event-f33e10e73244e1fe",
-      "lead_id": "f33e10e73244e1fe",
-      "article_ids": [
-        "f33e10e73244e1fe"
-      ],
-      "category": "国际政治",
-      "title": "有效期最长5年！今起往来港澳人才签注政策实施范围扩大至全国"
-    },
-    {
       "id": "event-03ed61c05f5bfa2a",
       "lead_id": "03ed61c05f5bfa2a",
       "article_ids": [
@@ -14802,15 +14937,6 @@
       ],
       "category": "国际政治",
       "title": "出入境证件“全程网办”政策实施范围进一步扩大"
-    },
-    {
-      "id": "event-d4f609b90aee2805",
-      "lead_id": "d4f609b90aee2805",
-      "article_ids": [
-        "d4f609b90aee2805"
-      ],
-      "category": "国际政治",
-      "title": "直播：孟加拉国在谢赫·哈西娜或从印度返回前高度戒备"
     },
     {
       "id": "event-a02e4dae5f26a6e1",
@@ -14912,13 +15038,15 @@
       "title": "刑事诉讼法修正草案二审 完善刑事诉讼程序总体要求的规定"
     },
     {
-      "id": "event-f4c0f5bdb97a6d7f",
+      "id": "event-semantic-dc3a361b498f767b",
       "lead_id": "f4c0f5bdb97a6d7f",
       "article_ids": [
-        "f4c0f5bdb97a6d7f"
+        "f4c0f5bdb97a6d7f",
+        "c1a37b658c6a1ff4"
       ],
       "category": "国际政治",
-      "title": "京滬高鐵首次開行一站直達列車 只需4小時8分鐘"
+      "title": "京沪高铁首次开行一站直达列车",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-610559113e3e2b82",
@@ -14957,15 +15085,6 @@
       "title": "国有资产法草案三审 明确加强境外国有资产管理"
     },
     {
-      "id": "event-c1a37b658c6a1ff4",
-      "lead_id": "c1a37b658c6a1ff4",
-      "article_ids": [
-        "c1a37b658c6a1ff4"
-      ],
-      "category": "国际政治",
-      "title": "新华社权威快报丨京沪高铁首次开行一站直达列车"
-    },
-    {
       "id": "event-8a1f1280c7b8907a",
       "lead_id": "8a1f1280c7b8907a",
       "article_ids": [
@@ -14984,24 +15103,6 @@
       "title": "VietJet寻求“撼动”澳大利亚国内航班，向澳航和维珍发出信号"
     },
     {
-      "id": "event-95e5a8ce6988ea7e",
-      "lead_id": "95e5a8ce6988ea7e",
-      "article_ids": [
-        "95e5a8ce6988ea7e"
-      ],
-      "category": "社会与文化",
-      "title": "喀麦隆Tiakola音乐会踩踏致21人死亡，组织者被拘"
-    },
-    {
-      "id": "event-548d93128bb35693",
-      "lead_id": "548d93128bb35693",
-      "article_ids": [
-        "548d93128bb35693"
-      ],
-      "category": "经济与投资",
-      "title": "前11个月全国社会物流总额352.6万亿元 同比增长4.7%"
-    },
-    {
       "id": "event-05b354bc541fcae8",
       "lead_id": "05b354bc541fcae8",
       "article_ids": [
@@ -15018,15 +15119,6 @@
       ],
       "category": "科技与 AI",
       "title": "特朗普称限制电脑芯片出口的法律“极其有害且危险”"
-    },
-    {
-      "id": "event-515c31de40ed8a31",
-      "lead_id": "515c31de40ed8a31",
-      "article_ids": [
-        "515c31de40ed8a31"
-      ],
-      "category": "国际政治",
-      "title": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺"
     },
     {
       "id": "event-010cfb81b7e91b55",
@@ -15063,24 +15155,6 @@
       ],
       "category": "国际政治",
       "title": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”"
-    },
-    {
-      "id": "event-ed3f1ce7a4aef575",
-      "lead_id": "ed3f1ce7a4aef575",
-      "article_ids": [
-        "ed3f1ce7a4aef575"
-      ],
-      "category": "科技与 AI",
-      "title": "特朗普称不会否决加强AI芯片出口管制的法案"
-    },
-    {
-      "id": "event-3b220596b38c86e2",
-      "lead_id": "3b220596b38c86e2",
-      "article_ids": [
-        "3b220596b38c86e2"
-      ],
-      "category": "国际政治",
-      "title": "塞尔维亚萨伊契奇将赢得总统选举"
     },
     {
       "id": "event-fb072d36867bbc02",
@@ -15135,24 +15209,6 @@
       ],
       "category": "经济与投资",
       "title": "多部门研究部署，2027年要做这些事！"
-    },
-    {
-      "id": "event-e03591c409f72edf",
-      "lead_id": "e03591c409f72edf",
-      "article_ids": [
-        "e03591c409f72edf"
-      ],
-      "category": "社会与文化",
-      "title": "特朗普燃油禁运如何重创古巴医疗体系"
-    },
-    {
-      "id": "event-20b4a8a4dd788b49",
-      "lead_id": "20b4a8a4dd788b49",
-      "article_ids": [
-        "20b4a8a4dd788b49"
-      ],
-      "category": "科技与 AI",
-      "title": "特朗普拒绝签署美国国会限制对华芯片销售的法案"
     },
     {
       "id": "event-4d3350c1a39862c9",
@@ -15218,15 +15274,6 @@
       "title": "事关医保、税费、汽车 这些新规1月1日起实施"
     },
     {
-      "id": "event-a76bc5f2620f6c2d",
-      "lead_id": "a76bc5f2620f6c2d",
-      "article_ids": [
-        "a76bc5f2620f6c2d"
-      ],
-      "category": "国际政治",
-      "title": "被罢免的孟加拉国总理哈西娜计划结束流亡回国，尽管面临死刑"
-    },
-    {
       "id": "event-362be84d7ec7a7f2",
       "lead_id": "362be84d7ec7a7f2",
       "article_ids": [
@@ -15243,15 +15290,6 @@
       ],
       "category": "国际政治",
       "title": "AI在数学城堡一路闯关，下一个会是物理学吗"
-    },
-    {
-      "id": "event-0573bc3289fcfc9d",
-      "lead_id": "0573bc3289fcfc9d",
-      "article_ids": [
-        "0573bc3289fcfc9d"
-      ],
-      "category": "国际政治",
-      "title": "谢赫·哈西娜预期回国前孟加拉国发生致命骚乱"
     },
     {
       "id": "event-ffb37a4f84f0de3b",
@@ -15290,15 +15328,6 @@
       "title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”"
     },
     {
-      "id": "event-6fa4e7e2a4bf28bb",
-      "lead_id": "6fa4e7e2a4bf28bb",
-      "article_ids": [
-        "6fa4e7e2a4bf28bb"
-      ],
-      "category": "国际政治",
-      "title": "美国：部分议员反对对古巴军事行动，特朗普对可能行动保持含糊"
-    },
-    {
       "id": "event-08b263f44d4754bb",
       "lead_id": "08b263f44d4754bb",
       "article_ids": [
@@ -15306,15 +15335,6 @@
       ],
       "category": "国际政治",
       "title": "纽约一家四口驾车接儿子出狱回家途中遇难"
-    },
-    {
-      "id": "event-f46367fd4b510efd",
-      "lead_id": "f46367fd4b510efd",
-      "article_ids": [
-        "f46367fd4b510efd"
-      ],
-      "category": "国际政治",
-      "title": "厄瓜多尔受厄尔尼诺风暴影响发生翻船事故至少六人死亡"
     },
     {
       "id": "event-aa1b5f8143bb5033",
@@ -15333,15 +15353,6 @@
       ],
       "category": "社会与文化",
       "title": "阿森纳战平濒临降级的水晶宫，迪萨西扳平"
-    },
-    {
-      "id": "event-ab99c78556681915",
-      "lead_id": "ab99c78556681915",
-      "article_ids": [
-        "ab99c78556681915"
-      ],
-      "category": "科技与 AI",
-      "title": "特朗普称不会签署芯片出口管制法案但允许其成法"
     }
   ],
   "background_events": [
@@ -15415,7 +15426,7 @@
         "67a0507a516490af"
       ],
       "category": "科学与探索",
-      "title": "战乱中的苏丹在12州启动脊灰疫苗接种行动"
+      "title": "战乱中的苏丹在12个州启动脊髓灰质炎疫苗接种行动"
     },
     {
       "id": "event-2af1527ed95824ad",
@@ -15456,45 +15467,48 @@
   ],
   "briefing": [
     {
-      "event_id": "event-ab99c78556681915",
-      "article_id": "ab99c78556681915",
+      "event_id": "event-semantic-5efc5fdd42ebada4",
+      "article_id": "afe0df369208dc7a",
       "category": "科技与 AI",
-      "title": "特朗普称不会签署芯片出口管制法案但允许其成法",
-      "summary": "特朗普称该法案会损害美中关系并伤及美国农民，中国则威胁就立法采取反制措施。",
+      "title": "特朗普不签署美国国会限制对华AI芯片出口的法案",
+      "summary": "措施获两院压倒性通过，将于1月1日成为法律，但特朗普总统未签署该法案。",
       "selection": {
         "impact": "全球经贸",
-        "independent_sources": 4,
+        "independent_sources": 6,
         "recent_days": 2,
         "social_heat": "unavailable",
-        "basis": "local"
+        "basis": "ai_shortlist",
+        "reason": "美芯片出口管制将成法，或重塑中美技术贸易格局"
       }
     },
     {
-      "event_id": "event-3d24e874e0afed8e",
+      "event_id": "event-semantic-2dc44d26ab9efd2d",
       "article_id": "3d24e874e0afed8e",
       "category": "国际政治",
-      "title": "早期官方计票确认拉多米尔·沙伊契奇赢得塞尔维亚总统选举",
+      "title": "塞尔维亚总统选举萨伊契奇获胜",
       "summary": "周一早期官方结果显示，化学学者拉多米尔·沙伊契奇在周末总统选举中取得压倒性胜利，重申学生运动的优势；两个月前该运动推翻了前强人亚历山大·武契奇的政府。",
       "selection": {
         "impact": "选举与权力变化",
-        "independent_sources": 4,
+        "independent_sources": 6,
         "recent_days": 3,
         "social_heat": "unavailable",
-        "basis": "local"
+        "basis": "ai_shortlist",
+        "reason": "学生运动候选人胜选，塞尔维亚政局转折或影响巴尔干局势"
       }
     },
     {
-      "event_id": "event-4db0dcb900d5c695",
-      "article_id": "4db0dcb900d5c695",
+      "event_id": "event-semantic-e36492de5e3f8532",
+      "article_id": "ab1af6ff4e26b57e",
       "category": "国际政治",
-      "title": "视频：特朗普在美国对古巴军事打击后举行记者会",
-      "summary": "特朗普称打击旨在“消除”其称可能威胁美国的武器计划，但古巴是否具备此类能力尚不清楚。",
+      "title": "美国两党国会及国际方面对美国打击古巴的反应",
+      "summary": "澳大利亚总理拒绝“谴责”美国对哈瓦那船厂的军事袭击，但表示不希望看到战争后果波及全球。",
       "selection": {
         "impact": "战争与外交进展",
-        "independent_sources": 5,
+        "independent_sources": 8,
         "recent_days": 1,
         "social_heat": "unavailable",
-        "basis": "local"
+        "basis": "ai_shortlist",
+        "reason": "美打击古巴引发澳等盟友罕见分歧，或重塑地区力量平衡"
       }
     }
   ],
@@ -15538,5 +15552,9 @@
       "国际组织": 5
     }
   },
-  "reading_minutes": 63
+  "reading_minutes": 63,
+  "revision": 1,
+  "revision_note": "首次出版",
+  "published_at": "2026-12-31T03:35:21.762695+00:00",
+  "content_hash": "387ceef5e8b09b7ad8f537548d834b347acd32ec6096e7eb5cb17f9c5dfc1bd4"
 }
