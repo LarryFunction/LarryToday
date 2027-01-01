@@ -1,0 +1,109 @@
+{
+  "date": "2027-01-01",
+  "checked_at": "2027-01-01T03:48:17.447064+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "特朗普签署法案禁止部分国家汽车进入美国市场",
+      "article_ids": [
+        "c1a7326de123239f",
+        "840c841244365e92",
+        "3f17e81f648c239d",
+        "6ff70f7a63f56c12",
+        "aab87a9478a559b3",
+        "a3d8bad235c14a64",
+        "d67f178c42aef0d9",
+        "871d0d9505c39ca1"
+      ],
+      "priority_score": 40,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:nasa.gov Trump signs car ban Nasa space bill targeting China Beijing condemns move",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "Trump signs car ban Nasa space bill targeting China Beijing condemns move official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "美国对古巴发动军事打击",
+      "article_ids": [
+        "b90f743587fe0379",
+        "bdb50a827aa94c1b",
+        "1fbcc85ed780b60c",
+        "ca00e85e4dd00cba",
+        "042d6dd7fafef160",
+        "f8afa2a83918f0ad",
+        "692be1797eeb5661",
+        "69644f255d6e9a77",
+        "27720edc3054f3da",
+        "743eb3a1fa8fa44f",
+        "e40526e7a03e1f70"
+      ],
+      "priority_score": 35,
+      "materials": [],
+      "searches": [
+        {
+          "query": "site:un.org US intelligence has not found Cuba is developing missiles cited Trump sources say",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        },
+        {
+          "query": "US intelligence has not found Cuba is developing missiles cited Trump sources say official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "特朗普考虑再次对伊朗发动军事打击",
+      "article_ids": [
+        "ff1cccc66ffdeeb8",
+        "2cb17e1c6fd38465",
+        "ec1ec1f5384c71a3",
+        "8dd6e856996f492c",
+        "1935ccf2ded2db75",
+        "8b96479ba3a4cf89",
+        "20d627f6195a7164",
+        "7d29f92b71dfbfb6"
+      ],
+      "priority_score": 29,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Oil price jumps Trump be weighing up fresh strikes Iran official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 12,
+  "attempts": 1
+}
