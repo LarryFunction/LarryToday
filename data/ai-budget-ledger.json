@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "used": 246039,
+  "date": "2027-01-02",
+  "used": 208210,
   "limit": 500000,
-  "morning_attempted": true
+  "morning_attempted": false
 }
