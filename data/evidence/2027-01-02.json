@@ -1,0 +1,96 @@
+{
+  "date": "2027-01-02",
+  "checked_at": "2027-01-02T07:12:42.302193+00:00",
+  "method": "primary-source-discovery-v1",
+  "events": [
+    {
+      "event_title": "特朗普将加拿大汽车及零部件关税提高至35%",
+      "article_ids": [
+        "4f51a8c201970f06",
+        "721bd368409a7781",
+        "da9e01c6ea45281f",
+        "63fc540797e8d3cd",
+        "b0f7b62fd3d2ad2e",
+        "15372f75db46864e",
+        "dc4ba020554b3828",
+        "f8718449b089a6a4",
+        "3979216f31c438d1",
+        "848f7901c6796c7a"
+      ],
+      "priority_score": 42,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Carney Weighs Pushing Back Trump Escalates Trade War Canada official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        },
+        {
+          "stage": "citations",
+          "type": "HTTPError"
+        }
+      ],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "美国对古巴军事设施实施打击后的相关事态",
+      "article_ids": [
+        "80e0ea03f07df7bb",
+        "4761c0f5fb6e0cce",
+        "58cc965ef3ef42f1",
+        "0f6c73c345781c3e",
+        "4605598185d0059f",
+        "6b5db229c7135712",
+        "180f05d72005736f",
+        "4f340b1eec75268e",
+        "b19d56cbc55823b4",
+        "ed4f5c724e6fc5a8"
+      ],
+      "priority_score": 34,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Cuba marks revolution anniversary amid questions over US strikes official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    },
+    {
+      "event_title": "以色列空袭加沙致巴勒斯坦人死亡",
+      "article_ids": [
+        "0f1d1b94c6bded7b",
+        "dd97092db2acf311",
+        "2dccdd6b66803e40",
+        "184f82efe21c3217",
+        "9dc34fdc9e70e7b2",
+        "2865fa14b7e4c478",
+        "c9b205230a83dbfb"
+      ],
+      "priority_score": 25,
+      "materials": [],
+      "searches": [
+        {
+          "query": "Israeli attacks kill Palestinians Gaza medics witnesses say official statement",
+          "provider": "Bing RSS",
+          "status": "completed",
+          "results": 10
+        }
+      ],
+      "errors": [],
+      "status": "no_relevant_material"
+    }
+  ],
+  "requests": 10,
+  "attempts": 1
+}

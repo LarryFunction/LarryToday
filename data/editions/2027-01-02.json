@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T03:23:28.425244+00:00",
+  "updated_at": "2027-01-02T07:12:33.088128+00:00",
   "mode": "live",
   "sources_status": [
     {
@@ -651,40 +651,47 @@
   ],
   "comparisons": [],
   "ai_status": {
-    "state": "partial",
+    "state": "complete",
     "model": "deepseek-flash",
     "enriched": 0,
     "cached": 1,
     "failed": 0,
     "reviewed": 0,
-    "budget_exhausted": false,
-    "processed_at": "2027-01-02T03:17:41.295412+00:00",
-    "basic_translated": 887,
-    "basic_cached": 10,
-    "planned_tokens": 380000,
+    "budget_exhausted": true,
+    "processed_at": "2027-01-02T07:11:39.731273+00:00",
+    "basic_translated": 3,
+    "basic_cached": 987,
+    "planned_tokens": 60000,
+    "semantic_event_groups": 32,
+    "morning_selected": 3,
     "comparison_candidates": 12,
     "comparison_cached": 0,
     "comparison_state": "partial",
-    "remaining": 3,
+    "remaining": 0,
     "detailed_remaining": 994,
     "usage": {
-      "calls": 154,
+      "calls": 13,
       "retries": 0,
-      "prompt_tokens": 144972,
-      "completion_tokens": 63238,
+      "prompt_tokens": 32422,
+      "completion_tokens": 9719,
       "missing_usage": 0,
       "reasoning_tokens": 0,
       "stages": {
         "edit": {
-          "calls": 154,
-          "prompt_tokens": 144972,
-          "completion_tokens": 63238
+          "calls": 12,
+          "prompt_tokens": 30884,
+          "completion_tokens": 9565
+        },
+        "morning": {
+          "calls": 1,
+          "prompt_tokens": 1538,
+          "completion_tokens": 154
         }
       }
     },
     "token_budget": 500000,
-    "accounted_tokens": 208210,
-    "opening_daily_usage": 0,
+    "accounted_tokens": 250351,
+    "opening_daily_usage": 208210,
     "budget_basis": "UTF-8 bytes + framing + max output reserved before every attempt; settled from provider usage when available; unknown attempts retain reservation. Not a billing guarantee."
   },
   "social_posts": [],
@@ -757,7 +764,12 @@
       "section": "本期新闻",
       "title_zh": "美以在数月战事平静后对伊朗发动新空袭",
       "summary_zh": "伊朗最高安全机构在新一轮空袭后誓言让敌人“跪地”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8460465871a9e386",
+        "title": "美以对伊朗发动新一轮空袭",
+        "evidence": "美以在数月战事平静后对伊朗发动新空袭"
+      }
     },
     {
       "id": "70da652c0b73bf4e",
@@ -864,7 +876,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普与以军称美以对伊朗发动打击",
       "summary_zh": "伊朗首都和第二大城市据报发生爆炸；爆炸发生之际美伊紧张关系加剧。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8460465871a9e386",
+        "title": "美以对伊朗发动新一轮空袭",
+        "evidence": "特朗普与以军称美以对伊朗发动打击"
+      }
     },
     {
       "id": "c587b0f5a192d0b6",
@@ -900,7 +917,12 @@
       "section": "本期新闻",
       "title_zh": "直播：伊朗局势——特朗普宣布美国大规模轰炸伊朗以“铲除”革命卫队，以色列确认“联合”行动",
       "summary_zh": "以色列总理加迪·艾森科特称打击伊朗核能力与军事能力；特朗普在Truth Social发文提及伊朗近期行径，多国报告爆炸与导弹。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8460465871a9e386",
+        "title": "美以对伊朗发动新一轮空袭",
+        "evidence": "特朗普宣布美国大规模轰炸伊朗"
+      }
     },
     {
       "id": "c3e4367c2df641c5",
@@ -1037,7 +1059,12 @@
       "section": "本期新闻",
       "title_zh": "伊朗是否向古巴提供无人机？美国相关说法一览",
       "summary_zh": "称伊朗与古巴无人机项目有关的说法可追溯至2025年7月美国国务院的一份报告。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-fa9ddd29cb20c827",
+        "title": "伊朗否认向古巴运送武器或提供军事援助",
+        "evidence": "伊朗是否向古巴提供无人机？美国相关说法一览"
+      }
     },
     {
       "id": "0f1d1b94c6bded7b",
@@ -1072,7 +1099,12 @@
       "section": "本期新闻",
       "title_zh": "医护人员和目击者称以色列袭击加沙致20名巴勒斯坦人死亡",
       "summary_zh": "报道称自以色列总理Gadi Eisenkot就职并誓言结束哈马斯统治以来，袭击几乎每日发生。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1df3a77311cc3a7",
+        "title": "以色列空袭加沙致巴勒斯坦人死亡",
+        "evidence": "医护人员和目击者称以色列袭击加沙致20名巴勒斯坦人死亡"
+      }
     },
     {
       "id": "4de103b8c14742b3",
@@ -1180,7 +1212,12 @@
       "section": "本期新闻",
       "title_zh": "脆弱的新年停火结束，俄乌互相指责违约",
       "summary_zh": "俄乌周五互相指责对方在48小时新年停火期间以无人机和炮击数千次违反停火，但据报无重大空袭，停火基本得到维持。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-932b7ddf71cc9fe7",
+        "title": "俄乌新年停火期间互相指责违约",
+        "evidence": "俄乌周五互相指责对方在48小时新年停火期间以无人机和炮击数千次违反停火"
+      }
     },
     {
       "id": "f774d2a99ccc693e",
@@ -1218,7 +1255,12 @@
       "section": "本期新闻",
       "title_zh": "西澳州指称袭击案致一死一住院，一名男子被拘",
       "summary_zh": "西澳州警方寻找37岁男子阿彻，周五上午发生指称袭击事件，公众协助追查后一名男子被拘。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-ca5b75b54c436dda",
+        "title": "西澳疑似袭击致一死一住院案及警方搜捕",
+        "evidence": "西澳州警方寻找37岁男子阿彻，周五上午发生指称袭击事件"
+      }
     },
     {
       "id": "e8467905a6b433d4",
@@ -1253,7 +1295,12 @@
       "section": "本期新闻",
       "title_zh": "俄乌互相指控对方在元旦停火期间数千次违约",
       "summary_zh": "停火和一系列换俘是多年外交仅有的具体成果之一。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-932b7ddf71cc9fe7",
+        "title": "俄乌新年停火期间互相指责违约",
+        "evidence": "俄乌互相指控对方在元旦停火期间数千次违约"
+      }
     },
     {
       "id": "c4a2407994f45f3f",
@@ -1285,7 +1332,12 @@
       "section": "本期新闻",
       "title_zh": "纽约一辆货车爆炸，数人受伤",
       "summary_zh": "曼哈顿元旦当天一辆厢式货车爆炸，造成至少8人受伤，其中2人伤势严重。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8913dab49fb4b436",
+        "title": "纽约市曼哈顿厢式货车爆炸致人受伤",
+        "evidence": "曼哈顿元旦当天一辆厢式货车爆炸，造成至少8人受伤"
+      }
     },
     {
       "id": "8b578f75cf3c4ecd",
@@ -1317,7 +1369,12 @@
       "section": "本期新闻",
       "title_zh": "龙卷风与大暴雨袭击洛杉矶，玫瑰碗赛史上首次中断",
       "summary_zh": "洪水、疏散与龙卷风威胁迫使这场有百余年历史的新年比赛首次延期。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7dd04a12ae7f9cc0",
+        "title": "洛杉矶及加州风暴影响新年庆典活动",
+        "evidence": "龙卷风与大暴雨袭击洛杉矶，玫瑰碗赛史上首次中断"
+      }
     },
     {
       "id": "50fe0522a3884429",
@@ -1387,7 +1444,12 @@
       "section": "本期新闻",
       "title_zh": "英国颁布开创性法律打造无烟一代",
       "summary_zh": "该法律禁止向2008年12月31日后出生者售烟，使元旦时未满18岁者终身不得购买香烟。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-dabd1af63b51a893",
+        "title": "英国实施烟草销售代际禁令",
+        "evidence": "该法律禁止向2008年12月31日后出生者售烟，使元旦时未满18岁者终身不得购买香烟。"
+      }
     },
     {
       "id": "fbbf028e80af9881",
@@ -1460,7 +1522,12 @@
       "section": "本期新闻",
       "title_zh": "刚果（金）与叛军联盟同意为期一个月停火",
       "summary_zh": "刚果（金）政府与卢旺达支持的叛军同意一个月人道主义停火，以便援助抵达受冲突影响民众。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f5c413b432784171",
+        "title": "刚果（金）政府与叛军联盟同意一个月人道主义停火",
+        "evidence": "刚果（金）政府与卢旺达支持的叛军同意一个月人道主义停火"
+      }
     },
     {
       "id": "4f51a8c201970f06",
@@ -1497,7 +1564,18 @@
       "section": "本期新闻",
       "title_zh": "特朗普升级对加贸易战，卡尼考虑回击",
       "summary_zh": "白宫决定提高加拿大汽车关税之际，许多加拿大人表示宁愿坚定立场也不屈服于胁迫。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c7c80e7673b3a7e",
+        "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+        "evidence": "白宫决定提高加拿大汽车关税"
+      },
+      "editorial_pick": {
+        "order": 1,
+        "reason": "美方提高加拿大汽车关税，加方或回击，或加剧北美贸易摩擦",
+        "evidence": "白宫决定提高加拿大汽车关税之际",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "fb1847bd7a889270",
@@ -1567,7 +1645,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普在即将失去国会控制权前加大贸易施压",
       "summary_zh": "特朗普宣布提高加拿大汽车及零部件关税，此前签署法律禁止进口中国汽车15年。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c7c80e7673b3a7e",
+        "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+        "evidence": "特朗普宣布提高加拿大汽车及零部件关税"
+      }
     },
     {
       "id": "80e0ea03f07df7bb",
@@ -1602,7 +1685,12 @@
       "section": "本期新闻",
       "title_zh": "古巴在美国打击疑云中纪念革命周年",
       "summary_zh": "古巴官员称遭美打击的设施制造国防无人机；美国情报评估称古巴获中俄支持发展无人机，但无证据显示其准备袭击美国。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-429038ccec33b017",
+        "title": "美国对古巴军事设施实施打击后的相关事态",
+        "evidence": "古巴在美国打击疑云中纪念革命周年"
+      }
     },
     {
       "id": "9d8ae0dfa7a96991",
@@ -1666,7 +1754,12 @@
       "section": "本期新闻",
       "title_zh": "纽约市卡车爆炸致八人受伤",
       "summary_zh": "当局称爆炸似乎属意外，发生在东村，时间为正午。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-8913dab49fb4b436",
+        "title": "纽约市曼哈顿厢式货车爆炸致人受伤",
+        "evidence": "纽约市卡车爆炸致八人受伤"
+      }
     },
     {
       "id": "e269a0e1c17bb4b8",
@@ -1702,7 +1795,12 @@
       "section": "本期新闻",
       "title_zh": "英国宣布撤出在伊朗的外交人员",
       "summary_zh": "美国多家媒体周三报道，特朗普总统正考虑对伊朗发动新一轮打击。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6703afd5865ac92e",
+        "title": "美国讨论对伊朗是否发动打击及伊朗地区外交",
+        "evidence": "特朗普总统正考虑对伊朗发动新一轮打击"
+      }
     },
     {
       "id": "92e190d20009faac",
@@ -1739,7 +1837,12 @@
       "section": "本期新闻",
       "title_zh": "克什米尔致命雪崩前，村民曾警告上方危险",
       "summary_zh": "印度救援人员已找到5名生还者和40多具遗体；部分居民称当地政府无视在附近山脊修建屏障的请求。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-00f926ecbf143cd1",
+        "title": "印度克什米尔古雷兹山谷雪崩及救援",
+        "evidence": "克什米尔致命雪崩前，村民曾警告上方危险"
+      }
     },
     {
       "id": "5f9dc7460a2022c5",
@@ -1850,7 +1953,12 @@
       "section": "本期新闻",
       "title_zh": "伊朗将主办与地区大国会谈，特朗普正权衡是否发动打击",
       "summary_zh": "伊朗外交部称将与埃及、巴基斯坦、卡塔尔、沙特和土耳其官员在德黑兰会面，此时特朗普正考虑在僵局数月后重启袭击。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6703afd5865ac92e",
+        "title": "美国讨论对伊朗是否发动打击及伊朗地区外交",
+        "evidence": "伊朗将主办与地区大国会谈，特朗普正权衡是否发动打击"
+      }
     },
     {
       "id": "adb79f3da1d20f9d",
@@ -1953,7 +2061,12 @@
       "section": "本期新闻",
       "title_zh": "乌克兰战争直播：第二次停火于周五晚结束",
       "summary_zh": "此次脆弱临时停火自周三晚生效，于巴黎时间22时01分结束，战争即将迎来第五周年。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1fd1adcef27224e",
+        "title": "乌克兰新年停火及双方互指违反停火",
+        "evidence": "第二次停火于周五晚结束"
+      }
     },
     {
       "id": "c5f217dcce00e3d7",
@@ -2056,7 +2169,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普称对伊朗打击“尚无迫近”计划，德黑兰寻求地区会谈",
       "summary_zh": "在美国和以色列对伊朗发动打击、战争开始十个月后，冲突陷入胶着僵持。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6703afd5865ac92e",
+        "title": "美国讨论对伊朗是否发动打击及伊朗地区外交",
+        "evidence": "特朗普称对伊朗打击“尚无迫近”计划，德黑兰寻求地区会谈"
+      }
     },
     {
       "id": "f0985852d136cd9e",
@@ -2263,7 +2381,12 @@
       "section": "本期新闻",
       "title_zh": "关于英国新禁烟令及其影响对象的须知",
       "summary_zh": "根据新法律，2009年1月1日之后出生的人将永远无法在英国合法购买烟草。以下是具体运作方式。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1ba8100b0ba59829",
+        "title": "英国终身禁售烟草法律生效",
+        "evidence": "2009年1月1日之后出生的人将永远无法在英国合法购买烟草"
+      }
     },
     {
       "id": "8e659a320363ffb2",
@@ -2473,7 +2596,12 @@
       "section": "本期新闻",
       "title_zh": "以军加沙袭击致20人死亡，为Eisenkot任内单日最高",
       "summary_zh": "以军称周五在加沙各地空袭打死5名以上哈马斯和伊斯兰圣战组织军事成员，加上此前，Eisenkot就任以来以方称已打死至少24名武装人员。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1df3a77311cc3a7",
+        "title": "以色列空袭加沙致巴勒斯坦人死亡",
+        "evidence": "以军加沙袭击致20人死亡"
+      }
     },
     {
       "id": "d94a0e04cd2f7c1f",
@@ -2542,7 +2670,12 @@
       "section": "本期新闻",
       "title_zh": "古巴称美方打击所针对的无人机用于“防御”",
       "summary_zh": "古巴军方负责人称相关地点存放至多30架空中和50架海上无人机，均非用于进攻。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-429038ccec33b017",
+        "title": "美国对古巴军事设施实施打击后的相关事态",
+        "evidence": "古巴称美方打击所针对的无人机用于“防御”"
+      }
     },
     {
       "id": "be9bf15e3acde492",
@@ -2580,7 +2713,12 @@
       "section": "本期新闻",
       "title_zh": "印度克什米尔雪崩数日后才被发现，至少72人死亡",
       "summary_zh": "印度控制的克什米尔偏远山村遭雪崩掩埋，报道称至少72人死亡、10人失踪，消息数日后才传至当局。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-c2bb0985efb417db",
+        "title": "印度控制克什米尔村庄遭雪崩掩埋",
+        "evidence": "印度克什米尔雪崩数日后才被发现，至少72人死亡"
+      }
     },
     {
       "id": "a75a56f5a92667af",
@@ -2686,7 +2824,12 @@
       "section": "本期新闻",
       "title_zh": "克什米尔村民告诉BBC，他们连续多日挖掘寻找雪崩幸存者",
       "summary_zh": "移动网络中断、道路阻塞，当地民众只得自行搜寻雪崩幸存者。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-00f926ecbf143cd1",
+        "title": "印度克什米尔古雷兹山谷雪崩及救援",
+        "evidence": "克什米尔村民告诉BBC，他们连续多日挖掘寻找雪崩幸存者"
+      }
     },
     {
       "id": "58cc965ef3ef42f1",
@@ -2725,7 +2868,12 @@
       "section": "本期新闻",
       "title_zh": "古巴承认遭美国攻击基地内制造无人机，称仅用于“防御”",
       "summary_zh": "古当局称16枚炸弹完全摧毁该军事设施。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-429038ccec33b017",
+        "title": "美国对古巴军事设施实施打击后的相关事态",
+        "evidence": "古巴承认遭美国攻击基地内制造无人机"
+      }
     },
     {
       "id": "1153d2a05d8a136e",
@@ -2802,7 +2950,12 @@
       "section": "本期新闻",
       "title_zh": "乌克兰称俄方袭击致6人死亡，双方互指违反停火",
       "summary_zh": "乌克兰军方周五称，尽管有美国斡旋的新年假期停火，俄罗斯在乌各地袭击仍造成6人死亡、15人受伤。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1fd1adcef27224e",
+        "title": "乌克兰新年停火及双方互指违反停火",
+        "evidence": "乌克兰称俄方袭击致6人死亡，双方互指违反停火"
+      }
     },
     {
       "id": "0f6c73c345781c3e",
@@ -2837,7 +2990,12 @@
       "section": "本期新闻",
       "title_zh": "记者探访遭美国打击的古巴哈瓦那船厂",
       "summary_zh": "BBC记者威尔·格兰特在美国打击数日后进入被毁的古巴军事设施与海军船厂。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-429038ccec33b017",
+        "title": "美国对古巴军事设施实施打击后的相关事态",
+        "evidence": "记者探访遭美国打击的古巴哈瓦那船厂"
+      }
     },
     {
       "id": "b5a6199f3781dfa7",
@@ -2909,7 +3067,12 @@
       "section": "本期新闻",
       "title_zh": "古巴称美国轰炸的哈瓦那设施中曾有数十架“防御性”无人机在制造",
       "summary_zh": "古巴巴军工业公司Granma负责人Lazaro Hernandez Gomez称，有20至30架空中无人机正在作业，海军无人机约50架。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-429038ccec33b017",
+        "title": "美国对古巴军事设施实施打击后的相关事态",
+        "evidence": "古巴称美国轰炸的哈瓦那设施中曾有数十架“防御性”无人机在制造"
+      }
     },
     {
       "id": "3b395ee17ebd190d",
@@ -2947,7 +3110,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯与乌克兰互相指责对方违反新年停火协议",
       "summary_zh": "俄乌互相指责对方违反美国斡旋的48小时新年停火，基辅称俄方袭击致六名平民死亡，莫斯科称乌方违反四千余次，停火将于周五傍晚到期。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1fd1adcef27224e",
+        "title": "乌克兰新年停火及双方互指违反停火",
+        "evidence": "俄罗斯与乌克兰互相指责对方违反新年停火协议"
+      }
     },
     {
       "id": "29910d9b7c43140f",
@@ -2984,7 +3152,12 @@
       "section": "本期新闻",
       "title_zh": "英国实施“无烟一代”法律",
       "summary_zh": "英国成为欧洲首个实行烟草销售代际禁令的国家，2009年1月1日及以后出生者将终身不得合法购买香烟。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-dabd1af63b51a893",
+        "title": "英国实施烟草销售代际禁令",
+        "evidence": "英国成为欧洲首个实行烟草销售代际禁令的国家，2009年1月1日及以后出生者将终身不得合法购买香烟。"
+      }
     },
     {
       "id": "4b11aae7eeeaa24b",
@@ -3021,7 +3194,12 @@
       "section": "本期新闻",
       "title_zh": "马克龙在春季离任前发表最后一次新年讲话",
       "summary_zh": "法国总统马克龙周四晚发表年度跨年讲话，这是他春季离任前的最后一次此类演讲；报道回顾了讲话的关键时刻与信息。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e6013b80237725be",
+        "title": "马克龙最后一次新年讲话",
+        "evidence": "马克龙在春季离任前发表最后一次新年讲话"
+      }
     },
     {
       "id": "fa1bc33fd84c82e8",
@@ -3053,7 +3231,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普重启冷战反共法，向佐兰·曼达尼及AOC阵营传递信号",
       "summary_zh": "美国总统在备忘录中援引《共产党控制法》，该法曾禁止美国共产党并刑事化加入从事“共产党行动”的组织。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bbeccc101a909f5f",
+        "title": "特朗普依据冷战时期《共产党控制法》推动调查",
+        "evidence": "美国总统在备忘录中援引《共产党控制法》"
+      }
     },
     {
       "id": "c95c38f2ba30ffd1",
@@ -3297,7 +3480,12 @@
       "section": "本期新闻",
       "title_zh": "刚果（金）与叛军组织同意为期一个月的“人道主义”停火",
       "summary_zh": "协议覆盖该国东部地区，当地冲突使遏制埃博拉疫情更加困难；政府与叛军联盟“国家重建阵线”的“人道主义暂停”于周四晚间生效。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-f5c413b432784171",
+        "title": "刚果（金）政府与叛军联盟同意一个月人道主义停火",
+        "evidence": "刚果（金）与叛军组织同意为期一个月的“人道主义”停火"
+      }
     },
     {
       "id": "13833e1c56fd5941",
@@ -3477,7 +3665,12 @@
       "section": "本期新闻",
       "title_zh": "瑞士滑雪胜地致命火灾一年后：伤者仍在重建生活",
       "summary_zh": "克朗-蒙塔纳纪念41名遇难者，留下改变人生的伤者仍在重建生活。“我们每迈出一步都是胜利”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d6a47f858fa8cc40",
+        "title": "瑞士克拉恩-蒙塔纳酒吧火灾一周年纪念",
+        "evidence": "克朗-蒙塔纳纪念41名遇难者，留下改变人生的伤者仍在重建生活。"
+      }
     },
     {
       "id": "38acabfea6aa9af1",
@@ -3548,7 +3741,12 @@
       "section": "本期新闻",
       "title_zh": "Meta人工智能负责人就人工智能与人类劳动者言论向同事道歉",
       "summary_zh": "今夏一次私人聚会上，Alexandr Wang以不留情面的措辞和侮辱性用语预测人工智能将取代人类劳动。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-53845c7cd920516d",
+        "title": "Meta人工智能负责人道歉及美国人工智能法律游说",
+        "evidence": "Meta人工智能负责人就人工智能与人类劳动者言论向同事道歉"
+      }
     },
     {
       "id": "32dc343ae6e8a7a4",
@@ -3622,7 +3820,12 @@
       "section": "本期新闻",
       "title_zh": "幸存者与遇难者家属纪念克拉恩-蒙塔纳酒吧火灾周年",
       "summary_zh": "哀悼者周五在瑞士滑雪胜地克拉恩-蒙塔纳纪念酒吧致命火灾一周年，火灾致41人死亡；瑞士总统称受害者及其家人“有权知道真相”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d6a47f858fa8cc40",
+        "title": "瑞士克拉恩-蒙塔纳酒吧火灾一周年纪念",
+        "evidence": "哀悼者周五在瑞士滑雪胜地克拉恩-蒙塔纳纪念酒吧致命火灾一周年，火灾致41人死亡"
+      }
     },
     {
       "id": "da9e01c6ea45281f",
@@ -3659,7 +3862,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普以汽车关税升级对加贸易战",
       "summary_zh": "美加在新年之际贸易战再次升级，特朗普下令对加拿大汽车加征新一轮关税，总理卡尼进行回击。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c7c80e7673b3a7e",
+        "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+        "evidence": "特朗普下令对加拿大汽车加征新一轮关税，总理卡尼进行回击"
+      }
     },
     {
       "id": "2dccdd6b66803e40",
@@ -3699,7 +3907,12 @@
       "section": "本期新闻",
       "title_zh": "以色列空袭致加沙至少14名巴勒斯坦人死亡",
       "summary_zh": "卫生官员称，以色列周五在加沙各地的空袭造成十多人死亡，其中包括同一家庭的七名成员。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1df3a77311cc3a7",
+        "title": "以色列空袭加沙致巴勒斯坦人死亡",
+        "evidence": "以色列空袭致加沙至少14名巴勒斯坦人死亡"
+      }
     },
     {
       "id": "2603d688092f125e",
@@ -3773,7 +3986,18 @@
       "section": "本期新闻",
       "title_zh": "美国人工智能法律游说战内幕",
       "summary_zh": "15名议员称，州议员提出更多人工智能法案、特朗普政府保持不干预之际，游说活动加剧。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-53845c7cd920516d",
+        "title": "Meta人工智能负责人道歉及美国人工智能法律游说",
+        "evidence": "美国人工智能法律游说战内幕"
+      },
+      "editorial_pick": {
+        "order": 2,
+        "reason": "州级AI立法与联邦不干预并列，游说战或影响AI监管规则走向",
+        "evidence": "州议员提出更多人工智能法案、特朗普政府保持不干预之际",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "cf59c6b2997b53d1",
@@ -4025,7 +4249,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普将加拿大汽车关税提高至35%",
       "summary_zh": "特朗普周四提高加拿大进口汽车关税，这是白宫对邻国及美国主要出口市场发动的贸易战的最新一轮。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c7c80e7673b3a7e",
+        "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+        "evidence": "特朗普周四提高加拿大进口汽车关税"
+      }
     },
     {
       "id": "bcf8ba008cf1d7ca",
@@ -4059,7 +4288,10 @@
         ],
         "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "从美甲到弹药：乌克兰无人机制造商发现隐藏武器",
+      "summary_zh": "乌克兰蓬勃发展的国防工业正寻求招募更多女性，美甲师凭借其精细动作技能被视为优质人才库。",
+      "ai_level": "basic_translation"
     },
     {
       "id": "0ed02be9b9786a0c",
@@ -4163,7 +4395,12 @@
       "section": "本期新闻",
       "title_zh": "克兰-蒙塔纳火灾遇难者纪念活动影像",
       "summary_zh": "火灾造成41人死亡、115人受伤一年后，邻近的格罗讷市举行纪念仪式。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d6a47f858fa8cc40",
+        "title": "瑞士克拉恩-蒙塔纳酒吧火灾一周年纪念",
+        "evidence": "火灾造成41人死亡、115人受伤一年后，邻近的格罗讷市举行纪念仪式。"
+      }
     },
     {
       "id": "6b5db229c7135712",
@@ -4204,7 +4441,12 @@
       "section": "本期新闻",
       "title_zh": "美国空袭后古巴表示对话可能，哈瓦那见军事存在增强",
       "summary_zh": "美国特朗普下令对古巴实施打击数日后，古巴副外长称存在进行结构化、严肃且负责任对话的可能性。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-429038ccec33b017",
+        "title": "美国对古巴军事设施实施打击后的相关事态",
+        "evidence": "美国空袭后古巴表示对话可能"
+      }
     },
     {
       "id": "fc76362581229a88",
@@ -4447,7 +4689,12 @@
       "section": "本期新闻",
       "title_zh": "学习手记·聆听新年贺词｜“新新三样”擦亮中国名片",
       "summary_zh": "“‘新新三样’擦亮中国名片”，在2027年新年贺词里，习近平总书记点赞以人工智能、机器人、创新药为代表的中国创新产业。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-cbb9edd6816518ab",
+        "title": "习近平发表二〇二七年新年贺词引发关注",
+        "evidence": "在2027年新年贺词里，习近平总书记点赞以人工智能、机器人、创新药为代表的中国创新产业。"
+      }
     },
     {
       "id": "f7b143a7f3c6ff04",
@@ -4553,7 +4800,12 @@
       "section": "本期新闻",
       "title_zh": "克朗-蒙塔纳火灾周年纪念：瑞士总统称遇难者家属“有权获得正义”",
       "summary_zh": "幸存者、亲属和应急人员出席仪式纪念造成41人死亡的火灾一周年；瑞士总统称家属有权获得正义。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d6a47f858fa8cc40",
+        "title": "瑞士克拉恩-蒙塔纳酒吧火灾一周年纪念",
+        "evidence": "幸存者、亲属和应急人员出席仪式纪念造成41人死亡的火灾一周年"
+      }
     },
     {
       "id": "468bac7f80ff8081",
@@ -4623,7 +4875,12 @@
       "section": "本期新闻",
       "title_zh": "以色列袭击加沙致至少18人死亡，包括两名儿童，2027年开局惨烈",
       "summary_zh": "加沙卫生官员称，以色列军队周五在加沙地带杀害至少18人，其中包括同一家庭的七名成员，这是以色列总理加迪·艾森科特政府上月宣誓就职以来伤亡最重的一天。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1df3a77311cc3a7",
+        "title": "以色列空袭加沙致巴勒斯坦人死亡",
+        "evidence": "以色列袭击加沙致至少18人死亡，包括两名儿童"
+      }
     },
     {
       "id": "f76d4ab9558f21fb",
@@ -4861,7 +5118,12 @@
       "section": "本期新闻",
       "title_zh": "乌克兰称俄罗斯违反新年停火致六人死亡",
       "summary_zh": "乌军报告前线多地遭袭，Zelenskyy赞扬乌方坚韧，并提及“一些人”的“背叛”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1fd1adcef27224e",
+        "title": "乌克兰新年停火及双方互指违反停火",
+        "evidence": "乌克兰称俄罗斯违反新年停火致六人死亡"
+      }
     },
     {
       "id": "fdb3b09385266f21",
@@ -5321,7 +5583,12 @@
       "section": "本期新闻",
       "title_zh": "1月1日中国跨区域人员流动量预计超2亿人次",
       "summary_zh": "中新社北京1月1日电 (记者 刘文文)记者从中国交通运输部获悉，2027年1月1日(元旦假期首日)，全社会跨区域人员流动量预计达20553万人次，环比增长1.9%，比2026年同期下降0.9%。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-d3e3316913b83553",
+        "title": "2027年中国元旦假期出行与旅游",
+        "evidence": "2027年1月1日(元旦假期首日)，全社会跨区域人员流动量预计达20553万人次"
+      }
     },
     {
       "id": "eaf4d4c0cca685f3",
@@ -5456,7 +5723,12 @@
       "section": "本期新闻",
       "title_zh": "以色列持续空袭加沙致一家遇难",
       "summary_zh": "卫生官员称以军空袭加沙致至少14人死亡，含同一家庭7人及一名4岁儿童；伊斯坦布尔举行数万人参加的支持加沙抗议。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1df3a77311cc3a7",
+        "title": "以色列空袭加沙致巴勒斯坦人死亡",
+        "evidence": "以色列持续空袭加沙致一家遇难"
+      }
     },
     {
       "id": "9d6072e97f9e2a96",
@@ -5557,7 +5829,12 @@
       "section": "本期新闻",
       "title_zh": "习近平主席新年贺词里的科技热词，是成绩单更是动员令",
       "summary_zh": "时序流转，岁华新至。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-cbb9edd6816518ab",
+        "title": "习近平发表二〇二七年新年贺词引发关注",
+        "evidence": "习近平主席新年贺词里的科技热词，是成绩单更是动员令"
+      }
     },
     {
       "id": "c6cd5ce71e89bba0",
@@ -5698,7 +5975,12 @@
       "section": "本期新闻",
       "title_zh": "以色列多次袭击致至少20名加沙人死亡，含一家七口",
       "summary_zh": "巴勒斯坦消息人士称，这是自加迪·艾森科特12月10日被任命为总理以来最高单日死亡人数。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1df3a77311cc3a7",
+        "title": "以色列空袭加沙致巴勒斯坦人死亡",
+        "evidence": "以色列多次袭击致至少20名加沙人死亡，含一家七口"
+      }
     },
     {
       "id": "d35a39ad3b845719",
@@ -5732,7 +6014,12 @@
       "section": "本期新闻",
       "title_zh": "英国一项法律生效：终身禁止向2009年及以后出生者售烟",
       "summary_zh": "这些年轻人即使年满18岁，也永远无法合法购烟；当局希望使其成为第一代无烟者。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-1ba8100b0ba59829",
+        "title": "英国终身禁售烟草法律生效",
+        "evidence": "英国一项法律生效：终身禁止向2009年及以后出生者售烟"
+      }
     },
     {
       "id": "f0f2a8ed6026784e",
@@ -5802,7 +6089,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普考虑对伊朗发动新袭击，世界可期待新年走向",
       "summary_zh": "外界日益不确定外交谈判能否防止伊朗与美国再次升级；NPR国际记者谈今年值得关注的事项。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6703afd5865ac92e",
+        "title": "美国讨论对伊朗是否发动打击及伊朗地区外交",
+        "evidence": "特朗普考虑对伊朗发动新袭击"
+      }
     },
     {
       "id": "19130c6243788bbf",
@@ -5866,7 +6158,12 @@
       "section": "本期新闻",
       "title_zh": "共祝新年好、祖国好 2027年元旦升国旗仪式纪实",
       "summary_zh": "新年第一天",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-ca4c4dff72529316",
+        "title": "2027年元旦天安门广场升旗仪式",
+        "evidence": "2027年元旦升国旗仪式纪实"
+      }
     },
     {
       "id": "cf7fbb23e939bfc1",
@@ -5900,7 +6197,10 @@
         ],
         "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "习近平警告腐败可能导致党垮台",
+      "summary_zh": "习近平警告若不整治腐败，可能拖累经济、引发社会混乱甚至危及中共执政；讲话在新年首次公开，此前全国人大常委会免去陈吉宁等被查官员职务。",
+      "ai_level": "basic_translation"
     },
     {
       "id": "18fb6a5273597350",
@@ -5937,7 +6237,12 @@
       "section": "本期新闻",
       "title_zh": "伊朗否认向古巴运送武器，回应美方指控",
       "summary_zh": "伊朗外交部发言人埃斯麦尔·巴加伊称，美方所称古巴从伊朗获得无人机及“进攻性武器”是谎言。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-fa9ddd29cb20c827",
+        "title": "伊朗否认向古巴运送武器或提供军事援助",
+        "evidence": "伊朗否认向古巴运送武器，回应美方指控"
+      }
     },
     {
       "id": "7b88502bda6b9a59",
@@ -6065,7 +6370,12 @@
       "section": "本期新闻",
       "title_zh": "拾光纪·新年贺词中，习主席一次次深情寄语台湾同胞",
       "summary_zh": "“常念乡音无改，最是故乡月明。”“谁也无法割断我们的血脉亲情，谁也不能阻挡祖国统一的历史大势！”历年新年贺词中，习近平主席一次次深情寄语台湾同胞。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-cbb9edd6816518ab",
+        "title": "习近平发表二〇二七年新年贺词引发关注",
+        "evidence": "历年新年贺词中，习近平主席一次次深情寄语台湾同胞。"
+      }
     },
     {
       "id": "3a6165930d967388",
@@ -6347,7 +6657,12 @@
       "section": "本期新闻",
       "title_zh": "乌克兰停火期间六名平民丧生",
       "summary_zh": "俄乌在计划的三次节日停火中的第二次停火期间迎来新年，但双方互相指责违反停火，令更持久降级前景存疑。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1fd1adcef27224e",
+        "title": "乌克兰新年停火及双方互指违反停火",
+        "evidence": "乌克兰停火期间六名平民丧生"
+      }
     },
     {
       "id": "c9b205230a83dbfb",
@@ -6385,7 +6700,12 @@
       "section": "本期新闻",
       "title_zh": "以色列对加沙的袭击致14人死亡",
       "summary_zh": "以军袭击加沙致至少14名巴勒斯坦人死亡，包括儿童和一名当地市长之子，死亡人数或上升。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1df3a77311cc3a7",
+        "title": "以色列空袭加沙致巴勒斯坦人死亡",
+        "evidence": "以色列对加沙的袭击致14人死亡"
+      }
     },
     {
       "id": "85354af68d8b8d1e",
@@ -6451,7 +6771,12 @@
       "section": "本期新闻",
       "title_zh": "平台：大批外国游客将中国选为新年旅行首站",
       "summary_zh": "中新社北京1月1日电 (记者 刘亮)中国在线旅游平台去哪儿1月1日公布的数据显示，当天，中国各大景区迎来客流高峰；多座举办热门演唱会的城市迎来酒店预订热潮；随着入境政策更加便利，大批外国游客将中国选为新年旅行第一站。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-d3e3316913b83553",
+        "title": "2027年中国元旦假期出行与旅游",
+        "evidence": "1月1日公布的数据显示，当天，中国各大景区迎来客流高峰"
+      }
     },
     {
       "id": "d038b2a0bf10e839",
@@ -6758,7 +7083,12 @@
       "section": "本期新闻",
       "title_zh": "刚果（金）与卡比拉叛军在东部首场战斗后开始为期一个月的停火",
       "summary_zh": "刚果政府与前总统卡比拉领导的叛军之间为期一个月的人道停火已在东部前线生效，南基伍省战斗据报自11月底以来已迫使15万多人逃离家园。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-96069465fc4b0a14",
+        "title": "刚果民主共和国与武装联盟在东部实施人道停火",
+        "evidence": "刚果政府与前总统卡比拉领导的叛军之间为期一个月的人道停火已在东部前线生效"
+      }
     },
     {
       "id": "698dd4185350fe8a",
@@ -6858,7 +7188,12 @@
       "section": "本期新闻",
       "title_zh": "瑞士纪念克拉恩-蒙塔纳酒吧火灾遇难者一周年",
       "summary_zh": "瑞士克拉恩-蒙塔纳酒吧2026年新年灾难造成41人死亡，许多伤者仍需多年治疗。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d6a47f858fa8cc40",
+        "title": "瑞士克拉恩-蒙塔纳酒吧火灾一周年纪念",
+        "evidence": "瑞士克拉恩-蒙塔纳酒吧2026年新年灾难造成41人死亡，许多伤者仍需多年治疗。"
+      }
     },
     {
       "id": "881ed2e1e5e539ef",
@@ -6931,7 +7266,12 @@
       "section": "本期新闻",
       "title_zh": "美国空袭后中国将续助古巴能源并予其他援助",
       "summary_zh": "中国驻古巴大使华昕在美国空袭后表示，中方将继续帮古巴解决电力短缺并予其他援助；使馆声明称，中国协助的85兆瓦光伏电站储能设备已并网。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-429038ccec33b017",
+        "title": "美国对古巴军事设施实施打击后的相关事态",
+        "evidence": "美国空袭后中国将续助古巴能源并予其他援助"
+      }
     },
     {
       "id": "975de38c257793c4",
@@ -6963,7 +7303,12 @@
       "section": "本期新闻",
       "title_zh": "台胞关注习近平新年贺词：大陆向新向优 融入更添信心",
       "summary_zh": "中新社北京1月1日电 (记者 徐雪莹 朱贺)新年前夕，国家主席习近平发表二〇二七年新年贺词。多位台胞接受中新社采访时表示，贺词展现大陆向新向优的发展前景，为广大台胞融入大陆增添暖意、信心。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-cbb9edd6816518ab",
+        "title": "习近平发表二〇二七年新年贺词引发关注",
+        "evidence": "新年前夕，国家主席习近平发表二〇二七年新年贺词。多位台胞接受中新社采访时表示"
+      }
     },
     {
       "id": "f33ca208ee34115c",
@@ -6997,7 +7342,12 @@
       "section": "本期新闻",
       "title_zh": "海外人士关注习近平新年贺词：展现中国经济持续增长 向世界传递信心",
       "summary_zh": "中新社北京1月1日电 题：海外人士关注习近平新年贺词：展现中国经济持续增长 向世界传递信心",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-cbb9edd6816518ab",
+        "title": "习近平发表二〇二七年新年贺词引发关注",
+        "evidence": "海外人士关注习近平新年贺词：展现中国经济持续增长 向世界传递信心"
+      }
     },
     {
       "id": "d0fdda57575cf24f",
@@ -7142,7 +7492,12 @@
       "section": "本期新闻",
       "title_zh": "西澳一女子死亡一女子入院后警方展开大规模搜捕",
       "summary_zh": "西澳警方在珀斯东南Wagin与Dumbleyung一带搜捕37岁的Tristan Lemuel Archer，涉及一起致一死一重伤的疑似袭击事件。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-ca5b75b54c436dda",
+        "title": "西澳疑似袭击致一死一住院案及警方搜捕",
+        "evidence": "涉及一起致一死一重伤的疑似袭击事件"
+      }
     },
     {
       "id": "8b32bdeecf412238",
@@ -7242,7 +7597,12 @@
       "section": "本期新闻",
       "title_zh": "港澳各界热议习近平主席新年贺词：把握国家发展机遇，推动长期繁荣稳定",
       "summary_zh": "中新社香港/澳门1月1日电 (记者 刘玥晴 郑嘉伟)新年前夕，国家主席习近平发表二〇二七年新年贺词，在港澳社会各界引发热烈反响。多位港澳人士1月1日表示，贺词充分体现中央对港澳的关怀与支持，各界将坚定信心，把握国家发展机遇，推动港澳长期繁荣稳定、实现高质量发展。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-cbb9edd6816518ab",
+        "title": "习近平发表二〇二七年新年贺词引发关注",
+        "evidence": "新年前夕，国家主席习近平发表二〇二七年新年贺词，在港澳社会各界引发热烈反响。"
+      }
     },
     {
       "id": "a780c21963a95140",
@@ -7274,7 +7634,12 @@
       "section": "本期新闻",
       "title_zh": "新年贺词提到一个“人”，“汉字之美”不止典雅",
       "summary_zh": "编者按：",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-cbb9edd6816518ab",
+        "title": "习近平发表二〇二七年新年贺词引发关注",
+        "evidence": "新年贺词提到一个“人”，“汉字之美”不止典雅"
+      }
     },
     {
       "id": "5618709edc3e0d53",
@@ -7385,7 +7750,12 @@
       "section": "本期新闻",
       "title_zh": "伊朗否认向古巴提供军事援助，反驳美国说法",
       "summary_zh": "白宫在说明袭击理由的声明中称，古巴已成为美国“外国对手”的基地，且靠近美国海岸；伊朗否认提供军事援助。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-fa9ddd29cb20c827",
+        "title": "伊朗否认向古巴运送武器或提供军事援助",
+        "evidence": "伊朗否认向古巴提供军事援助，反驳美国说法"
+      }
     },
     {
       "id": "d99f57679f673f96",
@@ -7460,7 +7830,12 @@
       "section": "本期新闻",
       "title_zh": "尽管美国发动打击 许多古巴人怀疑领导人会向特朗普屈服",
       "summary_zh": "无论爱还是恐惧，古巴人不认为其共产党政府即将崩溃；一人说“古巴不会轻易向什么低头”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-429038ccec33b017",
+        "title": "美国对古巴军事设施实施打击后的相关事态",
+        "evidence": "尽管美国发动打击 许多古巴人怀疑领导人会向特朗普屈服"
+      }
     },
     {
       "id": "30748417892d9257",
@@ -7642,7 +8017,12 @@
       "section": "本期新闻",
       "title_zh": "克什米尔致命雪崩后大雪阻碍救援",
       "summary_zh": "喜马拉雅雪崩已致至少30人死亡，数十人失踪；古尔兹山谷一村庄多栋房屋被埋，村庄此前已被大雪困住数日。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-00f926ecbf143cd1",
+        "title": "印度克什米尔古雷兹山谷雪崩及救援",
+        "evidence": "克什米尔致命雪崩后大雪阻碍救援"
+      }
     },
     {
       "id": "744da5ace28f614a",
@@ -7677,7 +8057,12 @@
       "section": "本期新闻",
       "title_zh": "“安德烈还是安德烈”：跨年钟声环节无人接听电话的尴尬时刻",
       "summary_zh": "Atresmedia的“盛大跨年”电话竞猜送出10万欧元，令主持人Cristina Pedroche和Alberto Chicote及观众感到焦急。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-22b13462a3c1e8c7",
+        "title": "2026年跨年倒计时电视节目电话竞猜环节事故",
+        "evidence": "“安德烈还是安德烈”：跨年钟声环节无人接听电话的尴尬时刻"
+      }
     },
     {
       "id": "b094b87e13687e1d",
@@ -7714,7 +8099,12 @@
       "section": "本期新闻",
       "title_zh": "瑞士Crans Montana滑雪场酒吧火灾一周年纪念",
       "summary_zh": "瑞士一滑雪场酒吧火灾致41人死亡一年后，遇难者家属今日举行纪念仪式；死者多为庆祝新年的青少年和年轻人。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d6a47f858fa8cc40",
+        "title": "瑞士克拉恩-蒙塔纳酒吧火灾一周年纪念",
+        "evidence": "瑞士一滑雪场酒吧火灾致41人死亡一年后，遇难者家属今日举行纪念仪式"
+      }
     },
     {
       "id": "41ac5c55fc32b195",
@@ -7827,7 +8217,12 @@
       "section": "本期新闻",
       "title_zh": "印度克什米尔雪崩掩埋喜马拉雅村庄",
       "summary_zh": "印度管辖克什米尔偏远村庄遭雪崩掩埋，官方称至少65人死亡、数十人失踪，救援正在搜寻幸存者。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-00f926ecbf143cd1",
+        "title": "印度克什米尔古雷兹山谷雪崩及救援",
+        "evidence": "印度克什米尔雪崩掩埋喜马拉雅村庄"
+      }
     },
     {
       "id": "1aa6d5bd0fef544a",
@@ -7897,7 +8292,12 @@
       "section": "本期新闻",
       "title_zh": "Kyiv称12月30日停火以来已有15人受伤",
       "summary_zh": "俄乌双方在脆弱停火中迎来新年，并进入计划中三次节日停火的第二次，但均指责对方违反停火条款。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-932b7ddf71cc9fe7",
+        "title": "俄乌新年停火期间互相指责违约",
+        "evidence": "Kyiv称12月30日停火以来已有15人受伤"
+      }
     },
     {
       "id": "b3b26a58a7c0e1dc",
@@ -8037,7 +8437,12 @@
       "section": "本期新闻",
       "title_zh": "美国提高对加拿大汽车及零部件的关税",
       "summary_zh": "加拿大总理Mark Carney抨击美国总统Donald Trump的举措，称加征关税违反贸易协议。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c7c80e7673b3a7e",
+        "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+        "evidence": "美国提高对加拿大汽车及零部件的关税"
+      }
     },
     {
       "id": "bc56521fda52eae7",
@@ -8175,7 +8580,12 @@
       "section": "本期新闻",
       "title_zh": "马克龙在最后一次新年讲话中称“历史将评判”其十年执政",
       "summary_zh": "法国总统马克龙在最后一次元旦全国讲话中称历史将评判其十年执政，并表示服务法国是毕生最大荣誉。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e6013b80237725be",
+        "title": "马克龙最后一次新年讲话",
+        "evidence": "马克龙在最后一次新年讲话中称“历史将评判”其十年执政"
+      }
     },
     {
       "id": "9843de14862b8401",
@@ -8386,7 +8796,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普重启反共冷战法律",
       "summary_zh": "特朗普重启一项很少使用的反共法律，引发对限制美国政治异见的担忧；批评者称这是攻击言论自由，他称这是国家安全问题。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bbeccc101a909f5f",
+        "title": "特朗普依据冷战时期《共产党控制法》推动调查",
+        "evidence": "特朗普重启一项很少使用的反共法律"
+      }
     },
     {
       "id": "db632aba912735a5",
@@ -8561,7 +8976,12 @@
       "section": "本期新闻",
       "title_zh": "中国内地2026年电影总票房超341亿元 《给阿嬷的情书》成超级黑马",
       "summary_zh": "中新社北京1月1日电 (记者 高凯)2027年1月1日，中国国家电影局公布，2026年中国内地电影总票房为341.1亿元(人民币，下同)，城市院线观影人次为8.69亿。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-c7812bc3886b1546",
+        "title": "中国内地2026年电影总票房公布",
+        "evidence": "中国内地电影总票房为341.1亿元"
+      }
     },
     {
       "id": "626815817f84a592",
@@ -8581,7 +9001,8 @@
       "original_category": "国际政治",
       "content_type": "新闻",
       "tags": [
-        "国际事务"
+        "国际事务",
+        "外交与冲突"
       ],
       "geography": {
         "kind": "pair",
@@ -8593,7 +9014,10 @@
         ],
         "basis": "标题或摘要明确提及；不代表国家立场"
       },
-      "section": "本期新闻"
+      "section": "本期新闻",
+      "title_zh": "德国外交政策押注乌克兰与新同盟",
+      "summary_zh": "尽管有少许希望迹象，德国政府仍面临重大外交挑战；同时德国民众对战争与危机的厌倦加剧。",
+      "ai_level": "basic_translation"
     },
     {
       "id": "7de81585574ac603",
@@ -8662,7 +9086,12 @@
       "section": "本期新闻",
       "title_zh": "印度新闻：克什米尔雪下失踪人员搜救工作展开",
       "summary_zh": "古雷兹山谷Gund Gul Sheikh村遭大规模雪崩袭击，恐有65人死亡，大雪和能见度低妨碍救援。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-00f926ecbf143cd1",
+        "title": "印度克什米尔古雷兹山谷雪崩及救援",
+        "evidence": "古雷兹山谷Gund Gul Sheikh村遭大规模雪崩袭击"
+      }
     },
     {
       "id": "f4dbb3b399a18bfa",
@@ -9285,7 +9714,12 @@
       "section": "本期新闻",
       "title_zh": "年度前瞻：世界在2027年可以预期什么",
       "summary_zh": "2026年以美国在委内瑞拉的军事行动开始，又以美国在拉美的一次针对古巴的军事行动结束；新年伊始，世界接下来会怎样？",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-12d6f2350a81bd55",
+        "title": "2027年世界局势年度前瞻",
+        "evidence": "年度前瞻：世界在2027年可以预期什么"
+      }
     },
     {
       "id": "485af53fde999bc4",
@@ -35365,7 +35799,12 @@
       "section": "本期新闻",
       "title_zh": "“不要忘记”：幸存者与遇难者家属纪念瑞士酒吧火灾一周年",
       "summary_zh": "火灾造成41人死亡、115人受伤，遇难者和伤者包括瑞士公民及数名外国人。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-d6a47f858fa8cc40",
+        "title": "瑞士克拉恩-蒙塔纳酒吧火灾一周年纪念",
+        "evidence": "幸存者与遇难者家属纪念瑞士酒吧火灾一周年"
+      }
     },
     {
       "id": "886a7b8cd71e1aa4",
@@ -35506,7 +35945,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普提高对加拿大汽车关税，贸易战升级",
       "summary_zh": "专家称，这些关税可能扰乱北美汽车业，该行业规模仅次于中国，位居世界第二。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c7c80e7673b3a7e",
+        "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+        "evidence": "特朗普提高对加拿大汽车关税，贸易战升级"
+      }
     },
     {
       "id": "cf2ff4451ed50364",
@@ -35572,7 +36016,12 @@
       "section": "本期新闻",
       "title_zh": "习近平向瑞士新任联邦主席卡西斯致贺电",
       "summary_zh": "新华社北京1月1日电 1月1日，国家主席习近平向瑞士新任联邦主席卡西斯致贺电，祝贺他就任瑞士联邦主席。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-f1d3df2349ae9559",
+        "title": "习近平致贺电祝贺瑞士新任联邦主席卡西斯就任",
+        "evidence": "1月1日，国家主席习近平向瑞士新任联邦主席卡西斯致贺电，祝贺他就任瑞士联邦主席。"
+      }
     },
     {
       "id": "3526c722e497a93f",
@@ -35678,7 +36127,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普敦促依据冷战时期禁止共产党的法律进行联邦调查",
       "summary_zh": "材料提及1954年美国总统艾森豪威尔签署《共产党控制法》，该法禁止共产党。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bbeccc101a909f5f",
+        "title": "特朗普依据冷战时期《共产党控制法》推动调查",
+        "evidence": "特朗普敦促依据冷战时期禁止共产党的法律进行联邦调查"
+      }
     },
     {
       "id": "3f9b8c75a58741ef",
@@ -35747,7 +36201,12 @@
       "section": "本期新闻",
       "title_zh": "习近平主席新年贺词里的数字",
       "summary_zh": "告别2026，迎接2027。12月31日，国家主席习近平发表二〇二七年新年贺词。贺词里提到一个重要数字：国内生产总值预计约148万亿元。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-cbb9edd6816518ab",
+        "title": "习近平发表二〇二七年新年贺词引发关注",
+        "evidence": "12月31日，国家主席习近平发表二〇二七年新年贺词。"
+      }
     },
     {
       "id": "e474a4c25ce5b833",
@@ -35781,7 +36240,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
       "summary_zh": "中新社华盛顿12月31日电 美国总统特朗普2026年12月31日宣布，美国环境保护署署长李·泽尔丁(Lee Zeldin)即日起将兼任美国常驻联合国代理代表，以填补迈克尔·华尔兹留下的空缺。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-2134d283ca8e821c",
+        "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
+        "evidence": "美国总统特朗普2026年12月31日宣布，美国环境保护署署长李·泽尔丁(Lee Zeldin)即日起将兼任美国常驻联合国代理代表"
+      }
     },
     {
       "id": "d82fa92e717ed5d8",
@@ -35923,7 +36387,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普敦促依冷战时期反共法展开美国调查",
       "summary_zh": "特朗普发布备忘录，敦促司法部、国务院、情报部门及中情局依冷战时期一部少用的反共法律进行调查和执法，引发言论自由担忧。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bbeccc101a909f5f",
+        "title": "特朗普依据冷战时期《共产党控制法》推动调查",
+        "evidence": "特朗普发布备忘录，敦促司法部、国务院、情报部门及中情局依冷战时期一部少用的反共法律进行调查和执法"
+      }
     },
     {
       "id": "b1a6432686455f3e",
@@ -35957,7 +36426,12 @@
       "section": "本期新闻",
       "title_zh": "习近平向瑞士新任联邦主席卡西斯致贺电",
       "summary_zh": "新华社快讯：习近平向瑞士新任联邦主席卡西斯致贺电。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-f1d3df2349ae9559",
+        "title": "习近平致贺电祝贺瑞士新任联邦主席卡西斯就任",
+        "evidence": "习近平向瑞士新任联邦主席卡西斯致贺电。"
+      }
     },
     {
       "id": "b19d56cbc55823b4",
@@ -35992,7 +36466,12 @@
       "section": "本期新闻",
       "title_zh": "美国打击后金正恩敦促古巴“维护主权”",
       "summary_zh": "朝鲜领导人在美国袭击后支持哈瓦那，并称赞平壤导弹防御能力进展。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-429038ccec33b017",
+        "title": "美国对古巴军事设施实施打击后的相关事态",
+        "evidence": "美国打击后金正恩敦促古巴“维护主权”"
+      }
     },
     {
       "id": "171bf564a935b9ff",
@@ -36058,7 +36537,12 @@
       "section": "本期新闻",
       "title_zh": "加州玫瑰花车游行因持续风暴史上首次推迟",
       "summary_zh": "周四上午全州超过3.5万户用户断电，数十个航班延误。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-7dd04a12ae7f9cc0",
+        "title": "洛杉矶及加州风暴影响新年庆典活动",
+        "evidence": "加州玫瑰花车游行因持续风暴史上首次推迟"
+      }
     },
     {
       "id": "23076a73a79d2d53",
@@ -36158,7 +36642,12 @@
       "section": "本期新闻",
       "title_zh": "祝福祖国！天安门广场举行新年首场升旗仪式",
       "summary_zh": "新岁启新程！伴随着新年第一缕阳光，鲜艳的五星红旗冉冉升起。2027年第一天，各地群众来到天安门广场，观看升国旗仪式，祝福祖国繁荣昌盛！",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-ca4c4dff72529316",
+        "title": "2027年元旦天安门广场升旗仪式",
+        "evidence": "天安门广场举行新年首场升旗仪式"
+      }
     },
     {
       "id": "42468070c4c1fdd8",
@@ -36459,7 +36948,12 @@
       "section": "本期新闻",
       "title_zh": "新华社权威快报丨我国2026年电影总票房为341.1亿元",
       "summary_zh": "新华社权威快报丨我国2026年电影总票房为341.1亿元-",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-c7812bc3886b1546",
+        "title": "中国内地2026年电影总票房公布",
+        "evidence": "我国2026年电影总票房为341.1亿元"
+      }
     },
     {
       "id": "4a67ef3df34c1610",
@@ -36525,7 +37019,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普援引冷战时期反共法案针对古巴关系",
       "summary_zh": "总统备忘录称，美国司法部长将决定如何适用1954年《共产党控制法》。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bbeccc101a909f5f",
+        "title": "特朗普依据冷战时期《共产党控制法》推动调查",
+        "evidence": "总统备忘录称，美国司法部长将决定如何适用1954年《共产党控制法》"
+      }
     },
     {
       "id": "22ce37d1a5f6df68",
@@ -36557,7 +37056,12 @@
       "section": "本期新闻",
       "title_zh": "澳門擴大室外禁煙範圍涵蓋大三巴等 議員指長遠可減社會醫療負擔",
       "summary_zh": "澳門由今日起擴大室外禁煙範圍，涵蓋人流密集的關閘廣場和大三巴都設立禁煙區。市民普遍支持，煙民亦表示會學習適應和守法。 澳門立法會議員黃駿傑說，新規定可以進一步保障公眾，尤其可以從源頭遏止新型煙草在社區和青少年間擴散，長遠亦可減輕社會醫療負擔。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-8be78475da5c51b1",
+        "title": "澳门修订控烟法生效并扩大室外禁烟范围",
+        "evidence": "澳門由今日起擴大室外禁煙範圍，涵蓋人流密集的關閘廣場和大三巴都設立禁煙區。"
+      }
     },
     {
       "id": "48ee8dfa848bfb48",
@@ -36589,7 +37093,12 @@
       "section": "本期新闻",
       "title_zh": "我国2026年电影总票房超341亿元",
       "summary_zh": "国家电影局1月1日发布数据，我国2026年电影总票房超341亿元。《飞驰人生3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》位列票房榜前五位。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-c7812bc3886b1546",
+        "title": "中国内地2026年电影总票房公布",
+        "evidence": "我国2026年电影总票房超341亿元"
+      }
     },
     {
       "id": "4636305e78834b1f",
@@ -36916,7 +37425,12 @@
       "section": "本期新闻",
       "title_zh": "华盛顿提高加拿大汽车关税，渥太华谴责措施“不合理”",
       "summary_zh": "另一项总统令规定，在2027年底前启动增加或新建美国产能程序的车企适用10%的较低税率。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c7c80e7673b3a7e",
+        "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+        "evidence": "华盛顿提高加拿大汽车关税，渥太华谴责措施“不合理”"
+      }
     },
     {
       "id": "174385392d9621a8",
@@ -36948,7 +37462,12 @@
       "section": "本期新闻",
       "title_zh": "克什米尔一村庄遭雪崩掩埋，至少60人死亡",
       "summary_zh": "一名部长表示，由于极端天气条件，遗体搜寻工作“困难重重”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-c2bb0985efb417db",
+        "title": "印度控制克什米尔村庄遭雪崩掩埋",
+        "evidence": "克什米尔一村庄遭雪崩掩埋，至少60人死亡"
+      }
     },
     {
       "id": "1ce84c609a18fc19",
@@ -37014,7 +37533,13 @@
       "section": "本期新闻",
       "title_zh": "特朗普宣布对输美铜进口征收15%关税",
       "summary_zh": "白宫称关税自周五生效，并将于2028年1月翻倍至30%。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "editorial_pick": {
+        "order": 0,
+        "reason": "铜进口关税即日生效并将翻倍，或重排全球铜供应链与成本",
+        "evidence": "特朗普宣布对输美铜进口征收15%关税",
+        "basis": "ai_shortlist"
+      }
     },
     {
       "id": "424e2ddcd19abdd8",
@@ -37052,7 +37577,12 @@
       "section": "本期新闻",
       "title_zh": "马克龙称“历史将评判”其十年总统任期，发表最后一次新年致辞",
       "summary_zh": "法国总统马克龙称“历史将评判”其十年任期，并表示为法国服务是“人生最大荣誉”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-e6013b80237725be",
+        "title": "马克龙最后一次新年讲话",
+        "evidence": "马克龙称“历史将评判”其十年总统任期，发表最后一次新年致辞"
+      }
     },
     {
       "id": "ad3759215fd57fc6",
@@ -37086,7 +37616,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表",
       "summary_zh": "中新网1月1日电 综合报道，当地时间2026年12月31日，美国总统特朗普在社交媒体上宣布，任命李·泽尔丁为美国常驻联合国代理代表。",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-2134d283ca8e821c",
+        "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
+        "evidence": "美国总统特朗普在社交媒体上宣布，任命李·泽尔丁为美国常驻联合国代理代表"
+      }
     },
     {
       "id": "842ff9aa4fb603b6",
@@ -37188,7 +37723,12 @@
       "section": "本期新闻",
       "title_zh": "李家超：感謝習近平對港澳關心支持 2027年對香港意義非凡",
       "summary_zh": "行政長官李家超表示，2027年對香港意義非凡，是香港回歸祖國30周年的歷史時刻，亦是本屆特區政府任期的收官之年，更是《香港第一個五年規劃》全面推進、更好對接國家「十五五」規劃的關鍵之年。 李家超在社交專頁說，特區政府會攜手社會各界，籌辦系列慶祝回歸30周年的活動，加強愛國主義教育，持續向國際社會說好國家故事及香港故事。 他表示，感謝國家主席習近平振奮人心的新年賀詞，表達國家對港澳的關心和支持，激勵本港要繼續努力奮進，讓他感到十分鼓舞。 李家超表示，回歸30年來，「一國兩制」在香港的實踐取得舉世公認的成功，展望未來，必定會繼續堅定不移貫徹「一國兩制」方針。 他說，本屆特區政府上任以來，貫徹「以結果為目標」的施政文化，勇於擔當，持續提高治理水平，增強發展動能，排解民生憂難，維護和諧穩定，取得積極成效。 李家超說，2026年是國家「十五五」規劃的開局之年，也是香港制定第一個五年規劃、以系統性的中長期藍圖對接國家戰略的開創之年。而本港去年經濟增長強勁，預測為增長4.8%，創5年同期最高。提升民生福祉方面，當局堅持以民為本，主動破除利益固化藩籬。 編輯：任順熙",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-35a2f43bdfe964df",
+        "title": "李家超谈2027年香港回归30周年筹备",
+        "evidence": "2027年對香港意義非凡，是香港回歸祖國30周年的歷史時刻"
+      }
     },
     {
       "id": "43340e2100210b35",
@@ -37255,7 +37795,12 @@
       "section": "本期新闻",
       "title_zh": "李家超：親自指示特區政府全力籌備回歸30周年慶祝活動",
       "summary_zh": "行政長官李家超表示，2027年對香港意義非凡，是本港回歸祖國30周年的歷史時刻，是《香港第一個五年規劃》全面推進、更好對接國家「十五五」規劃的關鍵之年，會回顧和總結一國兩制下的成就與寶貴經驗，同時推進《香港第一個五年規劃》各項目標落實到位，鞏固香港發展動能，提升民生福祉，推動香港穩步向前。他說，要讓本港經濟更多元，民生更扎實，以時不我待的決心推動創科持續發展。三十而立的香港，必將更見光彩。 李家超接受《大公報》訪問時表示，他親自指示特區政府全力籌備回歸30周年的慶祝活動，目前已籌劃過千項多元化的慶祝活動，數目史無前例，會通過系列活動，增強市民對國家認同與歸屬感。 李家超表示，本屆政府上任4年多以來，全面落實「愛國者治港」原則，堅持和完善行政主導，完善地區治理體系，深化行政立法良性互動，積極提升民生福祉，破除利益固化藩籬，解決累積多年未處理的「老大難」問題。 李家超上月向國家主席習近平述職。李家超表示，衷心感謝習主席對他和特區政府的工作充分肯定，認為要提升香港良政善治，要做好三方面工作，包括施政要以民為本、堅持和完善行政主導、積極服務和融入國家發展大局。他說，邁向回歸祖國30周年，特區政府會以更擔當、更務實態度，加快步伐，做好當前每一項重要工作。 編輯：任順熙",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-35a2f43bdfe964df",
+        "title": "李家超谈2027年香港回归30周年筹备",
+        "evidence": "親自指示特區政府全力籌備回歸30周年慶祝活動"
+      }
     },
     {
       "id": "ed36e9373736ba89",
@@ -37319,7 +37864,12 @@
       "section": "本期新闻",
       "title_zh": "习言道｜习近平新年贺词中，这一词从未缺席",
       "summary_zh": "中新网1月1日电 题：习近平新年贺词中，这一词从未缺席",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-cbb9edd6816518ab",
+        "title": "习近平发表二〇二七年新年贺词引发关注",
+        "evidence": "习近平新年贺词中，这一词从未缺席"
+      }
     },
     {
       "id": "f5c3bd0675389c9e",
@@ -37424,7 +37974,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普寻求动用1950年代反共法律针对古巴政府支持者",
       "summary_zh": "特朗普指示政府识别可依1954年《共产党控制法》起诉的古巴政府支持者；批评者称该法用于此类追诉“表面违宪”。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-bbeccc101a909f5f",
+        "title": "特朗普依据冷战时期《共产党控制法》推动调查",
+        "evidence": "特朗普指示政府识别可依1954年《共产党控制法》起诉的古巴政府支持者"
+      }
     },
     {
       "id": "9fd483965572d118",
@@ -37660,7 +38215,12 @@
       "section": "本期新闻",
       "title_zh": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？",
       "summary_zh": "中新网1月1日电(管娜 甘甜)过去一年，世界多地硝烟四起，动荡不断。美国总统特朗普下令对伊朗、古巴等8个国家实施军事行动；全球超1亿人仍处于离开家园、流离失所的状态；日本政府通过2027财年预算，防卫费案再创新高引民众抗议……",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-12d6f2350a81bd55",
+        "title": "2027年世界局势年度前瞻",
+        "evidence": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？"
+      }
     },
     {
       "id": "b4ec04fd4373a8fd",
@@ -37700,7 +38260,12 @@
       "section": "本期新闻",
       "title_zh": "俄罗斯与乌克兰进入48小时新年停火，互换数百名囚犯",
       "summary_zh": "报道称战争将于二月迎来五周年，尽管偶有妥协，但战斗没有结束的迹象。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-a1fd1adcef27224e",
+        "title": "乌克兰新年停火及双方互指违反停火",
+        "evidence": "俄罗斯与乌克兰进入48小时新年停火，互换数百名囚犯"
+      }
     },
     {
       "id": "46efd032a81070f3",
@@ -37732,7 +38297,12 @@
       "section": "本期新闻",
       "title_zh": "澳門擴大禁煙措施生效 個人攜電子煙出入境罰款大幅增至1萬元",
       "summary_zh": "澳門經修訂的《控煙法》今日起生效，室外禁煙範圍擴展至中小幼學校、託兒所、醫院及衛生中心出入口的十米範圍，部分密集區域如大三巴和關閘廣場亦設有禁煙區，只能在指定吸煙點吸煙， 違例可被罰款1500澳門元。 另外為打擊電子煙和禁止新興煙草產品製造和流通，個人攜帶這些物品出入境，罰款由4000元提升至1萬澳門元。 澳門對新規定反應正面，不少市民贊成，亦有煙民說的確有些不便，惟有慢慢適應和遵守法律。 身兼澳門醫務界聯合總會會長的立法會議員黃駿傑說，擴大禁煙範圍和加重罰則，可以進一步保障公眾，尤其可從源頭遏止新型煙草在青少年間擴散。他說長期曝露在二手煙環境會顯著增加患上慢性呼吸道和心血管疾病風險，做好源頭預防，可以有效減低慢性病發病率，長遠減輕社會醫療負擔。而在人流密集的關閘廣場和大三巴設禁煙區，可以減低俗稱「火車頭」邊行邊吸煙引起的二手煙困擾。 無煙澳門健康生活協會理事長葉偉成認為，今次修例加強吸煙限制，有助遏止青少年對電子煙需求上升的情況，如果澳門成功推動成為無煙城市，可對大灣區其他城市起示範作用。 編輯：黃佩珊",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-8be78475da5c51b1",
+        "title": "澳门修订控烟法生效并扩大室外禁烟范围",
+        "evidence": "澳門經修訂的《控煙法》今日起生效，室外禁煙範圍擴展至中小幼學校、託兒所、醫院及衛生中心出入口的十米範圍"
+      }
     },
     {
       "id": "b261fa395386edbf",
@@ -37801,7 +38371,12 @@
       "section": "本期新闻",
       "title_zh": "受特朗普关税重创的加拿大汽车业准备迎接新关税",
       "summary_zh": "有加拿大人称关税威胁已损害生意，新关税或将使边境两侧汽车业停滞。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c7c80e7673b3a7e",
+        "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+        "evidence": "受特朗普关税重创的加拿大汽车业准备迎接新关税"
+      }
     },
     {
       "id": "3979216f31c438d1",
@@ -37836,7 +38411,12 @@
       "section": "本期新闻",
       "title_zh": "美国将加拿大汽车关税从25%提高至35%",
       "summary_zh": "特朗普称加拿大“多年来一直在占我们便宜”，并加剧了与这个美国邻国的紧张关系。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c7c80e7673b3a7e",
+        "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+        "evidence": "美国将加拿大汽车关税从25%提高至35%"
+      }
     },
     {
       "id": "89d0d71b1d145a2a",
@@ -37871,7 +38451,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普称对伊朗“无迫在眉睫”计划，德黑兰警告“准备开战”",
       "summary_zh": "因担心美伊局势再次升级，地区外交努力正在加强。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6703afd5865ac92e",
+        "title": "美国讨论对伊朗是否发动打击及伊朗地区外交",
+        "evidence": "特朗普称对伊朗“无迫在眉睫”计划，德黑兰警告“准备开战”"
+      }
     },
     {
       "id": "ed4f5c724e6fc5a8",
@@ -37910,7 +38495,12 @@
       "section": "本期新闻",
       "title_zh": "古巴释放美方打击后被捕的反对派活动人士并软禁",
       "summary_zh": "曼努埃尔·奎斯塔·莫鲁阿是民间组织称周一美方打击古巴军事基地后被古巴当局拘留的七名活动人士和宗教领袖之一。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-429038ccec33b017",
+        "title": "美国对古巴军事设施实施打击后的相关事态",
+        "evidence": "古巴释放美方打击后被捕的反对派活动人士并软禁"
+      }
     },
     {
       "id": "6725cafeeaf2f9e7",
@@ -37945,7 +38535,12 @@
       "section": "本期新闻",
       "title_zh": "2026年跨年倒数：La 1重共识，Antena 3用除颤器",
       "summary_zh": "Pedroche及团队在类似《El hormiguero》的竞赛中发放10万欧元，但现场效果平平。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-22b13462a3c1e8c7",
+        "title": "2026年跨年倒计时电视节目电话竞猜环节事故",
+        "evidence": "Pedroche及团队在类似《El hormiguero》的竞赛中发放10万欧元"
+      }
     },
     {
       "id": "c2176d84f4585066",
@@ -38017,7 +38612,12 @@
       "section": "本期新闻",
       "title_zh": "习近平在新年致辞中呼吁更多台湾民众加入“统一”事业",
       "summary_zh": "中国国家主席习近平未说明时间表或对台计划；北京主张台湾为其所有，而台湾自行治理。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-76efa2538123c0be",
+        "title": "习近平新年讲话呼吁台湾民众支持统一",
+        "evidence": "习近平在新年致辞中呼吁更多台湾民众加入“统一”事业"
+      }
     },
     {
       "id": "d6dd3c61324c3116",
@@ -38090,7 +38690,12 @@
       "section": "本期新闻",
       "title_zh": "伊朗局势：特朗普称对伊朗“暂无迫近”行动，美国权衡选项",
       "summary_zh": "特朗普称对伊朗“暂无迫近”行动，指责德黑兰“行为不当”，美国官员则权衡下一步举措。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-6703afd5865ac92e",
+        "title": "美国讨论对伊朗是否发动打击及伊朗地区外交",
+        "evidence": "特朗普称对伊朗“暂无迫近”行动，美国权衡选项"
+      }
     },
     {
       "id": "65427dc12426410b",
@@ -38233,7 +38838,12 @@
       "section": "本期新闻",
       "title_zh": "中国习近平新年讲话敦促台湾民众支持“统一”",
       "summary_zh": "习近平发出呼吁的几天前，特朗普称台湾属于中国，引发台北对美国政策的担忧。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-76efa2538123c0be",
+        "title": "习近平新年讲话呼吁台湾民众支持统一",
+        "evidence": "中国习近平新年讲话敦促台湾民众支持“统一”"
+      }
     },
     {
       "id": "6169d6a7cec3f89c",
@@ -38267,7 +38877,12 @@
       "section": "本期新闻",
       "title_zh": "刚果民主共和国与武装联盟宣布战斗“人道暂停”",
       "summary_zh": "战斗暂停或使援助得以进入受埃博拉疫情重创的地区，提供急需的人道救援通道。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-96069465fc4b0a14",
+        "title": "刚果民主共和国与武装联盟在东部实施人道停火",
+        "evidence": "刚果民主共和国与武装联盟宣布战斗“人道暂停”"
+      }
     },
     {
       "id": "f89d4dbf76dbc831",
@@ -38374,7 +38989,12 @@
       "section": "本期新闻",
       "title_zh": "北京天安門廣場舉行元旦升旗儀式",
       "summary_zh": "全球各地民眾以不同方式迎接2027年。 北京天安門廣場，早上七點半舉行元旦升旗儀式。 北京亦舉行跨年夜鐘鼓齊鳴，八達嶺長城有擊鼓祈福儀式，大鐘寺古鐘博物館敲響108聲永樂大鐘，象徵「十二個月、二十四節氣、七十二物候」的總和。台北地標101大樓一如以往有煙火匯演。 日本京都有寺廟敲鐘108下，象徵消除貪婪、憤怒等108種世俗煩惱。韓國首爾普信閣同樣有敲鐘儀式，迎接新一年到來。 新西蘭奧克蘭著名地標「天空塔」燃放500公斤煙花。澳洲悉尼亦上演歷來最大規模跨年煙花匯演，超過9公噸煙花從港灣大橋、歌劇院等地標和駁船發放。 編輯：方潤南",
-      "ai_level": "original_chinese"
+      "ai_level": "original_chinese",
+      "event_assignment": {
+        "key": "semantic-ca4c4dff72529316",
+        "title": "2027年元旦天安门广场升旗仪式",
+        "evidence": "北京天安門廣場舉行元旦升旗儀式"
+      }
     },
     {
       "id": "848f7901c6796c7a",
@@ -38412,7 +39032,12 @@
       "section": "本期新闻",
       "title_zh": "特朗普将加拿大汽车及零部件关税提高至35%，重启贸易战",
       "summary_zh": "白宫称特朗普将加拿大乘用车和汽车零部件关税从25%上调至35%，重启与加拿大的贸易战，但未达此前威胁的翻倍。",
-      "ai_level": "basic_translation"
+      "ai_level": "basic_translation",
+      "event_assignment": {
+        "key": "semantic-4c7c80e7673b3a7e",
+        "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+        "evidence": "特朗普将加拿大乘用车和汽车零部件关税从25%上调至35%"
+      }
     },
     {
       "id": "231afa3413148830",
@@ -38973,13 +39598,16 @@
       "title": "2026年英国移民小船越境人数降至六年来最低"
     },
     {
-      "id": "event-5d8f0d5602c45efd",
+      "id": "event-semantic-8460465871a9e386",
       "lead_id": "5d8f0d5602c45efd",
       "article_ids": [
-        "5d8f0d5602c45efd"
+        "5d8f0d5602c45efd",
+        "533642283e5fa419",
+        "c587b0f5a192d0b6"
       ],
       "category": "国际政治",
-      "title": "美以在数月战事平静后对伊朗发动新空袭"
+      "title": "美以对伊朗发动新一轮空袭",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-70da652c0b73bf4e",
@@ -38998,24 +39626,6 @@
       ],
       "category": "国际政治",
       "title": "全球冲突持续之际，教宗良十四世呼吁和平"
-    },
-    {
-      "id": "event-533642283e5fa419",
-      "lead_id": "533642283e5fa419",
-      "article_ids": [
-        "533642283e5fa419"
-      ],
-      "category": "国际政治",
-      "title": "特朗普与以军称美以对伊朗发动打击"
-    },
-    {
-      "id": "event-c587b0f5a192d0b6",
-      "lead_id": "c587b0f5a192d0b6",
-      "article_ids": [
-        "c587b0f5a192d0b6"
-      ],
-      "category": "国际政治",
-      "title": "直播：伊朗局势——特朗普宣布美国大规模轰炸伊朗以“铲除”革命卫队，以色列确认“联合”行动"
     },
     {
       "id": "event-c3e4367c2df641c5",
@@ -39045,22 +39655,32 @@
       "title": "“沉浸式访古”“考据式旅游”成为出游新选项 为何年轻人热衷与古人“对话”？"
     },
     {
-      "id": "event-78f9c108b1070969",
+      "id": "event-semantic-fa9ddd29cb20c827",
       "lead_id": "78f9c108b1070969",
       "article_ids": [
-        "78f9c108b1070969"
+        "78f9c108b1070969",
+        "18fb6a5273597350",
+        "662e5b06dd6582da"
       ],
       "category": "国际政治",
-      "title": "伊朗是否向古巴提供无人机？美国相关说法一览"
+      "title": "伊朗否认向古巴运送武器或提供军事援助",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-0f1d1b94c6bded7b",
+      "id": "event-semantic-a1df3a77311cc3a7",
       "lead_id": "0f1d1b94c6bded7b",
       "article_ids": [
-        "0f1d1b94c6bded7b"
+        "0f1d1b94c6bded7b",
+        "dd97092db2acf311",
+        "2dccdd6b66803e40",
+        "184f82efe21c3217",
+        "9dc34fdc9e70e7b2",
+        "2865fa14b7e4c478",
+        "c9b205230a83dbfb"
       ],
       "category": "国际政治",
-      "title": "医护人员和目击者称以色列袭击加沙致20名巴勒斯坦人死亡"
+      "title": "以色列空袭加沙致巴勒斯坦人死亡",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-4de103b8c14742b3",
@@ -39081,49 +39701,49 @@
       "title": "评论：网络攻击频发，是否该在2027年切断数字连接？"
     },
     {
-      "id": "event-096fe4139aa022f8",
+      "id": "event-semantic-932b7ddf71cc9fe7",
       "lead_id": "096fe4139aa022f8",
       "article_ids": [
-        "096fe4139aa022f8"
+        "096fe4139aa022f8",
+        "e8467905a6b433d4",
+        "ce77e68d3a1d8cb7"
       ],
       "category": "国际政治",
-      "title": "脆弱的新年停火结束，俄乌互相指责违约"
+      "title": "俄乌新年停火期间互相指责违约",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-f774d2a99ccc693e",
+      "id": "event-semantic-ca5b75b54c436dda",
       "lead_id": "f774d2a99ccc693e",
       "article_ids": [
-        "f774d2a99ccc693e"
+        "f774d2a99ccc693e",
+        "589e78a97a41c46c"
       ],
       "category": "国际政治",
-      "title": "西澳州指称袭击案致一死一住院，一名男子被拘"
+      "title": "西澳疑似袭击致一死一住院案及警方搜捕",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-e8467905a6b433d4",
-      "lead_id": "e8467905a6b433d4",
-      "article_ids": [
-        "e8467905a6b433d4"
-      ],
-      "category": "国际政治",
-      "title": "俄乌互相指控对方在元旦停火期间数千次违约"
-    },
-    {
-      "id": "event-c4a2407994f45f3f",
+      "id": "event-semantic-8913dab49fb4b436",
       "lead_id": "c4a2407994f45f3f",
       "article_ids": [
-        "c4a2407994f45f3f"
+        "c4a2407994f45f3f",
+        "4af59a20ddcbb37e"
       ],
       "category": "国际政治",
-      "title": "纽约一辆货车爆炸，数人受伤"
+      "title": "纽约市曼哈顿厢式货车爆炸致人受伤",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-8b578f75cf3c4ecd",
+      "id": "event-semantic-7dd04a12ae7f9cc0",
       "lead_id": "8b578f75cf3c4ecd",
       "article_ids": [
-        "8b578f75cf3c4ecd"
+        "8b578f75cf3c4ecd",
+        "f07a8e33ca9e605f"
       ],
       "category": "国际政治",
-      "title": "龙卷风与大暴雨袭击洛杉矶，玫瑰碗赛史上首次中断"
+      "title": "洛杉矶及加州风暴影响新年庆典活动",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-50fe0522a3884429",
@@ -39135,13 +39755,15 @@
       "title": "新年风暴袭击加利福尼亚"
     },
     {
-      "id": "event-f5ab5247fe7bf679",
+      "id": "event-semantic-dabd1af63b51a893",
       "lead_id": "f5ab5247fe7bf679",
       "article_ids": [
-        "f5ab5247fe7bf679"
+        "f5ab5247fe7bf679",
+        "29910d9b7c43140f"
       ],
       "category": "国际政治",
-      "title": "英国颁布开创性法律打造无烟一代"
+      "title": "英国实施烟草销售代际禁令",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-fbbf028e80af9881",
@@ -39153,22 +39775,34 @@
       "title": "美国对华芯片限制即将成为法律，或引发新一轮贸易紧张"
     },
     {
-      "id": "event-32d30ed7bdcf4068",
+      "id": "event-semantic-f5c413b432784171",
       "lead_id": "32d30ed7bdcf4068",
       "article_ids": [
-        "32d30ed7bdcf4068"
+        "32d30ed7bdcf4068",
+        "774992197c58c0e5"
       ],
       "category": "国际政治",
-      "title": "刚果（金）与叛军联盟同意为期一个月停火"
+      "title": "刚果（金）政府与叛军联盟同意一个月人道主义停火",
+      "grouping_basis": "ai_event"
     },
     {
-      "id": "event-4f51a8c201970f06",
+      "id": "event-semantic-4c7c80e7673b3a7e",
       "lead_id": "4f51a8c201970f06",
       "article_ids": [
-        "4f51a8c201970f06"
+        "4f51a8c201970f06",
+        "721bd368409a7781",
+        "da9e01c6ea45281f",
+        "63fc540797e8d3cd",
+        "b0f7b62fd3d2ad2e",
+        "15372f75db46864e",
+        "dc4ba020554b3828",
+        "f8718449b089a6a4",
+        "3979216f31c438d1",
+        "848f7901c6796c7a"
       ],
       "category": "经济与投资",
-      "title": "特朗普升级对加贸易战，卡尼考虑回击"
+      "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-fb1847bd7a889270",
@@ -39180,22 +39814,23 @@
       "title": "法国警方调查致数十人受伤的新年爆炸"
     },
     {
-      "id": "event-721bd368409a7781",
-      "lead_id": "721bd368409a7781",
-      "article_ids": [
-        "721bd368409a7781"
-      ],
-      "category": "经济与投资",
-      "title": "特朗普在即将失去国会控制权前加大贸易施压"
-    },
-    {
-      "id": "event-80e0ea03f07df7bb",
+      "id": "event-semantic-429038ccec33b017",
       "lead_id": "80e0ea03f07df7bb",
       "article_ids": [
-        "80e0ea03f07df7bb"
+        "80e0ea03f07df7bb",
+        "4761c0f5fb6e0cce",
+        "58cc965ef3ef42f1",
+        "0f6c73c345781c3e",
+        "4605598185d0059f",
+        "6b5db229c7135712",
+        "180f05d72005736f",
+        "4f340b1eec75268e",
+        "b19d56cbc55823b4",
+        "ed4f5c724e6fc5a8"
       ],
       "category": "国际政治",
-      "title": "古巴在美国打击疑云中纪念革命周年"
+      "title": "美国对古巴军事设施实施打击后的相关事态",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-9d8ae0dfa7a96991",
@@ -39207,31 +39842,18 @@
       "title": "戈马居民在持续不安全中寄望2027年"
     },
     {
-      "id": "event-4af59a20ddcbb37e",
-      "lead_id": "4af59a20ddcbb37e",
-      "article_ids": [
-        "4af59a20ddcbb37e"
-      ],
-      "category": "国际政治",
-      "title": "纽约市卡车爆炸致八人受伤"
-    },
-    {
-      "id": "event-e269a0e1c17bb4b8",
-      "lead_id": "e269a0e1c17bb4b8",
-      "article_ids": [
-        "e269a0e1c17bb4b8"
-      ],
-      "category": "国际政治",
-      "title": "英国宣布撤出在伊朗的外交人员"
-    },
-    {
-      "id": "event-92e190d20009faac",
+      "id": "event-semantic-00f926ecbf143cd1",
       "lead_id": "92e190d20009faac",
       "article_ids": [
-        "92e190d20009faac"
+        "92e190d20009faac",
+        "6dd555cc3a30172d",
+        "9476ea5152213a41",
+        "afe27f0a419c8857",
+        "5a31ff75a671257e"
       ],
       "category": "国际政治",
-      "title": "克什米尔致命雪崩前，村民曾警告上方危险"
+      "title": "印度克什米尔古雷兹山谷雪崩及救援",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-5f9dc7460a2022c5",
@@ -39252,15 +39874,6 @@
       "title": "美伊紧张局势再升级之际的现状"
     },
     {
-      "id": "event-fb352b0e8733a38c",
-      "lead_id": "fb352b0e8733a38c",
-      "article_ids": [
-        "fb352b0e8733a38c"
-      ],
-      "category": "国际政治",
-      "title": "伊朗将主办与地区大国会谈，特朗普正权衡是否发动打击"
-    },
-    {
       "id": "event-adb79f3da1d20f9d",
       "lead_id": "adb79f3da1d20f9d",
       "article_ids": [
@@ -39279,13 +39892,19 @@
       "title": "匈牙利9岁罗姆女孩遇害案震动全国"
     },
     {
-      "id": "event-8214e7539753ddf2",
+      "id": "event-semantic-a1fd1adcef27224e",
       "lead_id": "8214e7539753ddf2",
       "article_ids": [
-        "8214e7539753ddf2"
+        "8214e7539753ddf2",
+        "7b1e2e7d819034f5",
+        "3b395ee17ebd190d",
+        "48e395a5ec3617ac",
+        "e56496bb6ebebf55",
+        "b4ec04fd4373a8fd"
       ],
       "category": "国际政治",
-      "title": "乌克兰战争直播：第二次停火于周五晚结束"
+      "title": "乌克兰新年停火及双方互指违反停火",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-c5f217dcce00e3d7",
@@ -39304,15 +39923,6 @@
       ],
       "category": "国际政治",
       "title": "埃塞俄比亚总理指责未具名“外部方面”利用苏丹战争"
-    },
-    {
-      "id": "event-6ea910aa76d84c93",
-      "lead_id": "6ea910aa76d84c93",
-      "article_ids": [
-        "6ea910aa76d84c93"
-      ],
-      "category": "国际政治",
-      "title": "特朗普称对伊朗打击“尚无迫近”计划，德黑兰寻求地区会谈"
     },
     {
       "id": "event-f0985852d136cd9e",
@@ -39360,13 +39970,15 @@
       "title": "委内瑞拉反对派领袖马查多呼吁抗议要求选举"
     },
     {
-      "id": "event-634534ba5ddae990",
+      "id": "event-semantic-1ba8100b0ba59829",
       "lead_id": "634534ba5ddae990",
       "article_ids": [
-        "634534ba5ddae990"
+        "634534ba5ddae990",
+        "d35a39ad3b845719"
       ],
       "category": "国际政治",
-      "title": "关于英国新禁烟令及其影响对象的须知"
+      "title": "英国终身禁售烟草法律生效",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-8e659a320363ffb2",
@@ -39414,15 +40026,6 @@
       "title": "黎巴嫩称24名安全人员在真主党抗议中受伤"
     },
     {
-      "id": "event-dd97092db2acf311",
-      "lead_id": "dd97092db2acf311",
-      "article_ids": [
-        "dd97092db2acf311"
-      ],
-      "category": "国际政治",
-      "title": "以军加沙袭击致20人死亡，为Eisenkot任内单日最高"
-    },
-    {
       "id": "event-d94a0e04cd2f7c1f",
       "lead_id": "d94a0e04cd2f7c1f",
       "article_ids": [
@@ -39432,22 +40035,15 @@
       "title": "印度克什米尔遭遇二十年来最致命雪崩"
     },
     {
-      "id": "event-4761c0f5fb6e0cce",
-      "lead_id": "4761c0f5fb6e0cce",
-      "article_ids": [
-        "4761c0f5fb6e0cce"
-      ],
-      "category": "国际政治",
-      "title": "古巴称美方打击所针对的无人机用于“防御”"
-    },
-    {
-      "id": "event-be9bf15e3acde492",
+      "id": "event-semantic-c2bb0985efb417db",
       "lead_id": "be9bf15e3acde492",
       "article_ids": [
-        "be9bf15e3acde492"
+        "be9bf15e3acde492",
+        "174385392d9621a8"
       ],
       "category": "国际政治",
-      "title": "印度克什米尔雪崩数日后才被发现，至少72人死亡"
+      "title": "印度控制克什米尔村庄遭雪崩掩埋",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-a75a56f5a92667af",
@@ -39468,24 +40064,6 @@
       "title": "基什瓦达：从马匹水疗到千米滑梯，奥尔班时代的荒诞腐败象征"
     },
     {
-      "id": "event-6dd555cc3a30172d",
-      "lead_id": "6dd555cc3a30172d",
-      "article_ids": [
-        "6dd555cc3a30172d"
-      ],
-      "category": "国际政治",
-      "title": "克什米尔村民告诉BBC，他们连续多日挖掘寻找雪崩幸存者"
-    },
-    {
-      "id": "event-58cc965ef3ef42f1",
-      "lead_id": "58cc965ef3ef42f1",
-      "article_ids": [
-        "58cc965ef3ef42f1"
-      ],
-      "category": "国际政治",
-      "title": "古巴承认遭美国攻击基地内制造无人机，称仅用于“防御”"
-    },
-    {
       "id": "event-1153d2a05d8a136e",
       "lead_id": "1153d2a05d8a136e",
       "article_ids": [
@@ -39493,24 +40071,6 @@
       ],
       "category": "国际政治",
       "title": "法国为更多核试验受害者索赔扫清障碍"
-    },
-    {
-      "id": "event-7b1e2e7d819034f5",
-      "lead_id": "7b1e2e7d819034f5",
-      "article_ids": [
-        "7b1e2e7d819034f5"
-      ],
-      "category": "国际政治",
-      "title": "乌克兰称俄方袭击致6人死亡，双方互指违反停火"
-    },
-    {
-      "id": "event-0f6c73c345781c3e",
-      "lead_id": "0f6c73c345781c3e",
-      "article_ids": [
-        "0f6c73c345781c3e"
-      ],
-      "category": "国际政治",
-      "title": "记者探访遭美国打击的古巴哈瓦那船厂"
     },
     {
       "id": "event-b5a6199f3781dfa7",
@@ -39522,49 +40082,16 @@
       "title": "葡萄牙神经科学家、阿斯图里亚斯公主奖得主安东尼奥·达马西奥去世，享年82岁"
     },
     {
-      "id": "event-4605598185d0059f",
-      "lead_id": "4605598185d0059f",
-      "article_ids": [
-        "4605598185d0059f"
-      ],
-      "category": "国际政治",
-      "title": "古巴称美国轰炸的哈瓦那设施中曾有数十架“防御性”无人机在制造"
-    },
-    {
-      "id": "event-3b395ee17ebd190d",
-      "lead_id": "3b395ee17ebd190d",
-      "article_ids": [
-        "3b395ee17ebd190d"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯与乌克兰互相指责对方违反新年停火协议"
-    },
-    {
-      "id": "event-29910d9b7c43140f",
-      "lead_id": "29910d9b7c43140f",
-      "article_ids": [
-        "29910d9b7c43140f"
-      ],
-      "category": "国际政治",
-      "title": "英国实施“无烟一代”法律"
-    },
-    {
-      "id": "event-4b11aae7eeeaa24b",
+      "id": "event-semantic-e6013b80237725be",
       "lead_id": "4b11aae7eeeaa24b",
       "article_ids": [
-        "4b11aae7eeeaa24b"
+        "4b11aae7eeeaa24b",
+        "f6d791dba1021593",
+        "424e2ddcd19abdd8"
       ],
       "category": "国际政治",
-      "title": "马克龙在春季离任前发表最后一次新年讲话"
-    },
-    {
-      "id": "event-fa1bc33fd84c82e8",
-      "lead_id": "fa1bc33fd84c82e8",
-      "article_ids": [
-        "fa1bc33fd84c82e8"
-      ],
-      "category": "国际政治",
-      "title": "特朗普重启冷战反共法，向佐兰·曼达尼及AOC阵营传递信号"
+      "title": "马克龙最后一次新年讲话",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-c95c38f2ba30ffd1",
@@ -39621,15 +40148,6 @@
       "title": "津巴布韦本地锂加工的风险赌注"
     },
     {
-      "id": "event-774992197c58c0e5",
-      "lead_id": "774992197c58c0e5",
-      "article_ids": [
-        "774992197c58c0e5"
-      ],
-      "category": "国际政治",
-      "title": "刚果（金）与叛军组织同意为期一个月的“人道主义”停火"
-    },
-    {
       "id": "event-13833e1c56fd5941",
       "lead_id": "13833e1c56fd5941",
       "article_ids": [
@@ -39666,13 +40184,20 @@
       "title": "中国新法律草案呼吁对人工智能严格管控以遏制“极端风险”"
     },
     {
-      "id": "event-6f7ab794be5b8f72",
+      "id": "event-semantic-d6a47f858fa8cc40",
       "lead_id": "6f7ab794be5b8f72",
       "article_ids": [
-        "6f7ab794be5b8f72"
+        "6f7ab794be5b8f72",
+        "5f2ac082909dea3c",
+        "c8e448026ffd1260",
+        "297d89977fb5a8f1",
+        "ee00518ddeb7b13e",
+        "b094b87e13687e1d",
+        "58a671f902c81e8a"
       ],
       "category": "国际政治",
-      "title": "瑞士滑雪胜地致命火灾一年后：伤者仍在重建生活"
+      "title": "瑞士克拉恩-蒙塔纳酒吧火灾一周年纪念",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-38acabfea6aa9af1",
@@ -39684,15 +40209,6 @@
       "title": "香港破边洲逾三分之一预约游客元旦未到场"
     },
     {
-      "id": "event-2fc4675d791c32a4",
-      "lead_id": "2fc4675d791c32a4",
-      "article_ids": [
-        "2fc4675d791c32a4"
-      ],
-      "category": "社会与文化",
-      "title": "Meta人工智能负责人就人工智能与人类劳动者言论向同事道歉"
-    },
-    {
       "id": "event-32dc343ae6e8a7a4",
       "lead_id": "32dc343ae6e8a7a4",
       "article_ids": [
@@ -39700,33 +40216,6 @@
       ],
       "category": "国际政治",
       "title": "法国检方怀疑同一黑客制造四起圣诞网络攻击"
-    },
-    {
-      "id": "event-5f2ac082909dea3c",
-      "lead_id": "5f2ac082909dea3c",
-      "article_ids": [
-        "5f2ac082909dea3c"
-      ],
-      "category": "国际政治",
-      "title": "幸存者与遇难者家属纪念克拉恩-蒙塔纳酒吧火灾周年"
-    },
-    {
-      "id": "event-da9e01c6ea45281f",
-      "lead_id": "da9e01c6ea45281f",
-      "article_ids": [
-        "da9e01c6ea45281f"
-      ],
-      "category": "经济与投资",
-      "title": "特朗普以汽车关税升级对加贸易战"
-    },
-    {
-      "id": "event-2dccdd6b66803e40",
-      "lead_id": "2dccdd6b66803e40",
-      "article_ids": [
-        "2dccdd6b66803e40"
-      ],
-      "category": "国际政治",
-      "title": "以色列空袭致加沙至少14名巴勒斯坦人死亡"
     },
     {
       "id": "event-2603d688092f125e",
@@ -39738,13 +40227,15 @@
       "title": "如何说AI：’meat proxy’、’agentic’等40个术语助你应对新现实"
     },
     {
-      "id": "event-acf4378e6ca041ae",
+      "id": "event-semantic-53845c7cd920516d",
       "lead_id": "acf4378e6ca041ae",
       "article_ids": [
+        "2fc4675d791c32a4",
         "acf4378e6ca041ae"
       ],
       "category": "科技与 AI",
-      "title": "美国人工智能法律游说战内幕"
+      "title": "Meta人工智能负责人道歉及美国人工智能法律游说",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-cf59c6b2997b53d1",
@@ -39801,22 +40292,13 @@
       "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年"
     },
     {
-      "id": "event-63fc540797e8d3cd",
-      "lead_id": "63fc540797e8d3cd",
-      "article_ids": [
-        "63fc540797e8d3cd"
-      ],
-      "category": "经济与投资",
-      "title": "特朗普将加拿大汽车关税提高至35%"
-    },
-    {
       "id": "event-bcf8ba008cf1d7ca",
       "lead_id": "bcf8ba008cf1d7ca",
       "article_ids": [
         "bcf8ba008cf1d7ca"
       ],
       "category": "国际政治",
-      "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon"
+      "title": "从美甲到弹药：乌克兰无人机制造商发现隐藏武器"
     },
     {
       "id": "event-0ed02be9b9786a0c",
@@ -39835,24 +40317,6 @@
       ],
       "category": "科技与 AI",
       "title": "中国拟立法遏制失控AI模型，引发美中AI安全协议希望"
-    },
-    {
-      "id": "event-c8e448026ffd1260",
-      "lead_id": "c8e448026ffd1260",
-      "article_ids": [
-        "c8e448026ffd1260"
-      ],
-      "category": "国际政治",
-      "title": "克兰-蒙塔纳火灾遇难者纪念活动影像"
-    },
-    {
-      "id": "event-6b5db229c7135712",
-      "lead_id": "6b5db229c7135712",
-      "article_ids": [
-        "6b5db229c7135712"
-      ],
-      "category": "国际政治",
-      "title": "美国空袭后古巴表示对话可能，哈瓦那见军事存在增强"
     },
     {
       "id": "event-fc76362581229a88",
@@ -39909,13 +40373,22 @@
       "title": "足迹·2026"
     },
     {
-      "id": "event-6513c5391ad192d7",
+      "id": "event-semantic-cbb9edd6816518ab",
       "lead_id": "6513c5391ad192d7",
       "article_ids": [
-        "6513c5391ad192d7"
+        "6513c5391ad192d7",
+        "25d1bef2e50b206a",
+        "59a6ecbeeb02aff0",
+        "975de38c257793c4",
+        "f33ca208ee34115c",
+        "7ceecba1d2a6fc69",
+        "a780c21963a95140",
+        "8e29a8b9d2c76ff1",
+        "b0fc97809e4f8e07"
       ],
       "category": "科技与 AI",
-      "title": "学习手记·聆听新年贺词｜“新新三样”擦亮中国名片"
+      "title": "习近平发表二〇二七年新年贺词引发关注",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-f7b143a7f3c6ff04",
@@ -39936,15 +40409,6 @@
       "title": "西班牙马略卡岛四名未成年人及一名成年人因轮奸一名少女被捕"
     },
     {
-      "id": "event-297d89977fb5a8f1",
-      "lead_id": "297d89977fb5a8f1",
-      "article_ids": [
-        "297d89977fb5a8f1"
-      ],
-      "category": "社会与文化",
-      "title": "克朗-蒙塔纳火灾周年纪念：瑞士总统称遇难者家属“有权获得正义”"
-    },
-    {
       "id": "event-468bac7f80ff8081",
       "lead_id": "468bac7f80ff8081",
       "article_ids": [
@@ -39952,15 +40416,6 @@
       ],
       "category": "国际政治",
       "title": "纪录片《同心而行｜青春与梦想》"
-    },
-    {
-      "id": "event-184f82efe21c3217",
-      "lead_id": "184f82efe21c3217",
-      "article_ids": [
-        "184f82efe21c3217"
-      ],
-      "category": "国际政治",
-      "title": "以色列袭击加沙致至少18人死亡，包括两名儿童，2027年开局惨烈"
     },
     {
       "id": "event-f76d4ab9558f21fb",
@@ -40015,15 +40470,6 @@
       ],
       "category": "经济与投资",
       "title": "2026年杭州二手房网签约8.79万套"
-    },
-    {
-      "id": "event-48e395a5ec3617ac",
-      "lead_id": "48e395a5ec3617ac",
-      "article_ids": [
-        "48e395a5ec3617ac"
-      ],
-      "category": "国际政治",
-      "title": "乌克兰称俄罗斯违反新年停火致六人死亡"
     },
     {
       "id": "event-fdb3b09385266f21",
@@ -40134,13 +40580,15 @@
       "title": "578件艺术佳作亮相 李自健美术馆十周年馆藏大展开幕"
     },
     {
-      "id": "event-bc947abc85084953",
+      "id": "event-semantic-d3e3316913b83553",
       "lead_id": "bc947abc85084953",
       "article_ids": [
-        "bc947abc85084953"
+        "bc947abc85084953",
+        "fe24e4a9269b5bfc"
       ],
       "category": "国际政治",
-      "title": "1月1日中国跨区域人员流动量预计超2亿人次"
+      "title": "2027年中国元旦假期出行与旅游",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-eaf4d4c0cca685f3",
@@ -40170,15 +40618,6 @@
       "title": "人民论坛实评丨新岁启封：奋斗者再出发"
     },
     {
-      "id": "event-9dc34fdc9e70e7b2",
-      "lead_id": "9dc34fdc9e70e7b2",
-      "article_ids": [
-        "9dc34fdc9e70e7b2"
-      ],
-      "category": "国际政治",
-      "title": "以色列持续空袭加沙致一家遇难"
-    },
-    {
       "id": "event-9d6072e97f9e2a96",
       "lead_id": "9d6072e97f9e2a96",
       "article_ids": [
@@ -40195,15 +40634,6 @@
       ],
       "category": "经济与投资",
       "title": "美《2026年网联汽车安全法案》成法 中国机电商会：严重关切、坚决反对"
-    },
-    {
-      "id": "event-25d1bef2e50b206a",
-      "lead_id": "25d1bef2e50b206a",
-      "article_ids": [
-        "25d1bef2e50b206a"
-      ],
-      "category": "经济与投资",
-      "title": "习近平主席新年贺词里的科技热词，是成绩单更是动员令"
     },
     {
       "id": "event-c6cd5ce71e89bba0",
@@ -40233,24 +40663,6 @@
       "title": "美国AI模型再度领先，但北京仍有优势"
     },
     {
-      "id": "event-2865fa14b7e4c478",
-      "lead_id": "2865fa14b7e4c478",
-      "article_ids": [
-        "2865fa14b7e4c478"
-      ],
-      "category": "国际政治",
-      "title": "以色列多次袭击致至少20名加沙人死亡，含一家七口"
-    },
-    {
-      "id": "event-d35a39ad3b845719",
-      "lead_id": "d35a39ad3b845719",
-      "article_ids": [
-        "d35a39ad3b845719"
-      ],
-      "category": "国际政治",
-      "title": "英国一项法律生效：终身禁止向2009年及以后出生者售烟"
-    },
-    {
       "id": "event-f0f2a8ed6026784e",
       "lead_id": "f0f2a8ed6026784e",
       "article_ids": [
@@ -40258,15 +40670,6 @@
       ],
       "category": "经济与投资",
       "title": "扩容提质——消费蓄能增长的焕新答卷"
-    },
-    {
-      "id": "event-5a4cfc530c4774f0",
-      "lead_id": "5a4cfc530c4774f0",
-      "article_ids": [
-        "5a4cfc530c4774f0"
-      ],
-      "category": "国际政治",
-      "title": "特朗普考虑对伊朗发动新袭击，世界可期待新年走向"
     },
     {
       "id": "event-19130c6243788bbf",
@@ -40278,13 +40681,16 @@
       "title": "“六张网”强基赋能 撑起高质量发展“骨架”"
     },
     {
-      "id": "event-ec9096db92efe3d6",
+      "id": "event-semantic-ca4c4dff72529316",
       "lead_id": "ec9096db92efe3d6",
       "article_ids": [
-        "ec9096db92efe3d6"
+        "ec9096db92efe3d6",
+        "9dc219f67b43aec6",
+        "a600f1089f96951a"
       ],
       "category": "国际政治",
-      "title": "共祝新年好、祖国好 2027年元旦升国旗仪式纪实"
+      "title": "2027年元旦天安门广场升旗仪式",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-cf7fbb23e939bfc1",
@@ -40293,16 +40699,7 @@
         "cf7fbb23e939bfc1"
       ],
       "category": "国际政治",
-      "title": "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns"
-    },
-    {
-      "id": "event-18fb6a5273597350",
-      "lead_id": "18fb6a5273597350",
-      "article_ids": [
-        "18fb6a5273597350"
-      ],
-      "category": "国际政治",
-      "title": "伊朗否认向古巴运送武器，回应美方指控"
+      "title": "习近平警告腐败可能导致党垮台"
     },
     {
       "id": "event-7b88502bda6b9a59",
@@ -40330,15 +40727,6 @@
       ],
       "category": "国际政治",
       "title": "一起奔赴2027"
-    },
-    {
-      "id": "event-59a6ecbeeb02aff0",
-      "lead_id": "59a6ecbeeb02aff0",
-      "article_ids": [
-        "59a6ecbeeb02aff0"
-      ],
-      "category": "国际政治",
-      "title": "拾光纪·新年贺词中，习主席一次次深情寄语台湾同胞"
     },
     {
       "id": "event-3a6165930d967388",
@@ -40404,24 +40792,6 @@
       "title": "习言道｜反腐败斗争永远在路上，没有休止符"
     },
     {
-      "id": "event-e56496bb6ebebf55",
-      "lead_id": "e56496bb6ebebf55",
-      "article_ids": [
-        "e56496bb6ebebf55"
-      ],
-      "category": "国际政治",
-      "title": "乌克兰停火期间六名平民丧生"
-    },
-    {
-      "id": "event-c9b205230a83dbfb",
-      "lead_id": "c9b205230a83dbfb",
-      "article_ids": [
-        "c9b205230a83dbfb"
-      ],
-      "category": "国际政治",
-      "title": "以色列对加沙的袭击致14人死亡"
-    },
-    {
       "id": "event-85354af68d8b8d1e",
       "lead_id": "85354af68d8b8d1e",
       "article_ids": [
@@ -40429,15 +40799,6 @@
       ],
       "category": "国际政治",
       "title": "跨年夜：世界如何迎来2027年"
-    },
-    {
-      "id": "event-fe24e4a9269b5bfc",
-      "lead_id": "fe24e4a9269b5bfc",
-      "article_ids": [
-        "fe24e4a9269b5bfc"
-      ],
-      "category": "经济与投资",
-      "title": "平台：大批外国游客将中国选为新年旅行首站"
     },
     {
       "id": "event-d038b2a0bf10e839",
@@ -40512,13 +40873,15 @@
       "title": "从“咸的玩笑”到外卖路上的诗 人文社跨年盛典让文学回归日常"
     },
     {
-      "id": "event-b06f1498413c9c13",
+      "id": "event-semantic-96069465fc4b0a14",
       "lead_id": "b06f1498413c9c13",
       "article_ids": [
-        "b06f1498413c9c13"
+        "b06f1498413c9c13",
+        "6169d6a7cec3f89c"
       ],
       "category": "国际政治",
-      "title": "刚果（金）与卡比拉叛军在东部首场战斗后开始为期一个月的停火"
+      "title": "刚果民主共和国与武装联盟在东部实施人道停火",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-698dd4185350fe8a",
@@ -40539,15 +40902,6 @@
       "title": "县域机器人产业喜迎“开门红” 浙江玉环新年向“新”发力"
     },
     {
-      "id": "event-ee00518ddeb7b13e",
-      "lead_id": "ee00518ddeb7b13e",
-      "article_ids": [
-        "ee00518ddeb7b13e"
-      ],
-      "category": "国际政治",
-      "title": "瑞士纪念克拉恩-蒙塔纳酒吧火灾遇难者一周年"
-    },
-    {
       "id": "event-881ed2e1e5e539ef",
       "lead_id": "881ed2e1e5e539ef",
       "article_ids": [
@@ -40555,33 +40909,6 @@
       ],
       "category": "经济与投资",
       "title": "“Z世代”迷上方寸造景 一张贴纸“贴”出亿元新赛道"
-    },
-    {
-      "id": "event-180f05d72005736f",
-      "lead_id": "180f05d72005736f",
-      "article_ids": [
-        "180f05d72005736f"
-      ],
-      "category": "国际政治",
-      "title": "美国空袭后中国将续助古巴能源并予其他援助"
-    },
-    {
-      "id": "event-975de38c257793c4",
-      "lead_id": "975de38c257793c4",
-      "article_ids": [
-        "975de38c257793c4"
-      ],
-      "category": "国际政治",
-      "title": "台胞关注习近平新年贺词：大陆向新向优 融入更添信心"
-    },
-    {
-      "id": "event-f33ca208ee34115c",
-      "lead_id": "f33ca208ee34115c",
-      "article_ids": [
-        "f33ca208ee34115c"
-      ],
-      "category": "国际政治",
-      "title": "海外人士关注习近平新年贺词：展现中国经济持续增长 向世界传递信心"
     },
     {
       "id": "event-d0fdda57575cf24f",
@@ -40611,15 +40938,6 @@
       "title": "美国“豪猪”法案将加快对台军售与盟友转移"
     },
     {
-      "id": "event-589e78a97a41c46c",
-      "lead_id": "589e78a97a41c46c",
-      "article_ids": [
-        "589e78a97a41c46c"
-      ],
-      "category": "国际政治",
-      "title": "西澳一女子死亡一女子入院后警方展开大规模搜捕"
-    },
-    {
       "id": "event-8b32bdeecf412238",
       "lead_id": "8b32bdeecf412238",
       "article_ids": [
@@ -40636,24 +40954,6 @@
       ],
       "category": "社会与文化",
       "title": "第31届北京新年音乐会上演 世界名团与首都观众共赴新年之约"
-    },
-    {
-      "id": "event-7ceecba1d2a6fc69",
-      "lead_id": "7ceecba1d2a6fc69",
-      "article_ids": [
-        "7ceecba1d2a6fc69"
-      ],
-      "category": "国际政治",
-      "title": "港澳各界热议习近平主席新年贺词：把握国家发展机遇，推动长期繁荣稳定"
-    },
-    {
-      "id": "event-a780c21963a95140",
-      "lead_id": "a780c21963a95140",
-      "article_ids": [
-        "a780c21963a95140"
-      ],
-      "category": "国际政治",
-      "title": "新年贺词提到一个“人”，“汉字之美”不止典雅"
     },
     {
       "id": "event-5618709edc3e0d53",
@@ -40674,15 +40974,6 @@
       "title": "从香槟到入狱：新加坡樟宜机场不守规矩乘客问题"
     },
     {
-      "id": "event-662e5b06dd6582da",
-      "lead_id": "662e5b06dd6582da",
-      "article_ids": [
-        "662e5b06dd6582da"
-      ],
-      "category": "国际政治",
-      "title": "伊朗否认向古巴提供军事援助，反驳美国说法"
-    },
-    {
       "id": "event-d99f57679f673f96",
       "lead_id": "d99f57679f673f96",
       "article_ids": [
@@ -40690,15 +40981,6 @@
       ],
       "category": "国际政治",
       "title": "袭击令战争波及沙特首都，激发恐惧与决心"
-    },
-    {
-      "id": "event-4f340b1eec75268e",
-      "lead_id": "4f340b1eec75268e",
-      "article_ids": [
-        "4f340b1eec75268e"
-      ],
-      "category": "国际政治",
-      "title": "尽管美国发动打击 许多古巴人怀疑领导人会向特朗普屈服"
     },
     {
       "id": "event-30748417892d9257",
@@ -40737,31 +41019,15 @@
       "title": "以色列定居者与足球“极端球迷”如何助燃暴力抗议"
     },
     {
-      "id": "event-9476ea5152213a41",
-      "lead_id": "9476ea5152213a41",
-      "article_ids": [
-        "9476ea5152213a41"
-      ],
-      "category": "环境与气候",
-      "title": "克什米尔致命雪崩后大雪阻碍救援"
-    },
-    {
-      "id": "event-744da5ace28f614a",
+      "id": "event-semantic-22b13462a3c1e8c7",
       "lead_id": "744da5ace28f614a",
       "article_ids": [
-        "744da5ace28f614a"
+        "744da5ace28f614a",
+        "6725cafeeaf2f9e7"
       ],
       "category": "社会与文化",
-      "title": "“安德烈还是安德烈”：跨年钟声环节无人接听电话的尴尬时刻"
-    },
-    {
-      "id": "event-b094b87e13687e1d",
-      "lead_id": "b094b87e13687e1d",
-      "article_ids": [
-        "b094b87e13687e1d"
-      ],
-      "category": "国际政治",
-      "title": "瑞士Crans Montana滑雪场酒吧火灾一周年纪念"
+      "title": "2026年跨年倒计时电视节目电话竞猜环节事故",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-41ac5c55fc32b195",
@@ -40782,15 +41048,6 @@
       "title": "联合国驻黎巴嫩部队进入在黎巴嫩的最后一年"
     },
     {
-      "id": "event-afe27f0a419c8857",
-      "lead_id": "afe27f0a419c8857",
-      "article_ids": [
-        "afe27f0a419c8857"
-      ],
-      "category": "国际政治",
-      "title": "印度克什米尔雪崩掩埋喜马拉雅村庄"
-    },
-    {
       "id": "event-1aa6d5bd0fef544a",
       "lead_id": "1aa6d5bd0fef544a",
       "article_ids": [
@@ -40798,15 +41055,6 @@
       ],
       "category": "社会与文化",
       "title": "世界以烟花和庆祝活动迎接2027年"
-    },
-    {
-      "id": "event-ce77e68d3a1d8cb7",
-      "lead_id": "ce77e68d3a1d8cb7",
-      "article_ids": [
-        "ce77e68d3a1d8cb7"
-      ],
-      "category": "国际政治",
-      "title": "Kyiv称12月30日停火以来已有15人受伤"
     },
     {
       "id": "event-b3b26a58a7c0e1dc",
@@ -40836,15 +41084,6 @@
       "title": "从南宋山水图到微纳米机器人 多元数字艺术呈现“情绪宇宙”"
     },
     {
-      "id": "event-b0f7b62fd3d2ad2e",
-      "lead_id": "b0f7b62fd3d2ad2e",
-      "article_ids": [
-        "b0f7b62fd3d2ad2e"
-      ],
-      "category": "经济与投资",
-      "title": "美国提高对加拿大汽车及零部件的关税"
-    },
-    {
       "id": "event-bc56521fda52eae7",
       "lead_id": "bc56521fda52eae7",
       "article_ids": [
@@ -40870,15 +41109,6 @@
       ],
       "category": "国际政治",
       "title": "中國駐古巴大使稱目前所有於當地中國同胞安全"
-    },
-    {
-      "id": "event-f6d791dba1021593",
-      "lead_id": "f6d791dba1021593",
-      "article_ids": [
-        "f6d791dba1021593"
-      ],
-      "category": "国际政治",
-      "title": "马克龙在最后一次新年讲话中称“历史将评判”其十年执政"
     },
     {
       "id": "event-9843de14862b8401",
@@ -40926,13 +41156,19 @@
       "title": "解放軍駐港部隊元旦清晨舉行升國旗儀式"
     },
     {
-      "id": "event-6da702914dc8b03e",
+      "id": "event-semantic-bbeccc101a909f5f",
       "lead_id": "6da702914dc8b03e",
       "article_ids": [
-        "6da702914dc8b03e"
+        "fa1bc33fd84c82e8",
+        "6da702914dc8b03e",
+        "af9ceb414649fbd6",
+        "a9d495c379445226",
+        "f947cb4054a2aec1",
+        "6b22340fbec0d080"
       ],
       "category": "国际政治",
-      "title": "特朗普重启反共冷战法律"
+      "title": "特朗普依据冷战时期《共产党控制法》推动调查",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-db632aba912735a5",
@@ -40971,13 +41207,16 @@
       "title": "文脉迎新年 郑州文博场所点亮跨年夜"
     },
     {
-      "id": "event-3ab1fc8b98aa7d21",
+      "id": "event-semantic-c7812bc3886b1546",
       "lead_id": "3ab1fc8b98aa7d21",
       "article_ids": [
-        "3ab1fc8b98aa7d21"
+        "3ab1fc8b98aa7d21",
+        "96fc4a886d817717",
+        "48ee8dfa848bfb48"
       ],
       "category": "社会与文化",
-      "title": "中国内地2026年电影总票房超341亿元 《给阿嬷的情书》成超级黑马"
+      "title": "中国内地2026年电影总票房公布",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-626815817f84a592",
@@ -40986,7 +41225,7 @@
         "626815817f84a592"
       ],
       "category": "国际政治",
-      "title": "Germany's foreign policy bets on Ukraine and new alliances"
+      "title": "德国外交政策押注乌克兰与新同盟"
     },
     {
       "id": "event-7de81585574ac603",
@@ -40996,15 +41235,6 @@
       ],
       "category": "国际政治",
       "title": "墨尔本水上摩托撞击致死女孩之母呼吁加强水上交通工具监管"
-    },
-    {
-      "id": "event-5a31ff75a671257e",
-      "lead_id": "5a31ff75a671257e",
-      "article_ids": [
-        "5a31ff75a671257e"
-      ],
-      "category": "国际政治",
-      "title": "印度新闻：克什米尔雪下失踪人员搜救工作展开"
     },
     {
       "id": "event-f4dbb3b399a18bfa",
@@ -41023,6 +41253,17 @@
       ],
       "category": "经济与投资",
       "title": "2027年全球经济展望：稳定增长还是硬着陆？"
+    },
+    {
+      "id": "event-semantic-12d6f2350a81bd55",
+      "lead_id": "7ecc4af3fe66f249",
+      "article_ids": [
+        "7ecc4af3fe66f249",
+        "e6579d427e9f42f6"
+      ],
+      "category": "国际政治",
+      "title": "2027年世界局势年度前瞻",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-db790b52fc083d9b",
@@ -41140,15 +41381,6 @@
       ],
       "category": "科学与探索",
       "title": "2027年及仍在计数"
-    },
-    {
-      "id": "event-7ecc4af3fe66f249",
-      "lead_id": "7ecc4af3fe66f249",
-      "article_ids": [
-        "7ecc4af3fe66f249"
-      ],
-      "category": "国际政治",
-      "title": "年度前瞻：世界在2027年可以预期什么"
     },
     {
       "id": "event-485af53fde999bc4",
@@ -46983,15 +47215,6 @@
       "title": "佐赫兰·马姆达尼：革新纽约的市长，网络走红且与特朗普关系良好"
     },
     {
-      "id": "event-58a671f902c81e8a",
-      "lead_id": "58a671f902c81e8a",
-      "article_ids": [
-        "58a671f902c81e8a"
-      ],
-      "category": "国际政治",
-      "title": "“不要忘记”：幸存者与遇难者家属纪念瑞士酒吧火灾一周年"
-    },
-    {
       "id": "event-886a7b8cd71e1aa4",
       "lead_id": "886a7b8cd71e1aa4",
       "article_ids": [
@@ -47019,15 +47242,6 @@
       "title": "2027旅行年历：27个按月份区分的旅行计划，从世纪日食到民间节庆"
     },
     {
-      "id": "event-15372f75db46864e",
-      "lead_id": "15372f75db46864e",
-      "article_ids": [
-        "15372f75db46864e"
-      ],
-      "category": "经济与投资",
-      "title": "特朗普提高对加拿大汽车关税，贸易战升级"
-    },
-    {
       "id": "event-cf2ff4451ed50364",
       "lead_id": "cf2ff4451ed50364",
       "article_ids": [
@@ -47037,13 +47251,15 @@
       "title": "元旦假期第一天 全国铁路预计发送旅客1888万人次"
     },
     {
-      "id": "event-ff9f48d04b64256d",
+      "id": "event-semantic-f1d3df2349ae9559",
       "lead_id": "ff9f48d04b64256d",
       "article_ids": [
-        "ff9f48d04b64256d"
+        "ff9f48d04b64256d",
+        "b1a6432686455f3e"
       ],
       "category": "国际政治",
-      "title": "习近平向瑞士新任联邦主席卡西斯致贺电"
+      "title": "习近平致贺电祝贺瑞士新任联邦主席卡西斯就任",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-3526c722e497a93f",
@@ -47064,15 +47280,6 @@
       "title": "香港元旦头20分钟至少5名婴儿出生"
     },
     {
-      "id": "event-af9ceb414649fbd6",
-      "lead_id": "af9ceb414649fbd6",
-      "article_ids": [
-        "af9ceb414649fbd6"
-      ],
-      "category": "国际政治",
-      "title": "特朗普敦促依据冷战时期禁止共产党的法律进行联邦调查"
-    },
-    {
       "id": "event-3f9b8c75a58741ef",
       "lead_id": "3f9b8c75a58741ef",
       "article_ids": [
@@ -47082,22 +47289,15 @@
       "title": "澳前部长质疑9·11当天飞机是否撞击五角大楼"
     },
     {
-      "id": "event-8e29a8b9d2c76ff1",
-      "lead_id": "8e29a8b9d2c76ff1",
-      "article_ids": [
-        "8e29a8b9d2c76ff1"
-      ],
-      "category": "经济与投资",
-      "title": "习近平主席新年贺词里的数字"
-    },
-    {
-      "id": "event-e474a4c25ce5b833",
+      "id": "event-semantic-2134d283ca8e821c",
       "lead_id": "e474a4c25ce5b833",
       "article_ids": [
-        "e474a4c25ce5b833"
+        "e474a4c25ce5b833",
+        "ad3759215fd57fc6"
       ],
       "category": "国际政治",
-      "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表"
+      "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-d82fa92e717ed5d8",
@@ -47127,33 +47327,6 @@
       "title": "港澳辦：香港回歸30年取得巨大發展成就 值得感到驕傲自豪"
     },
     {
-      "id": "event-a9d495c379445226",
-      "lead_id": "a9d495c379445226",
-      "article_ids": [
-        "a9d495c379445226"
-      ],
-      "category": "国际政治",
-      "title": "特朗普敦促依冷战时期反共法展开美国调查"
-    },
-    {
-      "id": "event-b1a6432686455f3e",
-      "lead_id": "b1a6432686455f3e",
-      "article_ids": [
-        "b1a6432686455f3e"
-      ],
-      "category": "国际政治",
-      "title": "习近平向瑞士新任联邦主席卡西斯致贺电"
-    },
-    {
-      "id": "event-b19d56cbc55823b4",
-      "lead_id": "b19d56cbc55823b4",
-      "article_ids": [
-        "b19d56cbc55823b4"
-      ],
-      "category": "国际政治",
-      "title": "美国打击后金正恩敦促古巴“维护主权”"
-    },
-    {
       "id": "event-171bf564a935b9ff",
       "lead_id": "171bf564a935b9ff",
       "article_ids": [
@@ -47161,15 +47334,6 @@
       ],
       "category": "国际政治",
       "title": "世界迎接新年之际加沙家庭处境艰难"
-    },
-    {
-      "id": "event-f07a8e33ca9e605f",
-      "lead_id": "f07a8e33ca9e605f",
-      "article_ids": [
-        "f07a8e33ca9e605f"
-      ],
-      "category": "国际政治",
-      "title": "加州玫瑰花车游行因持续风暴史上首次推迟"
     },
     {
       "id": "event-23076a73a79d2d53",
@@ -47188,15 +47352,6 @@
       ],
       "category": "经济与投资",
       "title": "中国机遇清单"
-    },
-    {
-      "id": "event-9dc219f67b43aec6",
-      "lead_id": "9dc219f67b43aec6",
-      "article_ids": [
-        "9dc219f67b43aec6"
-      ],
-      "category": "国际政治",
-      "title": "祝福祖国！天安门广场举行新年首场升旗仪式"
     },
     {
       "id": "event-42468070c4c1fdd8",
@@ -47271,15 +47426,6 @@
       "title": "2026年上海两大国际机场旅客吞吐量超过1.39亿人次"
     },
     {
-      "id": "event-96fc4a886d817717",
-      "lead_id": "96fc4a886d817717",
-      "article_ids": [
-        "96fc4a886d817717"
-      ],
-      "category": "社会与文化",
-      "title": "新华社权威快报丨我国2026年电影总票房为341.1亿元"
-    },
-    {
       "id": "event-4a67ef3df34c1610",
       "lead_id": "4a67ef3df34c1610",
       "article_ids": [
@@ -47289,31 +47435,15 @@
       "title": "县委书记的爱好别让全县买单"
     },
     {
-      "id": "event-f947cb4054a2aec1",
-      "lead_id": "f947cb4054a2aec1",
-      "article_ids": [
-        "f947cb4054a2aec1"
-      ],
-      "category": "国际政治",
-      "title": "特朗普援引冷战时期反共法案针对古巴关系"
-    },
-    {
-      "id": "event-22ce37d1a5f6df68",
+      "id": "event-semantic-8be78475da5c51b1",
       "lead_id": "22ce37d1a5f6df68",
       "article_ids": [
-        "22ce37d1a5f6df68"
+        "22ce37d1a5f6df68",
+        "46efd032a81070f3"
       ],
       "category": "国际政治",
-      "title": "澳門擴大室外禁煙範圍涵蓋大三巴等 議員指長遠可減社會醫療負擔"
-    },
-    {
-      "id": "event-48ee8dfa848bfb48",
-      "lead_id": "48ee8dfa848bfb48",
-      "article_ids": [
-        "48ee8dfa848bfb48"
-      ],
-      "category": "社会与文化",
-      "title": "我国2026年电影总票房超341亿元"
+      "title": "澳门修订控烟法生效并扩大室外禁烟范围",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-4636305e78834b1f",
@@ -47388,24 +47518,6 @@
       "title": "消费市场暖意升腾释放新动能 假日消费成为拉动经济增长“新引擎”"
     },
     {
-      "id": "event-dc4ba020554b3828",
-      "lead_id": "dc4ba020554b3828",
-      "article_ids": [
-        "dc4ba020554b3828"
-      ],
-      "category": "经济与投资",
-      "title": "华盛顿提高加拿大汽车关税，渥太华谴责措施“不合理”"
-    },
-    {
-      "id": "event-174385392d9621a8",
-      "lead_id": "174385392d9621a8",
-      "article_ids": [
-        "174385392d9621a8"
-      ],
-      "category": "国际政治",
-      "title": "克什米尔一村庄遭雪崩掩埋，至少60人死亡"
-    },
-    {
       "id": "event-1ce84c609a18fc19",
       "lead_id": "1ce84c609a18fc19",
       "article_ids": [
@@ -47422,24 +47534,6 @@
       ],
       "category": "经济与投资",
       "title": "特朗普宣布对输美铜进口征收15%关税"
-    },
-    {
-      "id": "event-424e2ddcd19abdd8",
-      "lead_id": "424e2ddcd19abdd8",
-      "article_ids": [
-        "424e2ddcd19abdd8"
-      ],
-      "category": "国际政治",
-      "title": "马克龙称“历史将评判”其十年总统任期，发表最后一次新年致辞"
-    },
-    {
-      "id": "event-ad3759215fd57fc6",
-      "lead_id": "ad3759215fd57fc6",
-      "article_ids": [
-        "ad3759215fd57fc6"
-      ],
-      "category": "国际政治",
-      "title": "特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表"
     },
     {
       "id": "event-842ff9aa4fb603b6",
@@ -47460,13 +47554,15 @@
       "title": "香港如何应对海平面上升与淹没威胁"
     },
     {
-      "id": "event-d3d00058dc93c772",
+      "id": "event-semantic-35a2f43bdfe964df",
       "lead_id": "d3d00058dc93c772",
       "article_ids": [
-        "d3d00058dc93c772"
+        "d3d00058dc93c772",
+        "39bde5b15bf78091"
       ],
       "category": "社会与文化",
-      "title": "李家超：感謝習近平對港澳關心支持 2027年對香港意義非凡"
+      "title": "李家超谈2027年香港回归30周年筹备",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-43340e2100210b35",
@@ -47478,15 +47574,6 @@
       "title": "“想带着喷火器进来的人……提醒你们有门铃”及其他‘Cachitos’跨年最佳标语"
     },
     {
-      "id": "event-39bde5b15bf78091",
-      "lead_id": "39bde5b15bf78091",
-      "article_ids": [
-        "39bde5b15bf78091"
-      ],
-      "category": "国际政治",
-      "title": "李家超：親自指示特區政府全力籌備回歸30周年慶祝活動"
-    },
-    {
       "id": "event-ed36e9373736ba89",
       "lead_id": "ed36e9373736ba89",
       "article_ids": [
@@ -47494,15 +47581,6 @@
       ],
       "category": "社会与文化",
       "title": "闽台乐韵共迎新年音乐会在福州举行"
-    },
-    {
-      "id": "event-b0fc97809e4f8e07",
-      "lead_id": "b0fc97809e4f8e07",
-      "article_ids": [
-        "b0fc97809e4f8e07"
-      ],
-      "category": "国际政治",
-      "title": "习言道｜习近平新年贺词中，这一词从未缺席"
     },
     {
       "id": "event-f5c3bd0675389c9e",
@@ -47521,15 +47599,6 @@
       ],
       "category": "国际政治",
       "title": "欧洲领导人在新年致辞中谈及战争与经济挑战"
-    },
-    {
-      "id": "event-6b22340fbec0d080",
-      "lead_id": "6b22340fbec0d080",
-      "article_ids": [
-        "6b22340fbec0d080"
-      ],
-      "category": "国际政治",
-      "title": "特朗普寻求动用1950年代反共法律针对古巴政府支持者"
     },
     {
       "id": "event-9fd483965572d118",
@@ -47586,33 +47655,6 @@
       "title": "香港人2027年面临从电费、停车到巴士票价的一波涨价"
     },
     {
-      "id": "event-e6579d427e9f42f6",
-      "lead_id": "e6579d427e9f42f6",
-      "article_ids": [
-        "e6579d427e9f42f6"
-      ],
-      "category": "国际政治",
-      "title": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？"
-    },
-    {
-      "id": "event-b4ec04fd4373a8fd",
-      "lead_id": "b4ec04fd4373a8fd",
-      "article_ids": [
-        "b4ec04fd4373a8fd"
-      ],
-      "category": "国际政治",
-      "title": "俄罗斯与乌克兰进入48小时新年停火，互换数百名囚犯"
-    },
-    {
-      "id": "event-46efd032a81070f3",
-      "lead_id": "46efd032a81070f3",
-      "article_ids": [
-        "46efd032a81070f3"
-      ],
-      "category": "国际政治",
-      "title": "澳門擴大禁煙措施生效 個人攜電子煙出入境罰款大幅增至1萬元"
-    },
-    {
       "id": "event-b261fa395386edbf",
       "lead_id": "b261fa395386edbf",
       "article_ids": [
@@ -47622,49 +47664,19 @@
       "title": "千亿消费补贴“续费”，如何释放更大效能？"
     },
     {
-      "id": "event-f8718449b089a6a4",
-      "lead_id": "f8718449b089a6a4",
-      "article_ids": [
-        "f8718449b089a6a4"
-      ],
-      "category": "经济与投资",
-      "title": "受特朗普关税重创的加拿大汽车业准备迎接新关税"
-    },
-    {
-      "id": "event-3979216f31c438d1",
-      "lead_id": "3979216f31c438d1",
-      "article_ids": [
-        "3979216f31c438d1"
-      ],
-      "category": "经济与投资",
-      "title": "美国将加拿大汽车关税从25%提高至35%"
-    },
-    {
-      "id": "event-89d0d71b1d145a2a",
+      "id": "event-semantic-6703afd5865ac92e",
       "lead_id": "89d0d71b1d145a2a",
       "article_ids": [
-        "89d0d71b1d145a2a"
+        "e269a0e1c17bb4b8",
+        "fb352b0e8733a38c",
+        "6ea910aa76d84c93",
+        "5a4cfc530c4774f0",
+        "89d0d71b1d145a2a",
+        "29d8dd37c4977d3b"
       ],
       "category": "国际政治",
-      "title": "特朗普称对伊朗“无迫在眉睫”计划，德黑兰警告“准备开战”"
-    },
-    {
-      "id": "event-ed4f5c724e6fc5a8",
-      "lead_id": "ed4f5c724e6fc5a8",
-      "article_ids": [
-        "ed4f5c724e6fc5a8"
-      ],
-      "category": "国际政治",
-      "title": "古巴释放美方打击后被捕的反对派活动人士并软禁"
-    },
-    {
-      "id": "event-6725cafeeaf2f9e7",
-      "lead_id": "6725cafeeaf2f9e7",
-      "article_ids": [
-        "6725cafeeaf2f9e7"
-      ],
-      "category": "社会与文化",
-      "title": "2026年跨年倒数：La 1重共识，Antena 3用除颤器"
+      "title": "美国讨论对伊朗是否发动打击及伊朗地区外交",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-c2176d84f4585066",
@@ -47676,13 +47688,15 @@
       "title": "丹麦人冒严寒在北冰洋参加跨年夜游泳"
     },
     {
-      "id": "event-dd76e39e00aab213",
+      "id": "event-semantic-76efa2538123c0be",
       "lead_id": "dd76e39e00aab213",
       "article_ids": [
-        "dd76e39e00aab213"
+        "dd76e39e00aab213",
+        "99f3a7bbe714147f"
       ],
       "category": "国际政治",
-      "title": "习近平在新年致辞中呼吁更多台湾民众加入“统一”事业"
+      "title": "习近平新年讲话呼吁台湾民众支持统一",
+      "grouping_basis": "ai_event"
     },
     {
       "id": "event-d6dd3c61324c3116",
@@ -47692,15 +47706,6 @@
       ],
       "category": "国际政治",
       "title": "马来亚银行新加坡网络攻击：绕过安全检查转走资金，凸显银行风险"
-    },
-    {
-      "id": "event-29d8dd37c4977d3b",
-      "lead_id": "29d8dd37c4977d3b",
-      "article_ids": [
-        "29d8dd37c4977d3b"
-      ],
-      "category": "国际政治",
-      "title": "伊朗局势：特朗普称对伊朗“暂无迫近”行动，美国权衡选项"
     },
     {
       "id": "event-65427dc12426410b",
@@ -47730,24 +47735,6 @@
       "title": "建军百年的第一缕晨光特别策划丨“火热的太阳，火热的我”——东极哨所新年战位见闻"
     },
     {
-      "id": "event-99f3a7bbe714147f",
-      "lead_id": "99f3a7bbe714147f",
-      "article_ids": [
-        "99f3a7bbe714147f"
-      ],
-      "category": "国际政治",
-      "title": "中国习近平新年讲话敦促台湾民众支持“统一”"
-    },
-    {
-      "id": "event-6169d6a7cec3f89c",
-      "lead_id": "6169d6a7cec3f89c",
-      "article_ids": [
-        "6169d6a7cec3f89c"
-      ],
-      "category": "国际政治",
-      "title": "刚果民主共和国与武装联盟宣布战斗“人道暂停”"
-    },
-    {
       "id": "event-f89d4dbf76dbc831",
       "lead_id": "f89d4dbf76dbc831",
       "article_ids": [
@@ -47764,24 +47751,6 @@
       ],
       "category": "国际政治",
       "title": "巴拿马前总统Ricardo Martinelli在Odebrecht案中获刑入狱"
-    },
-    {
-      "id": "event-a600f1089f96951a",
-      "lead_id": "a600f1089f96951a",
-      "article_ids": [
-        "a600f1089f96951a"
-      ],
-      "category": "国际政治",
-      "title": "北京天安門廣場舉行元旦升旗儀式"
-    },
-    {
-      "id": "event-848f7901c6796c7a",
-      "lead_id": "848f7901c6796c7a",
-      "article_ids": [
-        "848f7901c6796c7a"
-      ],
-      "category": "经济与投资",
-      "title": "特朗普将加拿大汽车及零部件关税提高至35%，重启贸易战"
     },
     {
       "id": "event-231afa3413148830",
@@ -47916,45 +47885,48 @@
   ],
   "briefing": [
     {
-      "event_id": "event-15372f75db46864e",
-      "article_id": "15372f75db46864e",
+      "event_id": "event-semantic-4c7c80e7673b3a7e",
+      "article_id": "4f51a8c201970f06",
       "category": "经济与投资",
-      "title": "特朗普提高对加拿大汽车关税，贸易战升级",
-      "summary": "专家称，这些关税可能扰乱北美汽车业，该行业规模仅次于中国，位居世界第二。",
+      "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+      "summary": "白宫决定提高加拿大汽车关税之际，许多加拿大人表示宁愿坚定立场也不屈服于胁迫。",
       "selection": {
         "impact": "全球经贸",
-        "independent_sources": 6,
+        "independent_sources": 9,
         "recent_days": 2,
         "social_heat": "unavailable",
-        "basis": "local"
+        "basis": "ai_shortlist",
+        "reason": "美方提高加拿大汽车关税，加方或回击，或加剧北美贸易摩擦"
       }
     },
     {
-      "event_id": "event-096fe4139aa022f8",
-      "article_id": "096fe4139aa022f8",
-      "category": "国际政治",
-      "title": "脆弱的新年停火结束，俄乌互相指责违约",
-      "summary": "俄乌周五互相指责对方在48小时新年停火期间以无人机和炮击数千次违反停火，但据报无重大空袭，停火基本得到维持。",
+      "event_id": "event-c54d7acafd4e3fe4",
+      "article_id": "c54d7acafd4e3fe4",
+      "category": "经济与投资",
+      "title": "特朗普宣布对输美铜进口征收15%关税",
+      "summary": "白宫称关税自周五生效，并将于2028年1月翻倍至30%。",
       "selection": {
-        "impact": "国际安全",
-        "independent_sources": 3,
-        "recent_days": 1,
+        "impact": "全球经贸",
+        "independent_sources": 1,
+        "recent_days": 2,
         "social_heat": "unavailable",
-        "basis": "local"
+        "basis": "ai_shortlist",
+        "reason": "铜进口关税即日生效并将翻倍，或重排全球铜供应链与成本"
       }
     },
     {
-      "event_id": "event-6da702914dc8b03e",
-      "article_id": "6da702914dc8b03e",
-      "category": "国际政治",
-      "title": "特朗普重启反共冷战法律",
-      "summary": "特朗普重启一项很少使用的反共法律，引发对限制美国政治异见的担忧；批评者称这是攻击言论自由，他称这是国家安全问题。",
+      "event_id": "event-semantic-53845c7cd920516d",
+      "article_id": "acf4378e6ca041ae",
+      "category": "科技与 AI",
+      "title": "Meta人工智能负责人道歉及美国人工智能法律游说",
+      "summary": "15名议员称，州议员提出更多人工智能法案、特朗普政府保持不干预之际，游说活动加剧。",
       "selection": {
         "impact": "战争与外交进展",
-        "independent_sources": 3,
+        "independent_sources": 2,
         "recent_days": 1,
         "social_heat": "unavailable",
-        "basis": "local"
+        "basis": "ai_shortlist",
+        "reason": "州级AI立法与联邦不干预并列，游说战或影响AI监管规则走向"
       }
     }
   ],
@@ -47999,5 +47971,9 @@
       "全球": 657
     }
   },
-  "reading_minutes": 182
+  "reading_minutes": 182,
+  "revision": 1,
+  "revision_note": "首次出版",
+  "published_at": "2027-01-02T07:12:41.907216+00:00",
+  "content_hash": "82b881a6614c06b70415cf45eb5a705510948cb93f551349a3925749b6d9f8fc"
 }
